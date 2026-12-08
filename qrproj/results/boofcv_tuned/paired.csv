@@ -1,0 +1,89 @@
+category,comparison,diff_pct,ci_low,ci_high,significant
+nominal,Local USM (ours) [real] - USM [real],1.9,0.2,3.6,1
+nominal,Local USM (ours) [real] - Laplacian [real],-2.7,-6.6,0.3,0
+nominal,CLAHE blend (ours) [real] - CLAHE [real],0.8,-4.4,6.8,0
+nominal,CLAHE blend (ours) [real] - Gamma [real],7.4,1.8,13.8,1
+nominal,CLAHE [real] - None [-],-1.6,-7.9,3.6,0
+nominal,CLAHE blend (ours) [real] - None [-],-0.8,-2.6,0.0,0
+nominal,Gamma [real] - None [-],-8.2,-15.0,-2.6,1
+nominal,Laplacian [real] - None [-],-3.2,-6.8,-0.3,1
+nominal,Local USM (ours) [real] - None [-],-5.9,-10.8,-1.6,1
+nominal,USM [real] - None [-],-7.7,-13.8,-2.6,1
+nominal,CLAHE [synthetic] - None [-],-21.5,-32.4,-11.1,1
+nominal,CLAHE blend (ours) [synthetic] - None [-],-6.6,-12.5,-1.7,1
+nominal,Gamma [synthetic] - None [-],-12.0,-20.7,-4.3,1
+nominal,Laplacian [synthetic] - None [-],-24.7,-35.9,-14.5,1
+nominal,Local USM (ours) [synthetic] - None [-],-4.5,-10.4,1.0,0
+nominal,USM [synthetic] - None [-],-19.1,-29.5,-9.2,1
+nominal,CLAHE [real] - CLAHE [synthetic],19.9,9.2,31.2,1
+nominal,CLAHE blend (ours) [real] - CLAHE blend (ours) [synthetic],5.9,0.8,11.7,1
+nominal,Gamma [real] - Gamma [synthetic],3.7,-2.3,11.4,0
+nominal,Laplacian [real] - Laplacian [synthetic],21.5,11.3,32.5,1
+nominal,Local USM (ours) [real] - Local USM (ours) [synthetic],-1.3,-8.4,5.6,0
+nominal,USM [real] - USM [synthetic],11.4,0.8,21.9,1
+blurred,Local USM (ours) [real] - USM [real],-2.1,-5.3,0.3,0
+blurred,Local USM (ours) [real] - Laplacian [real],-1.4,-3.6,0.3,0
+blurred,CLAHE blend (ours) [real] - CLAHE [real],-5.9,-14.2,0.7,0
+blurred,CLAHE blend (ours) [real] - Gamma [real],2.8,-3.0,10.6,0
+blurred,CLAHE [real] - None [-],6.2,-0.0,14.4,0
+blurred,CLAHE blend (ours) [real] - None [-],0.3,0.0,1.0,0
+blurred,Gamma [real] - None [-],-2.4,-10.5,4.0,0
+blurred,Laplacian [real] - None [-],1.0,0.0,2.6,0
+blurred,Local USM (ours) [real] - None [-],-0.3,-2.8,1.5,0
+blurred,USM [real] - None [-],1.7,0.0,4.0,0
+blurred,CLAHE [synthetic] - None [-],-0.7,-11.8,10.9,0
+blurred,CLAHE blend (ours) [synthetic] - None [-],3.8,-1.6,11.0,0
+blurred,Gamma [synthetic] - None [-],-8.3,-18.4,-1.2,1
+blurred,Laplacian [synthetic] - None [-],-8.7,-20.2,1.6,0
+blurred,Local USM (ours) [synthetic] - None [-],-3.8,-14.8,4.6,0
+blurred,USM [synthetic] - None [-],-3.5,-14.5,6.8,0
+blurred,CLAHE [real] - CLAHE [synthetic],6.9,0.0,15.9,0
+blurred,CLAHE blend (ours) [real] - CLAHE blend (ours) [synthetic],-3.5,-10.9,2.2,0
+blurred,Gamma [real] - Gamma [synthetic],5.9,-1.1,14.7,0
+blurred,Laplacian [real] - Laplacian [synthetic],9.7,-0.7,21.3,0
+blurred,Local USM (ours) [real] - Local USM (ours) [synthetic],3.5,-3.8,13.7,0
+blurred,USM [real] - USM [synthetic],5.2,-4.8,16.4,0
+brightness,Local USM (ours) [real] - USM [real],-1.9,-4.3,0.0,0
+brightness,Local USM (ours) [real] - Laplacian [real],0.2,-0.5,1.1,0
+brightness,CLAHE blend (ours) [real] - CLAHE [real],0.2,-1.4,2.1,0
+brightness,CLAHE blend (ours) [real] - Gamma [real],-3.4,-9.6,1.8,0
+brightness,CLAHE [real] - None [-],-1.4,-4.4,0.7,0
+brightness,CLAHE blend (ours) [real] - None [-],-1.2,-4.4,0.7,0
+brightness,Gamma [real] - None [-],2.2,-2.1,7.8,0
+brightness,Laplacian [real] - None [-],-0.2,-0.7,0.0,0
+brightness,Local USM (ours) [real] - None [-],0.0,-0.7,0.7,0
+brightness,USM [real] - None [-],1.9,0.2,4.3,1
+brightness,CLAHE [synthetic] - None [-],-2.4,-8.1,3.5,0
+brightness,CLAHE blend (ours) [synthetic] - None [-],-3.1,-7.7,0.7,0
+brightness,Gamma [synthetic] - None [-],-7.7,-18.2,1.2,0
+brightness,Laplacian [synthetic] - None [-],-17.1,-30.0,-5.6,1
+brightness,Local USM (ours) [synthetic] - None [-],1.9,0.2,4.3,1
+brightness,USM [synthetic] - None [-],-13.9,-26.2,-4.4,1
+brightness,CLAHE [real] - CLAHE [synthetic],1.0,-3.2,5.3,0
+brightness,CLAHE blend (ours) [real] - CLAHE blend (ours) [synthetic],1.9,-1.9,6.1,0
+brightness,Gamma [real] - Gamma [synthetic],9.9,1.0,20.1,1
+brightness,Laplacian [real] - Laplacian [synthetic],16.8,5.6,29.6,1
+brightness,Local USM (ours) [real] - Local USM (ours) [synthetic],-1.9,-4.5,0.0,0
+brightness,USM [real] - USM [synthetic],15.9,5.1,29.6,1
+shadows,Local USM (ours) [real] - USM [real],2.9,-2.8,7.4,0
+shadows,Local USM (ours) [real] - Laplacian [real],0.0,-3.1,2.2,0
+shadows,CLAHE blend (ours) [real] - CLAHE [real],-4.8,-16.2,8.0,0
+shadows,CLAHE blend (ours) [real] - Gamma [real],3.8,-3.1,10.2,0
+shadows,CLAHE [real] - None [-],3.8,-7.1,13.6,0
+shadows,CLAHE blend (ours) [real] - None [-],-1.0,-9.4,5.8,0
+shadows,Gamma [real] - None [-],-4.8,-10.4,1.0,0
+shadows,Laplacian [real] - None [-],1.0,-2.0,5.0,0
+shadows,Local USM (ours) [real] - None [-],1.0,-2.5,4.5,0
+shadows,USM [real] - None [-],-1.9,-7.0,4.5,0
+shadows,CLAHE [synthetic] - None [-],-1.9,-19.5,10.4,0
+shadows,CLAHE blend (ours) [synthetic] - None [-],-3.8,-20.5,8.7,0
+shadows,Gamma [synthetic] - None [-],-27.9,-46.2,-10.0,1
+shadows,Laplacian [synthetic] - None [-],-44.2,-64.8,-18.8,1
+shadows,Local USM (ours) [synthetic] - None [-],-19.2,-35.4,-5.6,1
+shadows,USM [synthetic] - None [-],-28.8,-46.4,-10.7,1
+shadows,CLAHE [real] - CLAHE [synthetic],5.8,-5.1,25.0,0
+shadows,CLAHE blend (ours) [real] - CLAHE blend (ours) [synthetic],2.9,-8.9,17.2,0
+shadows,Gamma [real] - Gamma [synthetic],23.1,6.2,45.2,1
+shadows,Laplacian [real] - Laplacian [synthetic],45.2,18.8,67.3,1
+shadows,Local USM (ours) [real] - Local USM (ours) [synthetic],20.2,5.4,38.9,1
+shadows,USM [real] - USM [synthetic],26.9,8.9,47.1,1

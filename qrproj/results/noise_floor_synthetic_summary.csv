@@ -1,0 +1,5 @@
+group,n_qr,base_ok,ok_min,ok_max,fixed_mean,fixed_max,broken_mean,broken_max,unstable_qr,unstable_pct
+spatial,64,41,37,43,4.4,7,4.6,8,25,39.1
+motion,48,7,3,7,0.6,2,2.4,5,8,16.7
+lowlight,64,20,17,23,3.7,7,3.3,6,20,31.2
+joint,48,25,22,31,3.6,6,2.4,6,21,43.8

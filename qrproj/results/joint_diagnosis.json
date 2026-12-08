@@ -1,0 +1,21 @@
+{
+ "counts": {
+  "raw": 25,
+  "S": 37,
+  "M": 27,
+  "L": 32,
+  "L->M": 30,
+  "M->L": 32,
+  "S->M": 10,
+  "M->S": 8,
+  "P1 S,M,L": 5,
+  "P2 L,S,M": 5,
+  "inv M,S,L": 7
+ },
+ "n": 48,
+ "methods": {
+  "spatial": "Laplacian",
+  "motion": "Wiener",
+  "lowlight": "CLAHE"
+ }
+}

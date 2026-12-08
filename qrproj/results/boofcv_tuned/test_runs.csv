@@ -1,0 +1,1925 @@
+category,image,qr_index,tuned_on,method,jit,ms
+blurred,image002.jpg,0,-,None,0.0,0.2
+blurred,image002.jpg,0,real,CLAHE,0.0,16.9
+blurred,image002.jpg,0,real,CLAHE blend (ours),0.0,79.6
+blurred,image002.jpg,0,real,Gamma,0.0,15.8
+blurred,image002.jpg,0,real,Laplacian,0.0,23.2
+blurred,image002.jpg,0,real,Local USM (ours),0.0,181.2
+blurred,image002.jpg,0,real,USM,0.0,21.4
+blurred,image002.jpg,0,synthetic,CLAHE,0.0,12.3
+blurred,image002.jpg,0,synthetic,CLAHE blend (ours),0.0,86.3
+blurred,image002.jpg,0,synthetic,Gamma,0.0,12.1
+blurred,image002.jpg,0,synthetic,Laplacian,0.0,17.5
+blurred,image002.jpg,0,synthetic,Local USM (ours),0.0,209.0
+blurred,image002.jpg,0,synthetic,USM,0.0,29.3
+blurred,image003.jpg,0,-,None,0.125,0.1
+blurred,image003.jpg,0,real,CLAHE,0.625,13.1
+blurred,image003.jpg,0,real,CLAHE blend (ours),0.125,94.4
+blurred,image003.jpg,0,real,Gamma,0.0,16.1
+blurred,image003.jpg,0,real,Laplacian,0.125,22.3
+blurred,image003.jpg,0,real,Local USM (ours),0.0,236.1
+blurred,image003.jpg,0,real,USM,0.25,20.8
+blurred,image003.jpg,0,synthetic,CLAHE,0.0,11.0
+blurred,image003.jpg,0,synthetic,CLAHE blend (ours),0.75,95.0
+blurred,image003.jpg,0,synthetic,Gamma,0.0,18.6
+blurred,image003.jpg,0,synthetic,Laplacian,0.0,19.7
+blurred,image003.jpg,0,synthetic,Local USM (ours),0.0,208.8
+blurred,image003.jpg,0,synthetic,USM,0.0,25.2
+blurred,image004.jpg,0,-,None,0.0,0.2
+blurred,image004.jpg,0,real,CLAHE,0.0,12.2
+blurred,image004.jpg,0,real,CLAHE blend (ours),0.0,91.6
+blurred,image004.jpg,0,real,Gamma,0.0,19.2
+blurred,image004.jpg,0,real,Laplacian,0.0,26.8
+blurred,image004.jpg,0,real,Local USM (ours),0.0,237.0
+blurred,image004.jpg,0,real,USM,0.0,20.1
+blurred,image004.jpg,0,synthetic,CLAHE,0.0,16.8
+blurred,image004.jpg,0,synthetic,CLAHE blend (ours),0.0,100.0
+blurred,image004.jpg,0,synthetic,Gamma,0.375,15.4
+blurred,image004.jpg,0,synthetic,Laplacian,0.625,24.7
+blurred,image004.jpg,0,synthetic,Local USM (ours),0.0,213.0
+blurred,image004.jpg,0,synthetic,USM,0.5,26.6
+blurred,image006.jpg,0,-,None,0.125,0.8
+blurred,image006.jpg,0,real,CLAHE,1.0,30.7
+blurred,image006.jpg,0,real,CLAHE blend (ours),0.125,285.7
+blurred,image006.jpg,0,real,Gamma,0.0,35.4
+blurred,image006.jpg,0,real,Laplacian,0.125,60.2
+blurred,image006.jpg,0,real,Local USM (ours),0.125,678.2
+blurred,image006.jpg,0,real,USM,0.375,60.6
+blurred,image006.jpg,0,synthetic,CLAHE,1.0,47.8
+blurred,image006.jpg,0,synthetic,CLAHE blend (ours),1.0,366.2
+blurred,image006.jpg,0,synthetic,Gamma,0.0,43.7
+blurred,image006.jpg,0,synthetic,Laplacian,0.0,59.3
+blurred,image006.jpg,0,synthetic,Local USM (ours),0.25,687.9
+blurred,image006.jpg,0,synthetic,USM,0.25,66.8
+blurred,image007.jpg,0,-,None,0.5,0.2
+blurred,image007.jpg,0,real,CLAHE,0.625,16.8
+blurred,image007.jpg,0,real,CLAHE blend (ours),0.5,122.2
+blurred,image007.jpg,0,real,Gamma,0.25,19.4
+blurred,image007.jpg,0,real,Laplacian,0.625,32.1
+blurred,image007.jpg,0,real,Local USM (ours),0.625,268.0
+blurred,image007.jpg,0,real,USM,0.75,21.2
+blurred,image007.jpg,0,synthetic,CLAHE,0.125,15.5
+blurred,image007.jpg,0,synthetic,CLAHE blend (ours),0.375,106.5
+blurred,image007.jpg,0,synthetic,Gamma,0.125,26.7
+blurred,image007.jpg,0,synthetic,Laplacian,0.0,25.5
+blurred,image007.jpg,0,synthetic,Local USM (ours),0.75,260.2
+blurred,image007.jpg,0,synthetic,USM,0.75,29.5
+blurred,image008.jpg,0,-,None,0.0,0.1
+blurred,image008.jpg,0,real,CLAHE,0.0,9.6
+blurred,image008.jpg,0,real,CLAHE blend (ours),0.0,53.5
+blurred,image008.jpg,0,real,Gamma,0.0,7.1
+blurred,image008.jpg,0,real,Laplacian,0.0,16.9
+blurred,image008.jpg,0,real,Local USM (ours),0.0,133.9
+blurred,image008.jpg,0,real,USM,0.0,8.7
+blurred,image008.jpg,0,synthetic,CLAHE,0.0,10.9
+blurred,image008.jpg,0,synthetic,CLAHE blend (ours),0.0,56.2
+blurred,image008.jpg,0,synthetic,Gamma,0.0,8.0
+blurred,image008.jpg,0,synthetic,Laplacian,0.0,10.9
+blurred,image008.jpg,0,synthetic,Local USM (ours),0.0,118.9
+blurred,image008.jpg,0,synthetic,USM,0.0,14.2
+blurred,image009.jpg,0,-,None,0.0,0.5
+blurred,image009.jpg,0,real,CLAHE,0.0,35.8
+blurred,image009.jpg,0,real,CLAHE blend (ours),0.0,280.3
+blurred,image009.jpg,0,real,Gamma,0.0,37.4
+blurred,image009.jpg,0,real,Laplacian,0.0,61.1
+blurred,image009.jpg,0,real,Local USM (ours),0.0,713.3
+blurred,image009.jpg,0,real,USM,0.0,52.9
+blurred,image009.jpg,0,synthetic,CLAHE,0.0,38.5
+blurred,image009.jpg,0,synthetic,CLAHE blend (ours),0.0,311.9
+blurred,image009.jpg,0,synthetic,Gamma,0.0,66.7
+blurred,image009.jpg,0,synthetic,Laplacian,0.0,57.5
+blurred,image009.jpg,0,synthetic,Local USM (ours),0.0,669.2
+blurred,image009.jpg,0,synthetic,USM,0.0,68.4
+blurred,image010.jpg,0,-,None,0.0,0.5
+blurred,image010.jpg,0,real,CLAHE,0.0,49.3
+blurred,image010.jpg,0,real,CLAHE blend (ours),0.0,297.7
+blurred,image010.jpg,0,real,Gamma,0.0,45.0
+blurred,image010.jpg,0,real,Laplacian,0.0,63.7
+blurred,image010.jpg,0,real,Local USM (ours),0.0,663.6
+blurred,image010.jpg,0,real,USM,0.0,59.0
+blurred,image010.jpg,0,synthetic,CLAHE,0.0,42.7
+blurred,image010.jpg,0,synthetic,CLAHE blend (ours),0.0,290.3
+blurred,image010.jpg,0,synthetic,Gamma,0.0,48.3
+blurred,image010.jpg,0,synthetic,Laplacian,0.0,63.9
+blurred,image010.jpg,0,synthetic,Local USM (ours),0.0,650.6
+blurred,image010.jpg,0,synthetic,USM,0.0,75.4
+blurred,image011.jpg,0,-,None,0.0,0.3
+blurred,image011.jpg,0,real,CLAHE,0.0,26.6
+blurred,image011.jpg,0,real,CLAHE blend (ours),0.0,195.7
+blurred,image011.jpg,0,real,Gamma,0.0,30.7
+blurred,image011.jpg,0,real,Laplacian,0.0,42.5
+blurred,image011.jpg,0,real,Local USM (ours),0.0,419.6
+blurred,image011.jpg,0,real,USM,0.0,42.2
+blurred,image011.jpg,0,synthetic,CLAHE,0.0,31.4
+blurred,image011.jpg,0,synthetic,CLAHE blend (ours),0.0,167.0
+blurred,image011.jpg,0,synthetic,Gamma,0.0,25.4
+blurred,image011.jpg,0,synthetic,Laplacian,0.0,38.3
+blurred,image011.jpg,0,synthetic,Local USM (ours),0.0,425.5
+blurred,image011.jpg,0,synthetic,USM,0.0,53.0
+blurred,image013.jpg,0,-,None,0.0,0.0
+blurred,image013.jpg,0,real,CLAHE,0.0,1.8
+blurred,image013.jpg,0,real,CLAHE blend (ours),0.0,13.0
+blurred,image013.jpg,0,real,Gamma,0.0,1.4
+blurred,image013.jpg,0,real,Laplacian,0.0,2.3
+blurred,image013.jpg,0,real,Local USM (ours),0.0,27.8
+blurred,image013.jpg,0,real,USM,0.0,1.8
+blurred,image013.jpg,0,synthetic,CLAHE,0.0,3.7
+blurred,image013.jpg,0,synthetic,CLAHE blend (ours),0.0,15.3
+blurred,image013.jpg,0,synthetic,Gamma,0.125,1.3
+blurred,image013.jpg,0,synthetic,Laplacian,0.0,2.2
+blurred,image013.jpg,0,synthetic,Local USM (ours),0.0,24.8
+blurred,image013.jpg,0,synthetic,USM,0.0,2.5
+blurred,image015.jpg,0,-,None,0.0,0.0
+blurred,image015.jpg,0,real,CLAHE,0.0,3.6
+blurred,image015.jpg,0,real,CLAHE blend (ours),0.0,23.7
+blurred,image015.jpg,0,real,Gamma,0.0,5.5
+blurred,image015.jpg,0,real,Laplacian,0.0,5.4
+blurred,image015.jpg,0,real,Local USM (ours),0.0,50.6
+blurred,image015.jpg,0,real,USM,0.0,9.7
+blurred,image015.jpg,0,synthetic,CLAHE,0.0,3.2
+blurred,image015.jpg,0,synthetic,CLAHE blend (ours),0.0,31.4
+blurred,image015.jpg,0,synthetic,Gamma,0.0,10.0
+blurred,image015.jpg,0,synthetic,Laplacian,0.0,7.4
+blurred,image015.jpg,0,synthetic,Local USM (ours),0.0,54.9
+blurred,image015.jpg,0,synthetic,USM,0.0,10.7
+blurred,image015.jpg,1,-,None,0.0,0.0
+blurred,image015.jpg,1,real,CLAHE,0.0,3.6
+blurred,image015.jpg,1,real,CLAHE blend (ours),0.0,23.7
+blurred,image015.jpg,1,real,Gamma,0.0,5.5
+blurred,image015.jpg,1,real,Laplacian,0.0,5.4
+blurred,image015.jpg,1,real,Local USM (ours),0.0,50.6
+blurred,image015.jpg,1,real,USM,0.0,9.7
+blurred,image015.jpg,1,synthetic,CLAHE,0.0,3.2
+blurred,image015.jpg,1,synthetic,CLAHE blend (ours),0.0,31.4
+blurred,image015.jpg,1,synthetic,Gamma,0.0,10.0
+blurred,image015.jpg,1,synthetic,Laplacian,0.0,7.4
+blurred,image015.jpg,1,synthetic,Local USM (ours),0.0,54.9
+blurred,image015.jpg,1,synthetic,USM,0.0,10.7
+blurred,image016.jpg,0,-,None,0.0,0.7
+blurred,image016.jpg,0,real,CLAHE,0.0,39.6
+blurred,image016.jpg,0,real,CLAHE blend (ours),0.0,290.4
+blurred,image016.jpg,0,real,Gamma,0.0,41.6
+blurred,image016.jpg,0,real,Laplacian,0.0,61.2
+blurred,image016.jpg,0,real,Local USM (ours),0.0,716.4
+blurred,image016.jpg,0,real,USM,0.0,56.7
+blurred,image016.jpg,0,synthetic,CLAHE,0.0,45.7
+blurred,image016.jpg,0,synthetic,CLAHE blend (ours),0.0,288.9
+blurred,image016.jpg,0,synthetic,Gamma,0.0,45.6
+blurred,image016.jpg,0,synthetic,Laplacian,0.0,55.0
+blurred,image016.jpg,0,synthetic,Local USM (ours),0.0,733.2
+blurred,image016.jpg,0,synthetic,USM,0.0,77.4
+blurred,image016.jpg,1,-,None,0.0,0.7
+blurred,image016.jpg,1,real,CLAHE,0.0,39.6
+blurred,image016.jpg,1,real,CLAHE blend (ours),0.0,290.4
+blurred,image016.jpg,1,real,Gamma,0.0,41.6
+blurred,image016.jpg,1,real,Laplacian,0.0,61.2
+blurred,image016.jpg,1,real,Local USM (ours),0.0,716.4
+blurred,image016.jpg,1,real,USM,0.0,56.7
+blurred,image016.jpg,1,synthetic,CLAHE,0.0,45.7
+blurred,image016.jpg,1,synthetic,CLAHE blend (ours),0.0,288.9
+blurred,image016.jpg,1,synthetic,Gamma,0.0,45.6
+blurred,image016.jpg,1,synthetic,Laplacian,0.0,55.0
+blurred,image016.jpg,1,synthetic,Local USM (ours),0.0,733.2
+blurred,image016.jpg,1,synthetic,USM,0.0,77.4
+blurred,image016.jpg,2,-,None,0.0,0.7
+blurred,image016.jpg,2,real,CLAHE,0.0,39.6
+blurred,image016.jpg,2,real,CLAHE blend (ours),0.0,290.4
+blurred,image016.jpg,2,real,Gamma,0.0,41.6
+blurred,image016.jpg,2,real,Laplacian,0.0,61.2
+blurred,image016.jpg,2,real,Local USM (ours),0.0,716.4
+blurred,image016.jpg,2,real,USM,0.0,56.7
+blurred,image016.jpg,2,synthetic,CLAHE,0.0,45.7
+blurred,image016.jpg,2,synthetic,CLAHE blend (ours),0.0,288.9
+blurred,image016.jpg,2,synthetic,Gamma,0.0,45.6
+blurred,image016.jpg,2,synthetic,Laplacian,0.0,55.0
+blurred,image016.jpg,2,synthetic,Local USM (ours),0.0,733.2
+blurred,image016.jpg,2,synthetic,USM,0.0,77.4
+blurred,image017.jpg,0,-,None,0.0,0.8
+blurred,image017.jpg,0,real,CLAHE,0.0,41.5
+blurred,image017.jpg,0,real,CLAHE blend (ours),0.0,323.4
+blurred,image017.jpg,0,real,Gamma,0.0,56.0
+blurred,image017.jpg,0,real,Laplacian,0.0,71.4
+blurred,image017.jpg,0,real,Local USM (ours),0.0,724.9
+blurred,image017.jpg,0,real,USM,0.0,72.4
+blurred,image017.jpg,0,synthetic,CLAHE,0.0,63.7
+blurred,image017.jpg,0,synthetic,CLAHE blend (ours),0.125,350.7
+blurred,image017.jpg,0,synthetic,Gamma,0.0,47.7
+blurred,image017.jpg,0,synthetic,Laplacian,0.0,59.6
+blurred,image017.jpg,0,synthetic,Local USM (ours),0.0,670.5
+blurred,image017.jpg,0,synthetic,USM,0.125,78.5
+blurred,image017.jpg,1,-,None,0.25,0.8
+blurred,image017.jpg,1,real,CLAHE,0.0,41.5
+blurred,image017.jpg,1,real,CLAHE blend (ours),0.375,323.4
+blurred,image017.jpg,1,real,Gamma,0.625,56.0
+blurred,image017.jpg,1,real,Laplacian,0.25,71.4
+blurred,image017.jpg,1,real,Local USM (ours),0.375,724.9
+blurred,image017.jpg,1,real,USM,0.125,72.4
+blurred,image017.jpg,1,synthetic,CLAHE,0.0,63.7
+blurred,image017.jpg,1,synthetic,CLAHE blend (ours),0.0,350.7
+blurred,image017.jpg,1,synthetic,Gamma,0.25,47.7
+blurred,image017.jpg,1,synthetic,Laplacian,0.0,59.6
+blurred,image017.jpg,1,synthetic,Local USM (ours),0.875,670.5
+blurred,image017.jpg,1,synthetic,USM,0.0,78.5
+blurred,image017.jpg,2,-,None,0.375,0.8
+blurred,image017.jpg,2,real,CLAHE,0.375,41.5
+blurred,image017.jpg,2,real,CLAHE blend (ours),0.375,323.4
+blurred,image017.jpg,2,real,Gamma,0.75,56.0
+blurred,image017.jpg,2,real,Laplacian,0.375,71.4
+blurred,image017.jpg,2,real,Local USM (ours),0.375,724.9
+blurred,image017.jpg,2,real,USM,0.5,72.4
+blurred,image017.jpg,2,synthetic,CLAHE,0.0,63.7
+blurred,image017.jpg,2,synthetic,CLAHE blend (ours),0.125,350.7
+blurred,image017.jpg,2,synthetic,Gamma,0.125,47.7
+blurred,image017.jpg,2,synthetic,Laplacian,0.0,59.6
+blurred,image017.jpg,2,synthetic,Local USM (ours),0.375,670.5
+blurred,image017.jpg,2,synthetic,USM,0.0,78.5
+blurred,image020.jpg,0,-,None,0.0,0.7
+blurred,image020.jpg,0,real,CLAHE,0.0,47.1
+blurred,image020.jpg,0,real,CLAHE blend (ours),0.0,344.2
+blurred,image020.jpg,0,real,Gamma,0.0,38.7
+blurred,image020.jpg,0,real,Laplacian,0.0,65.8
+blurred,image020.jpg,0,real,Local USM (ours),0.0,686.3
+blurred,image020.jpg,0,real,USM,0.0,67.5
+blurred,image020.jpg,0,synthetic,CLAHE,0.0,51.8
+blurred,image020.jpg,0,synthetic,CLAHE blend (ours),0.0,307.5
+blurred,image020.jpg,0,synthetic,Gamma,0.0,57.8
+blurred,image020.jpg,0,synthetic,Laplacian,0.0,70.6
+blurred,image020.jpg,0,synthetic,Local USM (ours),0.0,711.7
+blurred,image020.jpg,0,synthetic,USM,0.0,84.5
+blurred,image020.jpg,1,-,None,0.0,0.7
+blurred,image020.jpg,1,real,CLAHE,0.0,47.1
+blurred,image020.jpg,1,real,CLAHE blend (ours),0.0,344.2
+blurred,image020.jpg,1,real,Gamma,0.0,38.7
+blurred,image020.jpg,1,real,Laplacian,0.0,65.8
+blurred,image020.jpg,1,real,Local USM (ours),0.0,686.3
+blurred,image020.jpg,1,real,USM,0.0,67.5
+blurred,image020.jpg,1,synthetic,CLAHE,0.0,51.8
+blurred,image020.jpg,1,synthetic,CLAHE blend (ours),0.0,307.5
+blurred,image020.jpg,1,synthetic,Gamma,0.0,57.8
+blurred,image020.jpg,1,synthetic,Laplacian,0.0,70.6
+blurred,image020.jpg,1,synthetic,Local USM (ours),0.0,711.7
+blurred,image020.jpg,1,synthetic,USM,0.0,84.5
+blurred,image020.jpg,2,-,None,0.0,0.7
+blurred,image020.jpg,2,real,CLAHE,0.0,47.1
+blurred,image020.jpg,2,real,CLAHE blend (ours),0.0,344.2
+blurred,image020.jpg,2,real,Gamma,0.0,38.7
+blurred,image020.jpg,2,real,Laplacian,0.0,65.8
+blurred,image020.jpg,2,real,Local USM (ours),0.0,686.3
+blurred,image020.jpg,2,real,USM,0.0,67.5
+blurred,image020.jpg,2,synthetic,CLAHE,0.0,51.8
+blurred,image020.jpg,2,synthetic,CLAHE blend (ours),0.0,307.5
+blurred,image020.jpg,2,synthetic,Gamma,0.0,57.8
+blurred,image020.jpg,2,synthetic,Laplacian,0.0,70.6
+blurred,image020.jpg,2,synthetic,Local USM (ours),0.0,711.7
+blurred,image020.jpg,2,synthetic,USM,0.0,84.5
+blurred,image024.jpg,0,-,None,0.625,0.5
+blurred,image024.jpg,0,real,CLAHE,0.75,54.1
+blurred,image024.jpg,0,real,CLAHE blend (ours),0.625,306.4
+blurred,image024.jpg,0,real,Gamma,0.625,55.6
+blurred,image024.jpg,0,real,Laplacian,0.625,67.0
+blurred,image024.jpg,0,real,Local USM (ours),0.375,676.5
+blurred,image024.jpg,0,real,USM,0.625,59.3
+blurred,image024.jpg,0,synthetic,CLAHE,0.0,48.7
+blurred,image024.jpg,0,synthetic,CLAHE blend (ours),0.875,337.5
+blurred,image024.jpg,0,synthetic,Gamma,0.0,54.5
+blurred,image024.jpg,0,synthetic,Laplacian,0.0,68.2
+blurred,image024.jpg,0,synthetic,Local USM (ours),0.0,678.8
+blurred,image024.jpg,0,synthetic,USM,0.0,72.4
+blurred,image025.jpg,0,-,None,0.0,0.0
+blurred,image025.jpg,0,real,CLAHE,0.5,2.4
+blurred,image025.jpg,0,real,CLAHE blend (ours),0.0,19.7
+blurred,image025.jpg,0,real,Gamma,0.0,2.3
+blurred,image025.jpg,0,real,Laplacian,0.25,10.0
+blurred,image025.jpg,0,real,Local USM (ours),0.125,45.1
+blurred,image025.jpg,0,real,USM,0.0,4.7
+blurred,image025.jpg,0,synthetic,CLAHE,0.5,2.1
+blurred,image025.jpg,0,synthetic,CLAHE blend (ours),0.25,14.8
+blurred,image025.jpg,0,synthetic,Gamma,0.0,3.8
+blurred,image025.jpg,0,synthetic,Laplacian,0.0,5.9
+blurred,image025.jpg,0,synthetic,Local USM (ours),0.375,34.6
+blurred,image025.jpg,0,synthetic,USM,0.125,5.5
+blurred,image025.jpg,1,-,None,0.0,0.0
+blurred,image025.jpg,1,real,CLAHE,0.25,2.4
+blurred,image025.jpg,1,real,CLAHE blend (ours),0.0,19.7
+blurred,image025.jpg,1,real,Gamma,0.0,2.3
+blurred,image025.jpg,1,real,Laplacian,0.0,10.0
+blurred,image025.jpg,1,real,Local USM (ours),0.0,45.1
+blurred,image025.jpg,1,real,USM,0.0,4.7
+blurred,image025.jpg,1,synthetic,CLAHE,0.5,2.1
+blurred,image025.jpg,1,synthetic,CLAHE blend (ours),0.0,14.8
+blurred,image025.jpg,1,synthetic,Gamma,0.0,3.8
+blurred,image025.jpg,1,synthetic,Laplacian,0.0,5.9
+blurred,image025.jpg,1,synthetic,Local USM (ours),0.0,34.6
+blurred,image025.jpg,1,synthetic,USM,0.0,5.5
+blurred,image025.jpg,2,-,None,0.0,0.0
+blurred,image025.jpg,2,real,CLAHE,0.25,2.4
+blurred,image025.jpg,2,real,CLAHE blend (ours),0.0,19.7
+blurred,image025.jpg,2,real,Gamma,0.0,2.3
+blurred,image025.jpg,2,real,Laplacian,0.0,10.0
+blurred,image025.jpg,2,real,Local USM (ours),0.0,45.1
+blurred,image025.jpg,2,real,USM,0.0,4.7
+blurred,image025.jpg,2,synthetic,CLAHE,0.5,2.1
+blurred,image025.jpg,2,synthetic,CLAHE blend (ours),0.0,14.8
+blurred,image025.jpg,2,synthetic,Gamma,0.0,3.8
+blurred,image025.jpg,2,synthetic,Laplacian,0.0,5.9
+blurred,image025.jpg,2,synthetic,Local USM (ours),0.0,34.6
+blurred,image025.jpg,2,synthetic,USM,0.0,5.5
+blurred,image028.jpg,0,-,None,1.0,0.4
+blurred,image028.jpg,0,real,CLAHE,1.0,38.3
+blurred,image028.jpg,0,real,CLAHE blend (ours),1.0,197.1
+blurred,image028.jpg,0,real,Gamma,1.0,42.5
+blurred,image028.jpg,0,real,Laplacian,1.0,42.4
+blurred,image028.jpg,0,real,Local USM (ours),1.0,453.5
+blurred,image028.jpg,0,real,USM,1.0,40.6
+blurred,image028.jpg,0,synthetic,CLAHE,1.0,32.8
+blurred,image028.jpg,0,synthetic,CLAHE blend (ours),1.0,255.9
+blurred,image028.jpg,0,synthetic,Gamma,1.0,50.6
+blurred,image028.jpg,0,synthetic,Laplacian,0.25,45.4
+blurred,image028.jpg,0,synthetic,Local USM (ours),1.0,482.2
+blurred,image028.jpg,0,synthetic,USM,0.875,68.9
+blurred,image030.jpg,0,-,None,1.0,0.5
+blurred,image030.jpg,0,real,CLAHE,0.875,54.5
+blurred,image030.jpg,0,real,CLAHE blend (ours),1.0,311.2
+blurred,image030.jpg,0,real,Gamma,0.875,59.0
+blurred,image030.jpg,0,real,Laplacian,1.0,76.5
+blurred,image030.jpg,0,real,Local USM (ours),0.875,712.8
+blurred,image030.jpg,0,real,USM,1.0,53.9
+blurred,image030.jpg,0,synthetic,CLAHE,0.125,66.2
+blurred,image030.jpg,0,synthetic,CLAHE blend (ours),0.875,342.3
+blurred,image030.jpg,0,synthetic,Gamma,1.0,59.5
+blurred,image030.jpg,0,synthetic,Laplacian,1.0,69.7
+blurred,image030.jpg,0,synthetic,Local USM (ours),1.0,729.0
+blurred,image030.jpg,0,synthetic,USM,0.875,94.5
+blurred,image031.jpg,0,-,None,0.0,0.8
+blurred,image031.jpg,0,real,CLAHE,0.0,47.3
+blurred,image031.jpg,0,real,CLAHE blend (ours),0.0,318.3
+blurred,image031.jpg,0,real,Gamma,0.0,66.7
+blurred,image031.jpg,0,real,Laplacian,0.0,83.5
+blurred,image031.jpg,0,real,Local USM (ours),0.0,739.8
+blurred,image031.jpg,0,real,USM,0.0,54.3
+blurred,image031.jpg,0,synthetic,CLAHE,0.0,52.9
+blurred,image031.jpg,0,synthetic,CLAHE blend (ours),0.0,288.8
+blurred,image031.jpg,0,synthetic,Gamma,0.0,46.2
+blurred,image031.jpg,0,synthetic,Laplacian,0.75,56.2
+blurred,image031.jpg,0,synthetic,Local USM (ours),0.0,727.1
+blurred,image031.jpg,0,synthetic,USM,1.0,76.5
+blurred,image033.jpg,0,-,None,1.0,0.7
+blurred,image033.jpg,0,real,CLAHE,1.0,42.7
+blurred,image033.jpg,0,real,CLAHE blend (ours),1.0,334.3
+blurred,image033.jpg,0,real,Gamma,0.0,53.4
+blurred,image033.jpg,0,real,Laplacian,1.0,78.5
+blurred,image033.jpg,0,real,Local USM (ours),1.0,742.7
+blurred,image033.jpg,0,real,USM,1.0,88.6
+blurred,image033.jpg,0,synthetic,CLAHE,1.0,52.2
+blurred,image033.jpg,0,synthetic,CLAHE blend (ours),1.0,335.4
+blurred,image033.jpg,0,synthetic,Gamma,0.0,53.2
+blurred,image033.jpg,0,synthetic,Laplacian,0.0,78.7
+blurred,image033.jpg,0,synthetic,Local USM (ours),0.0,692.9
+blurred,image033.jpg,0,synthetic,USM,0.0,80.0
+blurred,image034.jpg,0,-,None,1.0,0.9
+blurred,image034.jpg,0,real,CLAHE,1.0,109.3
+blurred,image034.jpg,0,real,CLAHE blend (ours),1.0,359.9
+blurred,image034.jpg,0,real,Gamma,1.0,86.5
+blurred,image034.jpg,0,real,Laplacian,1.0,94.3
+blurred,image034.jpg,0,real,Local USM (ours),1.0,982.4
+blurred,image034.jpg,0,real,USM,1.0,69.3
+blurred,image034.jpg,0,synthetic,CLAHE,1.0,57.5
+blurred,image034.jpg,0,synthetic,CLAHE blend (ours),1.0,446.6
+blurred,image034.jpg,0,synthetic,Gamma,0.0,70.7
+blurred,image034.jpg,0,synthetic,Laplacian,0.0,109.7
+blurred,image034.jpg,0,synthetic,Local USM (ours),0.0,1001.6
+blurred,image034.jpg,0,synthetic,USM,0.0,110.6
+blurred,image036.jpg,0,-,None,0.0,0.5
+blurred,image036.jpg,0,real,CLAHE,0.0,37.4
+blurred,image036.jpg,0,real,CLAHE blend (ours),0.0,281.1
+blurred,image036.jpg,0,real,Gamma,0.0,36.6
+blurred,image036.jpg,0,real,Laplacian,0.0,65.3
+blurred,image036.jpg,0,real,Local USM (ours),0.0,612.0
+blurred,image036.jpg,0,real,USM,0.0,58.2
+blurred,image036.jpg,0,synthetic,CLAHE,0.0,46.5
+blurred,image036.jpg,0,synthetic,CLAHE blend (ours),0.0,298.3
+blurred,image036.jpg,0,synthetic,Gamma,0.0,41.0
+blurred,image036.jpg,0,synthetic,Laplacian,0.0,51.8
+blurred,image036.jpg,0,synthetic,Local USM (ours),0.0,600.3
+blurred,image036.jpg,0,synthetic,USM,0.0,63.2
+blurred,image037.jpg,0,-,None,0.0,0.1
+blurred,image037.jpg,0,real,CLAHE,0.0,7.5
+blurred,image037.jpg,0,real,CLAHE blend (ours),0.0,50.4
+blurred,image037.jpg,0,real,Gamma,0.0,16.5
+blurred,image037.jpg,0,real,Laplacian,0.0,20.0
+blurred,image037.jpg,0,real,Local USM (ours),0.0,112.0
+blurred,image037.jpg,0,real,USM,0.0,11.9
+blurred,image037.jpg,0,synthetic,CLAHE,0.0,10.2
+blurred,image037.jpg,0,synthetic,CLAHE blend (ours),0.0,46.7
+blurred,image037.jpg,0,synthetic,Gamma,0.0,9.3
+blurred,image037.jpg,0,synthetic,Laplacian,0.0,10.3
+blurred,image037.jpg,0,synthetic,Local USM (ours),0.0,95.1
+blurred,image037.jpg,0,synthetic,USM,0.0,10.9
+blurred,image040.jpg,0,-,None,0.0,0.1
+blurred,image040.jpg,0,real,CLAHE,0.0,8.5
+blurred,image040.jpg,0,real,CLAHE blend (ours),0.0,57.4
+blurred,image040.jpg,0,real,Gamma,0.0,9.0
+blurred,image040.jpg,0,real,Laplacian,0.0,15.2
+blurred,image040.jpg,0,real,Local USM (ours),0.0,119.5
+blurred,image040.jpg,0,real,USM,0.0,8.0
+blurred,image040.jpg,0,synthetic,CLAHE,0.0,9.4
+blurred,image040.jpg,0,synthetic,CLAHE blend (ours),0.0,47.8
+blurred,image040.jpg,0,synthetic,Gamma,0.0,20.6
+blurred,image040.jpg,0,synthetic,Laplacian,0.0,10.7
+blurred,image040.jpg,0,synthetic,Local USM (ours),0.0,109.4
+blurred,image040.jpg,0,synthetic,USM,0.0,20.3
+blurred,image042.jpg,0,-,None,0.0,0.0
+blurred,image042.jpg,0,real,CLAHE,0.0,1.9
+blurred,image042.jpg,0,real,CLAHE blend (ours),0.0,15.9
+blurred,image042.jpg,0,real,Gamma,0.0,3.5
+blurred,image042.jpg,0,real,Laplacian,0.0,3.6
+blurred,image042.jpg,0,real,Local USM (ours),0.0,34.1
+blurred,image042.jpg,0,real,USM,0.0,3.1
+blurred,image042.jpg,0,synthetic,CLAHE,0.0,2.9
+blurred,image042.jpg,0,synthetic,CLAHE blend (ours),0.0,13.4
+blurred,image042.jpg,0,synthetic,Gamma,0.0,1.7
+blurred,image042.jpg,0,synthetic,Laplacian,0.0,2.2
+blurred,image042.jpg,0,synthetic,Local USM (ours),0.0,38.9
+blurred,image042.jpg,0,synthetic,USM,0.0,2.8
+blurred,image043.jpg,0,-,None,0.0,0.2
+blurred,image043.jpg,0,real,CLAHE,0.0,10.2
+blurred,image043.jpg,0,real,CLAHE blend (ours),0.0,104.2
+blurred,image043.jpg,0,real,Gamma,0.0,11.2
+blurred,image043.jpg,0,real,Laplacian,0.0,20.2
+blurred,image043.jpg,0,real,Local USM (ours),0.0,162.0
+blurred,image043.jpg,0,real,USM,0.0,16.8
+blurred,image043.jpg,0,synthetic,CLAHE,0.0,11.9
+blurred,image043.jpg,0,synthetic,CLAHE blend (ours),0.0,84.9
+blurred,image043.jpg,0,synthetic,Gamma,0.0,12.8
+blurred,image043.jpg,0,synthetic,Laplacian,0.0,14.2
+blurred,image043.jpg,0,synthetic,Local USM (ours),0.0,162.2
+blurred,image043.jpg,0,synthetic,USM,0.0,16.9
+blurred,image044.jpg,0,-,None,0.0,0.0
+blurred,image044.jpg,0,real,CLAHE,0.0,10.6
+blurred,image044.jpg,0,real,CLAHE blend (ours),0.0,76.3
+blurred,image044.jpg,0,real,Gamma,0.0,19.2
+blurred,image044.jpg,0,real,Laplacian,0.0,15.1
+blurred,image044.jpg,0,real,Local USM (ours),0.0,173.9
+blurred,image044.jpg,0,real,USM,0.0,18.6
+blurred,image044.jpg,0,synthetic,CLAHE,0.0,9.1
+blurred,image044.jpg,0,synthetic,CLAHE blend (ours),0.0,93.5
+blurred,image044.jpg,0,synthetic,Gamma,0.0,20.8
+blurred,image044.jpg,0,synthetic,Laplacian,0.25,15.3
+blurred,image044.jpg,0,synthetic,Local USM (ours),0.0,185.0
+blurred,image044.jpg,0,synthetic,USM,0.25,19.1
+brightness,image002.jpg,0,-,None,0.375,0.6
+brightness,image002.jpg,0,real,CLAHE,0.125,67.3
+brightness,image002.jpg,0,real,CLAHE blend (ours),0.375,331.0
+brightness,image002.jpg,0,real,Gamma,0.0,82.3
+brightness,image002.jpg,0,real,Laplacian,0.25,72.0
+brightness,image002.jpg,0,real,Local USM (ours),0.375,770.9
+brightness,image002.jpg,0,real,USM,0.25,58.0
+brightness,image002.jpg,0,synthetic,CLAHE,0.75,43.6
+brightness,image002.jpg,0,synthetic,CLAHE blend (ours),0.25,296.2
+brightness,image002.jpg,0,synthetic,Gamma,0.0,53.3
+brightness,image002.jpg,0,synthetic,Laplacian,0.0,53.5
+brightness,image002.jpg,0,synthetic,Local USM (ours),0.375,672.4
+brightness,image002.jpg,0,synthetic,USM,0.0,88.2
+brightness,image002.jpg,1,-,None,0.75,0.6
+brightness,image002.jpg,1,real,CLAHE,1.0,67.3
+brightness,image002.jpg,1,real,CLAHE blend (ours),0.75,331.0
+brightness,image002.jpg,1,real,Gamma,0.75,82.3
+brightness,image002.jpg,1,real,Laplacian,0.75,72.0
+brightness,image002.jpg,1,real,Local USM (ours),0.75,770.9
+brightness,image002.jpg,1,real,USM,0.75,58.0
+brightness,image002.jpg,1,synthetic,CLAHE,1.0,43.6
+brightness,image002.jpg,1,synthetic,CLAHE blend (ours),0.875,296.2
+brightness,image002.jpg,1,synthetic,Gamma,0.25,53.3
+brightness,image002.jpg,1,synthetic,Laplacian,0.25,53.5
+brightness,image002.jpg,1,synthetic,Local USM (ours),0.875,672.4
+brightness,image002.jpg,1,synthetic,USM,0.625,88.2
+brightness,image002.jpg,2,-,None,0.75,0.6
+brightness,image002.jpg,2,real,CLAHE,1.0,67.3
+brightness,image002.jpg,2,real,CLAHE blend (ours),0.75,331.0
+brightness,image002.jpg,2,real,Gamma,0.75,82.3
+brightness,image002.jpg,2,real,Laplacian,0.75,72.0
+brightness,image002.jpg,2,real,Local USM (ours),0.75,770.9
+brightness,image002.jpg,2,real,USM,0.75,58.0
+brightness,image002.jpg,2,synthetic,CLAHE,1.0,43.6
+brightness,image002.jpg,2,synthetic,CLAHE blend (ours),0.875,296.2
+brightness,image002.jpg,2,synthetic,Gamma,0.25,53.3
+brightness,image002.jpg,2,synthetic,Laplacian,0.25,53.5
+brightness,image002.jpg,2,synthetic,Local USM (ours),0.875,672.4
+brightness,image002.jpg,2,synthetic,USM,0.625,88.2
+brightness,image002.jpg,3,-,None,0.25,0.6
+brightness,image002.jpg,3,real,CLAHE,0.25,67.3
+brightness,image002.jpg,3,real,CLAHE blend (ours),0.25,331.0
+brightness,image002.jpg,3,real,Gamma,0.125,82.3
+brightness,image002.jpg,3,real,Laplacian,0.25,72.0
+brightness,image002.jpg,3,real,Local USM (ours),0.25,770.9
+brightness,image002.jpg,3,real,USM,0.25,58.0
+brightness,image002.jpg,3,synthetic,CLAHE,0.25,43.6
+brightness,image002.jpg,3,synthetic,CLAHE blend (ours),0.25,296.2
+brightness,image002.jpg,3,synthetic,Gamma,0.0,53.3
+brightness,image002.jpg,3,synthetic,Laplacian,0.0,53.5
+brightness,image002.jpg,3,synthetic,Local USM (ours),0.125,672.4
+brightness,image002.jpg,3,synthetic,USM,0.25,88.2
+brightness,image003.jpg,0,-,None,0.75,0.7
+brightness,image003.jpg,0,real,CLAHE,0.75,47.2
+brightness,image003.jpg,0,real,CLAHE blend (ours),0.875,328.2
+brightness,image003.jpg,0,real,Gamma,0.875,58.2
+brightness,image003.jpg,0,real,Laplacian,0.75,78.4
+brightness,image003.jpg,0,real,Local USM (ours),0.75,848.7
+brightness,image003.jpg,0,real,USM,0.75,73.4
+brightness,image003.jpg,0,synthetic,CLAHE,0.25,55.7
+brightness,image003.jpg,0,synthetic,CLAHE blend (ours),0.25,321.7
+brightness,image003.jpg,0,synthetic,Gamma,0.25,49.6
+brightness,image003.jpg,0,synthetic,Laplacian,0.0,62.0
+brightness,image003.jpg,0,synthetic,Local USM (ours),0.75,743.7
+brightness,image003.jpg,0,synthetic,USM,0.125,107.8
+brightness,image003.jpg,1,-,None,0.5,0.7
+brightness,image003.jpg,1,real,CLAHE,0.5,47.2
+brightness,image003.jpg,1,real,CLAHE blend (ours),0.5,328.2
+brightness,image003.jpg,1,real,Gamma,1.0,58.2
+brightness,image003.jpg,1,real,Laplacian,0.5,78.4
+brightness,image003.jpg,1,real,Local USM (ours),0.5,848.7
+brightness,image003.jpg,1,real,USM,1.0,73.4
+brightness,image003.jpg,1,synthetic,CLAHE,0.375,55.7
+brightness,image003.jpg,1,synthetic,CLAHE blend (ours),0.5,321.7
+brightness,image003.jpg,1,synthetic,Gamma,0.375,49.6
+brightness,image003.jpg,1,synthetic,Laplacian,0.0,62.0
+brightness,image003.jpg,1,synthetic,Local USM (ours),0.5,743.7
+brightness,image003.jpg,1,synthetic,USM,0.125,107.8
+brightness,image003.jpg,2,-,None,0.125,0.7
+brightness,image003.jpg,2,real,CLAHE,0.0,47.2
+brightness,image003.jpg,2,real,CLAHE blend (ours),0.125,328.2
+brightness,image003.jpg,2,real,Gamma,0.625,58.2
+brightness,image003.jpg,2,real,Laplacian,0.125,78.4
+brightness,image003.jpg,2,real,Local USM (ours),0.125,848.7
+brightness,image003.jpg,2,real,USM,0.125,73.4
+brightness,image003.jpg,2,synthetic,CLAHE,0.0,55.7
+brightness,image003.jpg,2,synthetic,CLAHE blend (ours),0.0,321.7
+brightness,image003.jpg,2,synthetic,Gamma,0.375,49.6
+brightness,image003.jpg,2,synthetic,Laplacian,0.0,62.0
+brightness,image003.jpg,2,synthetic,Local USM (ours),0.25,743.7
+brightness,image003.jpg,2,synthetic,USM,0.0,107.8
+brightness,image004.jpg,0,-,None,0.75,0.7
+brightness,image004.jpg,0,real,CLAHE,0.625,47.1
+brightness,image004.jpg,0,real,CLAHE blend (ours),1.0,287.8
+brightness,image004.jpg,0,real,Gamma,0.625,52.1
+brightness,image004.jpg,0,real,Laplacian,0.75,74.7
+brightness,image004.jpg,0,real,Local USM (ours),0.875,764.7
+brightness,image004.jpg,0,real,USM,0.875,60.6
+brightness,image004.jpg,0,synthetic,CLAHE,0.875,51.0
+brightness,image004.jpg,0,synthetic,CLAHE blend (ours),0.625,332.6
+brightness,image004.jpg,0,synthetic,Gamma,0.25,54.1
+brightness,image004.jpg,0,synthetic,Laplacian,0.0,75.6
+brightness,image004.jpg,0,synthetic,Local USM (ours),0.75,691.5
+brightness,image004.jpg,0,synthetic,USM,0.125,97.0
+brightness,image004.jpg,1,-,None,1.0,0.7
+brightness,image004.jpg,1,real,CLAHE,0.875,47.1
+brightness,image004.jpg,1,real,CLAHE blend (ours),0.875,287.8
+brightness,image004.jpg,1,real,Gamma,1.0,52.1
+brightness,image004.jpg,1,real,Laplacian,1.0,74.7
+brightness,image004.jpg,1,real,Local USM (ours),1.0,764.7
+brightness,image004.jpg,1,real,USM,1.0,60.6
+brightness,image004.jpg,1,synthetic,CLAHE,0.75,51.0
+brightness,image004.jpg,1,synthetic,CLAHE blend (ours),1.0,332.6
+brightness,image004.jpg,1,synthetic,Gamma,0.875,54.1
+brightness,image004.jpg,1,synthetic,Laplacian,0.125,75.6
+brightness,image004.jpg,1,synthetic,Local USM (ours),1.0,691.5
+brightness,image004.jpg,1,synthetic,USM,0.125,97.0
+brightness,image004.jpg,2,-,None,0.75,0.7
+brightness,image004.jpg,2,real,CLAHE,0.875,47.1
+brightness,image004.jpg,2,real,CLAHE blend (ours),0.75,287.8
+brightness,image004.jpg,2,real,Gamma,0.875,52.1
+brightness,image004.jpg,2,real,Laplacian,0.75,74.7
+brightness,image004.jpg,2,real,Local USM (ours),0.75,764.7
+brightness,image004.jpg,2,real,USM,0.875,60.6
+brightness,image004.jpg,2,synthetic,CLAHE,0.25,51.0
+brightness,image004.jpg,2,synthetic,CLAHE blend (ours),0.375,332.6
+brightness,image004.jpg,2,synthetic,Gamma,0.0,54.1
+brightness,image004.jpg,2,synthetic,Laplacian,0.0,75.6
+brightness,image004.jpg,2,synthetic,Local USM (ours),0.75,691.5
+brightness,image004.jpg,2,synthetic,USM,0.0,97.0
+brightness,image009.jpg,0,-,None,0.125,0.7
+brightness,image009.jpg,0,real,CLAHE,0.125,59.3
+brightness,image009.jpg,0,real,CLAHE blend (ours),0.0,301.3
+brightness,image009.jpg,0,real,Gamma,0.25,54.3
+brightness,image009.jpg,0,real,Laplacian,0.125,75.6
+brightness,image009.jpg,0,real,Local USM (ours),0.125,751.0
+brightness,image009.jpg,0,real,USM,0.25,60.9
+brightness,image009.jpg,0,synthetic,CLAHE,0.125,43.1
+brightness,image009.jpg,0,synthetic,CLAHE blend (ours),0.0,327.8
+brightness,image009.jpg,0,synthetic,Gamma,0.125,38.1
+brightness,image009.jpg,0,synthetic,Laplacian,0.0,54.7
+brightness,image009.jpg,0,synthetic,Local USM (ours),0.75,667.2
+brightness,image009.jpg,0,synthetic,USM,0.0,89.4
+brightness,image009.jpg,1,-,None,0.625,0.7
+brightness,image009.jpg,1,real,CLAHE,0.0,59.3
+brightness,image009.jpg,1,real,CLAHE blend (ours),0.0,301.3
+brightness,image009.jpg,1,real,Gamma,0.5,54.3
+brightness,image009.jpg,1,real,Laplacian,0.625,75.6
+brightness,image009.jpg,1,real,Local USM (ours),0.625,751.0
+brightness,image009.jpg,1,real,USM,0.625,60.9
+brightness,image009.jpg,1,synthetic,CLAHE,0.0,43.1
+brightness,image009.jpg,1,synthetic,CLAHE blend (ours),0.0,327.8
+brightness,image009.jpg,1,synthetic,Gamma,0.875,38.1
+brightness,image009.jpg,1,synthetic,Laplacian,0.0,54.7
+brightness,image009.jpg,1,synthetic,Local USM (ours),0.25,667.2
+brightness,image009.jpg,1,synthetic,USM,0.0,89.4
+brightness,image009.jpg,2,-,None,0.0,0.7
+brightness,image009.jpg,2,real,CLAHE,0.0,59.3
+brightness,image009.jpg,2,real,CLAHE blend (ours),0.0,301.3
+brightness,image009.jpg,2,real,Gamma,0.0,54.3
+brightness,image009.jpg,2,real,Laplacian,0.0,75.6
+brightness,image009.jpg,2,real,Local USM (ours),0.0,751.0
+brightness,image009.jpg,2,real,USM,0.0,60.9
+brightness,image009.jpg,2,synthetic,CLAHE,0.0,43.1
+brightness,image009.jpg,2,synthetic,CLAHE blend (ours),0.0,327.8
+brightness,image009.jpg,2,synthetic,Gamma,0.375,38.1
+brightness,image009.jpg,2,synthetic,Laplacian,0.0,54.7
+brightness,image009.jpg,2,synthetic,Local USM (ours),0.0,667.2
+brightness,image009.jpg,2,synthetic,USM,0.0,89.4
+brightness,image010.jpg,0,-,None,0.0,0.9
+brightness,image010.jpg,0,real,CLAHE,0.0,42.6
+brightness,image010.jpg,0,real,CLAHE blend (ours),0.125,290.3
+brightness,image010.jpg,0,real,Gamma,0.0,53.7
+brightness,image010.jpg,0,real,Laplacian,0.0,80.7
+brightness,image010.jpg,0,real,Local USM (ours),0.0,820.9
+brightness,image010.jpg,0,real,USM,0.0,66.8
+brightness,image010.jpg,0,synthetic,CLAHE,0.0,55.1
+brightness,image010.jpg,0,synthetic,CLAHE blend (ours),0.0,323.0
+brightness,image010.jpg,0,synthetic,Gamma,0.125,49.3
+brightness,image010.jpg,0,synthetic,Laplacian,0.0,61.6
+brightness,image010.jpg,0,synthetic,Local USM (ours),0.0,648.2
+brightness,image010.jpg,0,synthetic,USM,0.0,73.4
+brightness,image010.jpg,1,-,None,0.0,0.9
+brightness,image010.jpg,1,real,CLAHE,0.0,42.6
+brightness,image010.jpg,1,real,CLAHE blend (ours),0.0,290.3
+brightness,image010.jpg,1,real,Gamma,0.0,53.7
+brightness,image010.jpg,1,real,Laplacian,0.0,80.7
+brightness,image010.jpg,1,real,Local USM (ours),0.0,820.9
+brightness,image010.jpg,1,real,USM,0.0,66.8
+brightness,image010.jpg,1,synthetic,CLAHE,0.0,55.1
+brightness,image010.jpg,1,synthetic,CLAHE blend (ours),0.0,323.0
+brightness,image010.jpg,1,synthetic,Gamma,0.0,49.3
+brightness,image010.jpg,1,synthetic,Laplacian,0.0,61.6
+brightness,image010.jpg,1,synthetic,Local USM (ours),0.0,648.2
+brightness,image010.jpg,1,synthetic,USM,0.0,73.4
+brightness,image010.jpg,2,-,None,0.125,0.9
+brightness,image010.jpg,2,real,CLAHE,0.0,42.6
+brightness,image010.jpg,2,real,CLAHE blend (ours),0.0,290.3
+brightness,image010.jpg,2,real,Gamma,0.0,53.7
+brightness,image010.jpg,2,real,Laplacian,0.125,80.7
+brightness,image010.jpg,2,real,Local USM (ours),0.125,820.9
+brightness,image010.jpg,2,real,USM,0.125,66.8
+brightness,image010.jpg,2,synthetic,CLAHE,0.0,55.1
+brightness,image010.jpg,2,synthetic,CLAHE blend (ours),0.0,323.0
+brightness,image010.jpg,2,synthetic,Gamma,0.0,49.3
+brightness,image010.jpg,2,synthetic,Laplacian,0.0,61.6
+brightness,image010.jpg,2,synthetic,Local USM (ours),0.0,648.2
+brightness,image010.jpg,2,synthetic,USM,0.0,73.4
+brightness,image011.jpg,0,-,None,0.0,0.5
+brightness,image011.jpg,0,real,CLAHE,0.0,45.3
+brightness,image011.jpg,0,real,CLAHE blend (ours),0.0,333.7
+brightness,image011.jpg,0,real,Gamma,0.0,42.0
+brightness,image011.jpg,0,real,Laplacian,0.0,83.5
+brightness,image011.jpg,0,real,Local USM (ours),0.0,771.4
+brightness,image011.jpg,0,real,USM,0.0,53.7
+brightness,image011.jpg,0,synthetic,CLAHE,0.0,62.2
+brightness,image011.jpg,0,synthetic,CLAHE blend (ours),0.0,342.3
+brightness,image011.jpg,0,synthetic,Gamma,0.0,53.6
+brightness,image011.jpg,0,synthetic,Laplacian,0.0,68.6
+brightness,image011.jpg,0,synthetic,Local USM (ours),0.0,703.5
+brightness,image011.jpg,0,synthetic,USM,0.0,77.7
+brightness,image011.jpg,1,-,None,0.0,0.5
+brightness,image011.jpg,1,real,CLAHE,0.0,45.3
+brightness,image011.jpg,1,real,CLAHE blend (ours),0.0,333.7
+brightness,image011.jpg,1,real,Gamma,0.0,42.0
+brightness,image011.jpg,1,real,Laplacian,0.0,83.5
+brightness,image011.jpg,1,real,Local USM (ours),0.0,771.4
+brightness,image011.jpg,1,real,USM,0.0,53.7
+brightness,image011.jpg,1,synthetic,CLAHE,0.0,62.2
+brightness,image011.jpg,1,synthetic,CLAHE blend (ours),0.0,342.3
+brightness,image011.jpg,1,synthetic,Gamma,0.0,53.6
+brightness,image011.jpg,1,synthetic,Laplacian,0.0,68.6
+brightness,image011.jpg,1,synthetic,Local USM (ours),0.0,703.5
+brightness,image011.jpg,1,synthetic,USM,0.0,77.7
+brightness,image011.jpg,2,-,None,0.0,0.5
+brightness,image011.jpg,2,real,CLAHE,0.0,45.3
+brightness,image011.jpg,2,real,CLAHE blend (ours),0.0,333.7
+brightness,image011.jpg,2,real,Gamma,0.0,42.0
+brightness,image011.jpg,2,real,Laplacian,0.0,83.5
+brightness,image011.jpg,2,real,Local USM (ours),0.0,771.4
+brightness,image011.jpg,2,real,USM,0.0,53.7
+brightness,image011.jpg,2,synthetic,CLAHE,0.0,62.2
+brightness,image011.jpg,2,synthetic,CLAHE blend (ours),0.0,342.3
+brightness,image011.jpg,2,synthetic,Gamma,0.0,53.6
+brightness,image011.jpg,2,synthetic,Laplacian,0.0,68.6
+brightness,image011.jpg,2,synthetic,Local USM (ours),0.0,703.5
+brightness,image011.jpg,2,synthetic,USM,0.0,77.7
+brightness,image014.jpg,0,-,None,0.0,0.8
+brightness,image014.jpg,0,real,CLAHE,0.0,45.4
+brightness,image014.jpg,0,real,CLAHE blend (ours),0.0,321.7
+brightness,image014.jpg,0,real,Gamma,0.0,54.5
+brightness,image014.jpg,0,real,Laplacian,0.0,69.6
+brightness,image014.jpg,0,real,Local USM (ours),0.0,693.6
+brightness,image014.jpg,0,real,USM,0.0,70.8
+brightness,image014.jpg,0,synthetic,CLAHE,0.0,53.5
+brightness,image014.jpg,0,synthetic,CLAHE blend (ours),0.0,346.4
+brightness,image014.jpg,0,synthetic,Gamma,0.0,51.9
+brightness,image014.jpg,0,synthetic,Laplacian,0.0,67.9
+brightness,image014.jpg,0,synthetic,Local USM (ours),0.0,779.7
+brightness,image014.jpg,0,synthetic,USM,0.0,87.7
+brightness,image014.jpg,1,-,None,0.0,0.8
+brightness,image014.jpg,1,real,CLAHE,0.0,45.4
+brightness,image014.jpg,1,real,CLAHE blend (ours),0.0,321.7
+brightness,image014.jpg,1,real,Gamma,0.0,54.5
+brightness,image014.jpg,1,real,Laplacian,0.0,69.6
+brightness,image014.jpg,1,real,Local USM (ours),0.0,693.6
+brightness,image014.jpg,1,real,USM,0.0,70.8
+brightness,image014.jpg,1,synthetic,CLAHE,0.0,53.5
+brightness,image014.jpg,1,synthetic,CLAHE blend (ours),0.0,346.4
+brightness,image014.jpg,1,synthetic,Gamma,0.0,51.9
+brightness,image014.jpg,1,synthetic,Laplacian,0.0,67.9
+brightness,image014.jpg,1,synthetic,Local USM (ours),0.0,779.7
+brightness,image014.jpg,1,synthetic,USM,0.0,87.7
+brightness,image014.jpg,2,-,None,0.0,0.8
+brightness,image014.jpg,2,real,CLAHE,0.0,45.4
+brightness,image014.jpg,2,real,CLAHE blend (ours),0.0,321.7
+brightness,image014.jpg,2,real,Gamma,0.0,54.5
+brightness,image014.jpg,2,real,Laplacian,0.0,69.6
+brightness,image014.jpg,2,real,Local USM (ours),0.0,693.6
+brightness,image014.jpg,2,real,USM,0.0,70.8
+brightness,image014.jpg,2,synthetic,CLAHE,0.0,53.5
+brightness,image014.jpg,2,synthetic,CLAHE blend (ours),0.0,346.4
+brightness,image014.jpg,2,synthetic,Gamma,0.0,51.9
+brightness,image014.jpg,2,synthetic,Laplacian,0.0,67.9
+brightness,image014.jpg,2,synthetic,Local USM (ours),0.0,779.7
+brightness,image014.jpg,2,synthetic,USM,0.0,87.7
+brightness,image015.jpg,0,-,None,0.0,0.6
+brightness,image015.jpg,0,real,CLAHE,0.0,44.3
+brightness,image015.jpg,0,real,CLAHE blend (ours),0.0,307.7
+brightness,image015.jpg,0,real,Gamma,0.0,60.2
+brightness,image015.jpg,0,real,Laplacian,0.0,70.9
+brightness,image015.jpg,0,real,Local USM (ours),0.0,686.8
+brightness,image015.jpg,0,real,USM,0.0,75.2
+brightness,image015.jpg,0,synthetic,CLAHE,0.0,47.6
+brightness,image015.jpg,0,synthetic,CLAHE blend (ours),0.0,291.8
+brightness,image015.jpg,0,synthetic,Gamma,0.0,71.9
+brightness,image015.jpg,0,synthetic,Laplacian,0.0,74.3
+brightness,image015.jpg,0,synthetic,Local USM (ours),0.0,718.9
+brightness,image015.jpg,0,synthetic,USM,0.0,80.0
+brightness,image015.jpg,1,-,None,0.0,0.6
+brightness,image015.jpg,1,real,CLAHE,0.0,44.3
+brightness,image015.jpg,1,real,CLAHE blend (ours),0.0,307.7
+brightness,image015.jpg,1,real,Gamma,0.0,60.2
+brightness,image015.jpg,1,real,Laplacian,0.0,70.9
+brightness,image015.jpg,1,real,Local USM (ours),0.0,686.8
+brightness,image015.jpg,1,real,USM,0.0,75.2
+brightness,image015.jpg,1,synthetic,CLAHE,0.0,47.6
+brightness,image015.jpg,1,synthetic,CLAHE blend (ours),0.0,291.8
+brightness,image015.jpg,1,synthetic,Gamma,0.0,71.9
+brightness,image015.jpg,1,synthetic,Laplacian,0.0,74.3
+brightness,image015.jpg,1,synthetic,Local USM (ours),0.0,718.9
+brightness,image015.jpg,1,synthetic,USM,0.0,80.0
+brightness,image015.jpg,2,-,None,0.0,0.6
+brightness,image015.jpg,2,real,CLAHE,0.0,44.3
+brightness,image015.jpg,2,real,CLAHE blend (ours),0.0,307.7
+brightness,image015.jpg,2,real,Gamma,0.0,60.2
+brightness,image015.jpg,2,real,Laplacian,0.0,70.9
+brightness,image015.jpg,2,real,Local USM (ours),0.0,686.8
+brightness,image015.jpg,2,real,USM,0.0,75.2
+brightness,image015.jpg,2,synthetic,CLAHE,0.0,47.6
+brightness,image015.jpg,2,synthetic,CLAHE blend (ours),0.0,291.8
+brightness,image015.jpg,2,synthetic,Gamma,0.0,71.9
+brightness,image015.jpg,2,synthetic,Laplacian,0.0,74.3
+brightness,image015.jpg,2,synthetic,Local USM (ours),0.0,718.9
+brightness,image015.jpg,2,synthetic,USM,0.0,80.0
+brightness,image016.jpg,0,-,None,0.0,0.5
+brightness,image016.jpg,0,real,CLAHE,0.0,37.9
+brightness,image016.jpg,0,real,CLAHE blend (ours),0.0,308.7
+brightness,image016.jpg,0,real,Gamma,0.0,49.8
+brightness,image016.jpg,0,real,Laplacian,0.0,76.5
+brightness,image016.jpg,0,real,Local USM (ours),0.0,685.4
+brightness,image016.jpg,0,real,USM,0.0,62.6
+brightness,image016.jpg,0,synthetic,CLAHE,0.0,43.3
+brightness,image016.jpg,0,synthetic,CLAHE blend (ours),0.0,337.6
+brightness,image016.jpg,0,synthetic,Gamma,0.0,65.5
+brightness,image016.jpg,0,synthetic,Laplacian,0.0,70.0
+brightness,image016.jpg,0,synthetic,Local USM (ours),0.0,693.7
+brightness,image016.jpg,0,synthetic,USM,0.0,73.0
+brightness,image016.jpg,1,-,None,0.0,0.5
+brightness,image016.jpg,1,real,CLAHE,0.0,37.9
+brightness,image016.jpg,1,real,CLAHE blend (ours),0.0,308.7
+brightness,image016.jpg,1,real,Gamma,0.0,49.8
+brightness,image016.jpg,1,real,Laplacian,0.0,76.5
+brightness,image016.jpg,1,real,Local USM (ours),0.0,685.4
+brightness,image016.jpg,1,real,USM,0.0,62.6
+brightness,image016.jpg,1,synthetic,CLAHE,0.0,43.3
+brightness,image016.jpg,1,synthetic,CLAHE blend (ours),0.0,337.6
+brightness,image016.jpg,1,synthetic,Gamma,0.0,65.5
+brightness,image016.jpg,1,synthetic,Laplacian,0.0,70.0
+brightness,image016.jpg,1,synthetic,Local USM (ours),0.0,693.7
+brightness,image016.jpg,1,synthetic,USM,0.0,73.0
+brightness,image016.jpg,2,-,None,0.0,0.5
+brightness,image016.jpg,2,real,CLAHE,0.0,37.9
+brightness,image016.jpg,2,real,CLAHE blend (ours),0.0,308.7
+brightness,image016.jpg,2,real,Gamma,0.0,49.8
+brightness,image016.jpg,2,real,Laplacian,0.0,76.5
+brightness,image016.jpg,2,real,Local USM (ours),0.0,685.4
+brightness,image016.jpg,2,real,USM,0.0,62.6
+brightness,image016.jpg,2,synthetic,CLAHE,0.0,43.3
+brightness,image016.jpg,2,synthetic,CLAHE blend (ours),0.0,337.6
+brightness,image016.jpg,2,synthetic,Gamma,0.0,65.5
+brightness,image016.jpg,2,synthetic,Laplacian,0.0,70.0
+brightness,image016.jpg,2,synthetic,Local USM (ours),0.0,693.7
+brightness,image016.jpg,2,synthetic,USM,0.0,73.0
+brightness,image017.jpg,0,-,None,0.0,0.6
+brightness,image017.jpg,0,real,CLAHE,0.0,43.2
+brightness,image017.jpg,0,real,CLAHE blend (ours),0.0,284.6
+brightness,image017.jpg,0,real,Gamma,0.0,46.4
+brightness,image017.jpg,0,real,Laplacian,0.0,67.0
+brightness,image017.jpg,0,real,Local USM (ours),0.0,687.6
+brightness,image017.jpg,0,real,USM,0.0,54.0
+brightness,image017.jpg,0,synthetic,CLAHE,0.0,52.9
+brightness,image017.jpg,0,synthetic,CLAHE blend (ours),0.0,312.7
+brightness,image017.jpg,0,synthetic,Gamma,0.0,64.7
+brightness,image017.jpg,0,synthetic,Laplacian,0.0,58.1
+brightness,image017.jpg,0,synthetic,Local USM (ours),0.0,735.2
+brightness,image017.jpg,0,synthetic,USM,0.0,82.6
+brightness,image017.jpg,1,-,None,0.0,0.6
+brightness,image017.jpg,1,real,CLAHE,0.0,43.2
+brightness,image017.jpg,1,real,CLAHE blend (ours),0.0,284.6
+brightness,image017.jpg,1,real,Gamma,0.0,46.4
+brightness,image017.jpg,1,real,Laplacian,0.0,67.0
+brightness,image017.jpg,1,real,Local USM (ours),0.0,687.6
+brightness,image017.jpg,1,real,USM,0.0,54.0
+brightness,image017.jpg,1,synthetic,CLAHE,0.0,52.9
+brightness,image017.jpg,1,synthetic,CLAHE blend (ours),0.0,312.7
+brightness,image017.jpg,1,synthetic,Gamma,0.0,64.7
+brightness,image017.jpg,1,synthetic,Laplacian,0.0,58.1
+brightness,image017.jpg,1,synthetic,Local USM (ours),0.0,735.2
+brightness,image017.jpg,1,synthetic,USM,0.0,82.6
+brightness,image017.jpg,2,-,None,0.0,0.6
+brightness,image017.jpg,2,real,CLAHE,0.0,43.2
+brightness,image017.jpg,2,real,CLAHE blend (ours),0.0,284.6
+brightness,image017.jpg,2,real,Gamma,0.0,46.4
+brightness,image017.jpg,2,real,Laplacian,0.0,67.0
+brightness,image017.jpg,2,real,Local USM (ours),0.0,687.6
+brightness,image017.jpg,2,real,USM,0.0,54.0
+brightness,image017.jpg,2,synthetic,CLAHE,0.0,52.9
+brightness,image017.jpg,2,synthetic,CLAHE blend (ours),0.0,312.7
+brightness,image017.jpg,2,synthetic,Gamma,0.0,64.7
+brightness,image017.jpg,2,synthetic,Laplacian,0.0,58.1
+brightness,image017.jpg,2,synthetic,Local USM (ours),0.0,735.2
+brightness,image017.jpg,2,synthetic,USM,0.0,82.6
+brightness,image018.jpg,0,-,None,0.0,0.5
+brightness,image018.jpg,0,real,CLAHE,0.0,41.8
+brightness,image018.jpg,0,real,CLAHE blend (ours),0.0,334.3
+brightness,image018.jpg,0,real,Gamma,0.0,47.7
+brightness,image018.jpg,0,real,Laplacian,0.0,79.6
+brightness,image018.jpg,0,real,Local USM (ours),0.0,702.1
+brightness,image018.jpg,0,real,USM,0.0,68.0
+brightness,image018.jpg,0,synthetic,CLAHE,0.0,48.2
+brightness,image018.jpg,0,synthetic,CLAHE blend (ours),0.0,301.7
+brightness,image018.jpg,0,synthetic,Gamma,0.0,51.9
+brightness,image018.jpg,0,synthetic,Laplacian,0.0,66.2
+brightness,image018.jpg,0,synthetic,Local USM (ours),0.0,750.8
+brightness,image018.jpg,0,synthetic,USM,0.0,87.3
+brightness,image018.jpg,1,-,None,0.0,0.5
+brightness,image018.jpg,1,real,CLAHE,0.0,41.8
+brightness,image018.jpg,1,real,CLAHE blend (ours),0.0,334.3
+brightness,image018.jpg,1,real,Gamma,0.0,47.7
+brightness,image018.jpg,1,real,Laplacian,0.0,79.6
+brightness,image018.jpg,1,real,Local USM (ours),0.0,702.1
+brightness,image018.jpg,1,real,USM,0.0,68.0
+brightness,image018.jpg,1,synthetic,CLAHE,0.0,48.2
+brightness,image018.jpg,1,synthetic,CLAHE blend (ours),0.0,301.7
+brightness,image018.jpg,1,synthetic,Gamma,0.0,51.9
+brightness,image018.jpg,1,synthetic,Laplacian,0.0,66.2
+brightness,image018.jpg,1,synthetic,Local USM (ours),0.0,750.8
+brightness,image018.jpg,1,synthetic,USM,0.0,87.3
+brightness,image018.jpg,2,-,None,0.0,0.5
+brightness,image018.jpg,2,real,CLAHE,0.0,41.8
+brightness,image018.jpg,2,real,CLAHE blend (ours),0.0,334.3
+brightness,image018.jpg,2,real,Gamma,0.0,47.7
+brightness,image018.jpg,2,real,Laplacian,0.0,79.6
+brightness,image018.jpg,2,real,Local USM (ours),0.0,702.1
+brightness,image018.jpg,2,real,USM,0.0,68.0
+brightness,image018.jpg,2,synthetic,CLAHE,0.0,48.2
+brightness,image018.jpg,2,synthetic,CLAHE blend (ours),0.0,301.7
+brightness,image018.jpg,2,synthetic,Gamma,0.0,51.9
+brightness,image018.jpg,2,synthetic,Laplacian,0.0,66.2
+brightness,image018.jpg,2,synthetic,Local USM (ours),0.0,750.8
+brightness,image018.jpg,2,synthetic,USM,0.0,87.3
+brightness,image020.jpg,0,-,None,0.0,0.6
+brightness,image020.jpg,0,real,CLAHE,0.0,54.7
+brightness,image020.jpg,0,real,CLAHE blend (ours),0.0,313.7
+brightness,image020.jpg,0,real,Gamma,0.0,65.4
+brightness,image020.jpg,0,real,Laplacian,0.0,75.4
+brightness,image020.jpg,0,real,Local USM (ours),0.0,880.1
+brightness,image020.jpg,0,real,USM,0.0,60.4
+brightness,image020.jpg,0,synthetic,CLAHE,0.0,57.2
+brightness,image020.jpg,0,synthetic,CLAHE blend (ours),0.0,342.9
+brightness,image020.jpg,0,synthetic,Gamma,0.0,47.7
+brightness,image020.jpg,0,synthetic,Laplacian,0.0,68.1
+brightness,image020.jpg,0,synthetic,Local USM (ours),0.0,699.1
+brightness,image020.jpg,0,synthetic,USM,0.0,95.4
+brightness,image020.jpg,1,-,None,0.0,0.6
+brightness,image020.jpg,1,real,CLAHE,0.0,54.7
+brightness,image020.jpg,1,real,CLAHE blend (ours),0.0,313.7
+brightness,image020.jpg,1,real,Gamma,0.0,65.4
+brightness,image020.jpg,1,real,Laplacian,0.0,75.4
+brightness,image020.jpg,1,real,Local USM (ours),0.0,880.1
+brightness,image020.jpg,1,real,USM,0.0,60.4
+brightness,image020.jpg,1,synthetic,CLAHE,0.0,57.2
+brightness,image020.jpg,1,synthetic,CLAHE blend (ours),0.0,342.9
+brightness,image020.jpg,1,synthetic,Gamma,0.0,47.7
+brightness,image020.jpg,1,synthetic,Laplacian,0.0,68.1
+brightness,image020.jpg,1,synthetic,Local USM (ours),0.0,699.1
+brightness,image020.jpg,1,synthetic,USM,0.0,95.4
+brightness,image020.jpg,2,-,None,0.0,0.6
+brightness,image020.jpg,2,real,CLAHE,0.0,54.7
+brightness,image020.jpg,2,real,CLAHE blend (ours),0.0,313.7
+brightness,image020.jpg,2,real,Gamma,0.0,65.4
+brightness,image020.jpg,2,real,Laplacian,0.0,75.4
+brightness,image020.jpg,2,real,Local USM (ours),0.0,880.1
+brightness,image020.jpg,2,real,USM,0.0,60.4
+brightness,image020.jpg,2,synthetic,CLAHE,0.0,57.2
+brightness,image020.jpg,2,synthetic,CLAHE blend (ours),0.0,342.9
+brightness,image020.jpg,2,synthetic,Gamma,0.0,47.7
+brightness,image020.jpg,2,synthetic,Laplacian,0.0,68.1
+brightness,image020.jpg,2,synthetic,Local USM (ours),0.0,699.1
+brightness,image020.jpg,2,synthetic,USM,0.0,95.4
+brightness,image021.jpg,0,-,None,0.0,0.8
+brightness,image021.jpg,0,real,CLAHE,0.0,63.7
+brightness,image021.jpg,0,real,CLAHE blend (ours),0.0,309.5
+brightness,image021.jpg,0,real,Gamma,0.0,53.5
+brightness,image021.jpg,0,real,Laplacian,0.0,70.3
+brightness,image021.jpg,0,real,Local USM (ours),0.0,804.4
+brightness,image021.jpg,0,real,USM,0.0,74.4
+brightness,image021.jpg,0,synthetic,CLAHE,0.0,81.1
+brightness,image021.jpg,0,synthetic,CLAHE blend (ours),0.0,322.9
+brightness,image021.jpg,0,synthetic,Gamma,0.0,67.2
+brightness,image021.jpg,0,synthetic,Laplacian,0.0,57.4
+brightness,image021.jpg,0,synthetic,Local USM (ours),0.0,746.8
+brightness,image021.jpg,0,synthetic,USM,0.0,119.8
+brightness,image021.jpg,1,-,None,0.0,0.8
+brightness,image021.jpg,1,real,CLAHE,0.0,63.7
+brightness,image021.jpg,1,real,CLAHE blend (ours),0.0,309.5
+brightness,image021.jpg,1,real,Gamma,0.0,53.5
+brightness,image021.jpg,1,real,Laplacian,0.0,70.3
+brightness,image021.jpg,1,real,Local USM (ours),0.0,804.4
+brightness,image021.jpg,1,real,USM,0.0,74.4
+brightness,image021.jpg,1,synthetic,CLAHE,0.0,81.1
+brightness,image021.jpg,1,synthetic,CLAHE blend (ours),0.0,322.9
+brightness,image021.jpg,1,synthetic,Gamma,0.0,67.2
+brightness,image021.jpg,1,synthetic,Laplacian,0.0,57.4
+brightness,image021.jpg,1,synthetic,Local USM (ours),0.0,746.8
+brightness,image021.jpg,1,synthetic,USM,0.0,119.8
+brightness,image021.jpg,2,-,None,0.0,0.8
+brightness,image021.jpg,2,real,CLAHE,0.0,63.7
+brightness,image021.jpg,2,real,CLAHE blend (ours),0.0,309.5
+brightness,image021.jpg,2,real,Gamma,0.0,53.5
+brightness,image021.jpg,2,real,Laplacian,0.0,70.3
+brightness,image021.jpg,2,real,Local USM (ours),0.0,804.4
+brightness,image021.jpg,2,real,USM,0.0,74.4
+brightness,image021.jpg,2,synthetic,CLAHE,0.0,81.1
+brightness,image021.jpg,2,synthetic,CLAHE blend (ours),0.0,322.9
+brightness,image021.jpg,2,synthetic,Gamma,0.0,67.2
+brightness,image021.jpg,2,synthetic,Laplacian,0.0,57.4
+brightness,image021.jpg,2,synthetic,Local USM (ours),0.0,746.8
+brightness,image021.jpg,2,synthetic,USM,0.0,119.8
+brightness,image023.jpg,0,-,None,0.0,0.0
+brightness,image023.jpg,0,real,CLAHE,0.0,5.7
+brightness,image023.jpg,0,real,CLAHE blend (ours),0.0,40.8
+brightness,image023.jpg,0,real,Gamma,0.0,4.9
+brightness,image023.jpg,0,real,Laplacian,0.0,8.5
+brightness,image023.jpg,0,real,Local USM (ours),0.0,72.1
+brightness,image023.jpg,0,real,USM,0.0,16.5
+brightness,image023.jpg,0,synthetic,CLAHE,0.0,4.5
+brightness,image023.jpg,0,synthetic,CLAHE blend (ours),0.0,40.5
+brightness,image023.jpg,0,synthetic,Gamma,0.0,5.2
+brightness,image023.jpg,0,synthetic,Laplacian,0.0,8.5
+brightness,image023.jpg,0,synthetic,Local USM (ours),0.0,82.0
+brightness,image023.jpg,0,synthetic,USM,0.0,7.7
+brightness,image023.jpg,1,-,None,0.0,0.0
+brightness,image023.jpg,1,real,CLAHE,0.0,5.7
+brightness,image023.jpg,1,real,CLAHE blend (ours),0.0,40.8
+brightness,image023.jpg,1,real,Gamma,0.0,4.9
+brightness,image023.jpg,1,real,Laplacian,0.0,8.5
+brightness,image023.jpg,1,real,Local USM (ours),0.0,72.1
+brightness,image023.jpg,1,real,USM,0.0,16.5
+brightness,image023.jpg,1,synthetic,CLAHE,0.0,4.5
+brightness,image023.jpg,1,synthetic,CLAHE blend (ours),0.0,40.5
+brightness,image023.jpg,1,synthetic,Gamma,0.0,5.2
+brightness,image023.jpg,1,synthetic,Laplacian,0.0,8.5
+brightness,image023.jpg,1,synthetic,Local USM (ours),0.0,82.0
+brightness,image023.jpg,1,synthetic,USM,0.0,7.7
+brightness,image023.jpg,2,-,None,0.0,0.0
+brightness,image023.jpg,2,real,CLAHE,0.0,5.7
+brightness,image023.jpg,2,real,CLAHE blend (ours),0.0,40.8
+brightness,image023.jpg,2,real,Gamma,0.0,4.9
+brightness,image023.jpg,2,real,Laplacian,0.0,8.5
+brightness,image023.jpg,2,real,Local USM (ours),0.0,72.1
+brightness,image023.jpg,2,real,USM,0.0,16.5
+brightness,image023.jpg,2,synthetic,CLAHE,0.0,4.5
+brightness,image023.jpg,2,synthetic,CLAHE blend (ours),0.0,40.5
+brightness,image023.jpg,2,synthetic,Gamma,0.0,5.2
+brightness,image023.jpg,2,synthetic,Laplacian,0.0,8.5
+brightness,image023.jpg,2,synthetic,Local USM (ours),0.0,82.0
+brightness,image023.jpg,2,synthetic,USM,0.0,7.7
+brightness,image024.jpg,0,-,None,0.625,0.8
+brightness,image024.jpg,0,real,CLAHE,1.0,48.5
+brightness,image024.jpg,0,real,CLAHE blend (ours),0.875,298.7
+brightness,image024.jpg,0,real,Gamma,0.875,55.0
+brightness,image024.jpg,0,real,Laplacian,0.625,99.8
+brightness,image024.jpg,0,real,Local USM (ours),0.375,681.3
+brightness,image024.jpg,0,real,USM,0.75,71.5
+brightness,image024.jpg,0,synthetic,CLAHE,1.0,38.4
+brightness,image024.jpg,0,synthetic,CLAHE blend (ours),0.625,296.9
+brightness,image024.jpg,0,synthetic,Gamma,0.25,42.2
+brightness,image024.jpg,0,synthetic,Laplacian,0.0,61.9
+brightness,image024.jpg,0,synthetic,Local USM (ours),0.5,636.3
+brightness,image024.jpg,0,synthetic,USM,0.25,76.3
+brightness,image024.jpg,1,-,None,0.75,0.8
+brightness,image024.jpg,1,real,CLAHE,0.5,48.5
+brightness,image024.jpg,1,real,CLAHE blend (ours),0.875,298.7
+brightness,image024.jpg,1,real,Gamma,0.875,55.0
+brightness,image024.jpg,1,real,Laplacian,0.875,99.8
+brightness,image024.jpg,1,real,Local USM (ours),0.875,681.3
+brightness,image024.jpg,1,real,USM,0.875,71.5
+brightness,image024.jpg,1,synthetic,CLAHE,0.875,38.4
+brightness,image024.jpg,1,synthetic,CLAHE blend (ours),1.0,296.9
+brightness,image024.jpg,1,synthetic,Gamma,0.375,42.2
+brightness,image024.jpg,1,synthetic,Laplacian,0.0,61.9
+brightness,image024.jpg,1,synthetic,Local USM (ours),1.0,636.3
+brightness,image024.jpg,1,synthetic,USM,0.0,76.3
+brightness,image024.jpg,2,-,None,1.0,0.8
+brightness,image024.jpg,2,real,CLAHE,0.875,48.5
+brightness,image024.jpg,2,real,CLAHE blend (ours),0.625,298.7
+brightness,image024.jpg,2,real,Gamma,0.625,55.0
+brightness,image024.jpg,2,real,Laplacian,0.875,99.8
+brightness,image024.jpg,2,real,Local USM (ours),1.0,681.3
+brightness,image024.jpg,2,real,USM,0.875,71.5
+brightness,image024.jpg,2,synthetic,CLAHE,0.125,38.4
+brightness,image024.jpg,2,synthetic,CLAHE blend (ours),0.625,296.9
+brightness,image024.jpg,2,synthetic,Gamma,0.125,42.2
+brightness,image024.jpg,2,synthetic,Laplacian,0.0,61.9
+brightness,image024.jpg,2,synthetic,Local USM (ours),1.0,636.3
+brightness,image024.jpg,2,synthetic,USM,0.0,76.3
+brightness,image026.jpg,0,-,None,0.0,0.0
+brightness,image026.jpg,0,real,CLAHE,0.0,5.2
+brightness,image026.jpg,0,real,CLAHE blend (ours),0.0,29.5
+brightness,image026.jpg,0,real,Gamma,0.0,4.1
+brightness,image026.jpg,0,real,Laplacian,0.0,5.9
+brightness,image026.jpg,0,real,Local USM (ours),0.0,65.1
+brightness,image026.jpg,0,real,USM,0.0,7.4
+brightness,image026.jpg,0,synthetic,CLAHE,0.0,5.4
+brightness,image026.jpg,0,synthetic,CLAHE blend (ours),0.0,28.2
+brightness,image026.jpg,0,synthetic,Gamma,0.0,3.6
+brightness,image026.jpg,0,synthetic,Laplacian,0.0,7.8
+brightness,image026.jpg,0,synthetic,Local USM (ours),0.0,67.6
+brightness,image026.jpg,0,synthetic,USM,0.0,7.4
+brightness,image026.jpg,1,-,None,0.0,0.0
+brightness,image026.jpg,1,real,CLAHE,0.0,5.2
+brightness,image026.jpg,1,real,CLAHE blend (ours),0.0,29.5
+brightness,image026.jpg,1,real,Gamma,0.0,4.1
+brightness,image026.jpg,1,real,Laplacian,0.0,5.9
+brightness,image026.jpg,1,real,Local USM (ours),0.0,65.1
+brightness,image026.jpg,1,real,USM,0.0,7.4
+brightness,image026.jpg,1,synthetic,CLAHE,0.0,5.4
+brightness,image026.jpg,1,synthetic,CLAHE blend (ours),0.0,28.2
+brightness,image026.jpg,1,synthetic,Gamma,0.0,3.6
+brightness,image026.jpg,1,synthetic,Laplacian,0.0,7.8
+brightness,image026.jpg,1,synthetic,Local USM (ours),0.0,67.6
+brightness,image026.jpg,1,synthetic,USM,0.0,7.4
+brightness,image026.jpg,2,-,None,0.0,0.0
+brightness,image026.jpg,2,real,CLAHE,0.0,5.2
+brightness,image026.jpg,2,real,CLAHE blend (ours),0.0,29.5
+brightness,image026.jpg,2,real,Gamma,0.0,4.1
+brightness,image026.jpg,2,real,Laplacian,0.0,5.9
+brightness,image026.jpg,2,real,Local USM (ours),0.0,65.1
+brightness,image026.jpg,2,real,USM,0.0,7.4
+brightness,image026.jpg,2,synthetic,CLAHE,0.0,5.4
+brightness,image026.jpg,2,synthetic,CLAHE blend (ours),0.0,28.2
+brightness,image026.jpg,2,synthetic,Gamma,0.0,3.6
+brightness,image026.jpg,2,synthetic,Laplacian,0.0,7.8
+brightness,image026.jpg,2,synthetic,Local USM (ours),0.0,67.6
+brightness,image026.jpg,2,synthetic,USM,0.0,7.4
+brightness,image027.jpg,0,-,None,0.25,0.7
+brightness,image027.jpg,0,real,CLAHE,0.25,48.7
+brightness,image027.jpg,0,real,CLAHE blend (ours),0.125,287.7
+brightness,image027.jpg,0,real,Gamma,0.375,43.9
+brightness,image027.jpg,0,real,Laplacian,0.25,72.2
+brightness,image027.jpg,0,real,Local USM (ours),0.25,889.6
+brightness,image027.jpg,0,real,USM,0.375,69.1
+brightness,image027.jpg,0,synthetic,CLAHE,0.625,55.1
+brightness,image027.jpg,0,synthetic,CLAHE blend (ours),0.625,390.6
+brightness,image027.jpg,0,synthetic,Gamma,0.625,42.1
+brightness,image027.jpg,0,synthetic,Laplacian,0.0,54.5
+brightness,image027.jpg,0,synthetic,Local USM (ours),0.75,660.6
+brightness,image027.jpg,0,synthetic,USM,0.0,75.8
+brightness,image027.jpg,1,-,None,0.0,0.7
+brightness,image027.jpg,1,real,CLAHE,0.0,48.7
+brightness,image027.jpg,1,real,CLAHE blend (ours),0.0,287.7
+brightness,image027.jpg,1,real,Gamma,0.375,43.9
+brightness,image027.jpg,1,real,Laplacian,0.0,72.2
+brightness,image027.jpg,1,real,Local USM (ours),0.0,889.6
+brightness,image027.jpg,1,real,USM,0.0,69.1
+brightness,image027.jpg,1,synthetic,CLAHE,0.0,55.1
+brightness,image027.jpg,1,synthetic,CLAHE blend (ours),0.0,390.6
+brightness,image027.jpg,1,synthetic,Gamma,0.0,42.1
+brightness,image027.jpg,1,synthetic,Laplacian,0.0,54.5
+brightness,image027.jpg,1,synthetic,Local USM (ours),0.0,660.6
+brightness,image027.jpg,1,synthetic,USM,0.0,75.8
+brightness,image027.jpg,2,-,None,0.0,0.7
+brightness,image027.jpg,2,real,CLAHE,0.0,48.7
+brightness,image027.jpg,2,real,CLAHE blend (ours),0.0,287.7
+brightness,image027.jpg,2,real,Gamma,0.125,43.9
+brightness,image027.jpg,2,real,Laplacian,0.0,72.2
+brightness,image027.jpg,2,real,Local USM (ours),0.0,889.6
+brightness,image027.jpg,2,real,USM,0.0,69.1
+brightness,image027.jpg,2,synthetic,CLAHE,0.0,55.1
+brightness,image027.jpg,2,synthetic,CLAHE blend (ours),0.0,390.6
+brightness,image027.jpg,2,synthetic,Gamma,0.0,42.1
+brightness,image027.jpg,2,synthetic,Laplacian,0.0,54.5
+brightness,image027.jpg,2,synthetic,Local USM (ours),0.0,660.6
+brightness,image027.jpg,2,synthetic,USM,0.0,75.8
+nominal,image002.jpg,0,-,None,0.0,0.0
+nominal,image002.jpg,0,real,CLAHE,0.0,4.1
+nominal,image002.jpg,0,real,CLAHE blend (ours),0.0,42.8
+nominal,image002.jpg,0,real,Gamma,0.0,5.8
+nominal,image002.jpg,0,real,Laplacian,0.0,8.0
+nominal,image002.jpg,0,real,Local USM (ours),0.0,119.8
+nominal,image002.jpg,0,real,USM,0.0,12.0
+nominal,image002.jpg,0,synthetic,CLAHE,0.0,4.1
+nominal,image002.jpg,0,synthetic,CLAHE blend (ours),0.0,26.6
+nominal,image002.jpg,0,synthetic,Gamma,0.0,6.1
+nominal,image002.jpg,0,synthetic,Laplacian,0.0,5.9
+nominal,image002.jpg,0,synthetic,Local USM (ours),0.0,55.8
+nominal,image002.jpg,0,synthetic,USM,0.0,7.0
+nominal,image002.jpg,1,-,None,0.0,0.0
+nominal,image002.jpg,1,real,CLAHE,0.0,4.1
+nominal,image002.jpg,1,real,CLAHE blend (ours),0.0,42.8
+nominal,image002.jpg,1,real,Gamma,0.0,5.8
+nominal,image002.jpg,1,real,Laplacian,0.0,8.0
+nominal,image002.jpg,1,real,Local USM (ours),0.0,119.8
+nominal,image002.jpg,1,real,USM,0.0,12.0
+nominal,image002.jpg,1,synthetic,CLAHE,0.0,4.1
+nominal,image002.jpg,1,synthetic,CLAHE blend (ours),0.0,26.6
+nominal,image002.jpg,1,synthetic,Gamma,0.0,6.1
+nominal,image002.jpg,1,synthetic,Laplacian,0.0,5.9
+nominal,image002.jpg,1,synthetic,Local USM (ours),0.0,55.8
+nominal,image002.jpg,1,synthetic,USM,0.0,7.0
+nominal,image003.jpg,0,-,None,0.0,0.0
+nominal,image003.jpg,0,real,CLAHE,0.0,3.1
+nominal,image003.jpg,0,real,CLAHE blend (ours),0.0,30.6
+nominal,image003.jpg,0,real,Gamma,0.0,3.9
+nominal,image003.jpg,0,real,Laplacian,0.0,8.6
+nominal,image003.jpg,0,real,Local USM (ours),0.0,63.5
+nominal,image003.jpg,0,real,USM,0.0,5.1
+nominal,image003.jpg,0,synthetic,CLAHE,0.0,6.0
+nominal,image003.jpg,0,synthetic,CLAHE blend (ours),0.0,35.2
+nominal,image003.jpg,0,synthetic,Gamma,0.0,5.7
+nominal,image003.jpg,0,synthetic,Laplacian,0.0,6.8
+nominal,image003.jpg,0,synthetic,Local USM (ours),0.0,92.6
+nominal,image003.jpg,0,synthetic,USM,0.0,9.1
+nominal,image003.jpg,1,-,None,0.0,0.0
+nominal,image003.jpg,1,real,CLAHE,0.0,3.1
+nominal,image003.jpg,1,real,CLAHE blend (ours),0.0,30.6
+nominal,image003.jpg,1,real,Gamma,0.0,3.9
+nominal,image003.jpg,1,real,Laplacian,0.0,8.6
+nominal,image003.jpg,1,real,Local USM (ours),0.0,63.5
+nominal,image003.jpg,1,real,USM,0.0,5.1
+nominal,image003.jpg,1,synthetic,CLAHE,0.0,6.0
+nominal,image003.jpg,1,synthetic,CLAHE blend (ours),0.0,35.2
+nominal,image003.jpg,1,synthetic,Gamma,0.0,5.7
+nominal,image003.jpg,1,synthetic,Laplacian,0.0,6.8
+nominal,image003.jpg,1,synthetic,Local USM (ours),0.0,92.6
+nominal,image003.jpg,1,synthetic,USM,0.0,9.1
+nominal,image005.jpg,0,-,None,1.0,0.1
+nominal,image005.jpg,0,real,CLAHE,1.0,3.9
+nominal,image005.jpg,0,real,CLAHE blend (ours),1.0,32.0
+nominal,image005.jpg,0,real,Gamma,0.0,7.2
+nominal,image005.jpg,0,real,Laplacian,1.0,6.0
+nominal,image005.jpg,0,real,Local USM (ours),0.25,90.9
+nominal,image005.jpg,0,real,USM,0.125,6.9
+nominal,image005.jpg,0,synthetic,CLAHE,0.875,5.0
+nominal,image005.jpg,0,synthetic,CLAHE blend (ours),1.0,34.0
+nominal,image005.jpg,0,synthetic,Gamma,0.0,22.0
+nominal,image005.jpg,0,synthetic,Laplacian,0.0,9.7
+nominal,image005.jpg,0,synthetic,Local USM (ours),1.0,76.6
+nominal,image005.jpg,0,synthetic,USM,1.0,7.2
+nominal,image006.jpg,0,-,None,0.75,0.0
+nominal,image006.jpg,0,real,CLAHE,1.0,3.4
+nominal,image006.jpg,0,real,CLAHE blend (ours),0.75,29.0
+nominal,image006.jpg,0,real,Gamma,0.0,3.2
+nominal,image006.jpg,0,real,Laplacian,0.625,4.9
+nominal,image006.jpg,0,real,Local USM (ours),0.375,76.2
+nominal,image006.jpg,0,real,USM,0.25,7.3
+nominal,image006.jpg,0,synthetic,CLAHE,1.0,2.7
+nominal,image006.jpg,0,synthetic,CLAHE blend (ours),0.875,37.3
+nominal,image006.jpg,0,synthetic,Gamma,0.0,3.9
+nominal,image006.jpg,0,synthetic,Laplacian,0.0,7.4
+nominal,image006.jpg,0,synthetic,Local USM (ours),1.0,70.1
+nominal,image006.jpg,0,synthetic,USM,0.75,8.1
+nominal,image008.jpg,0,-,None,0.0,0.2
+nominal,image008.jpg,0,real,CLAHE,0.0,15.6
+nominal,image008.jpg,0,real,CLAHE blend (ours),0.0,66.8
+nominal,image008.jpg,0,real,Gamma,0.0,16.4
+nominal,image008.jpg,0,real,Laplacian,0.0,22.8
+nominal,image008.jpg,0,real,Local USM (ours),0.0,200.4
+nominal,image008.jpg,0,real,USM,0.0,14.2
+nominal,image008.jpg,0,synthetic,CLAHE,0.0,12.9
+nominal,image008.jpg,0,synthetic,CLAHE blend (ours),0.0,71.4
+nominal,image008.jpg,0,synthetic,Gamma,0.0,11.1
+nominal,image008.jpg,0,synthetic,Laplacian,0.0,12.9
+nominal,image008.jpg,0,synthetic,Local USM (ours),0.0,181.0
+nominal,image008.jpg,0,synthetic,USM,0.0,26.5
+nominal,image009.jpg,0,-,None,0.0,0.1
+nominal,image009.jpg,0,real,CLAHE,0.0,15.0
+nominal,image009.jpg,0,real,CLAHE blend (ours),0.0,76.3
+nominal,image009.jpg,0,real,Gamma,0.0,15.8
+nominal,image009.jpg,0,real,Laplacian,0.0,18.0
+nominal,image009.jpg,0,real,Local USM (ours),0.125,173.3
+nominal,image009.jpg,0,real,USM,0.0,17.1
+nominal,image009.jpg,0,synthetic,CLAHE,0.0,12.2
+nominal,image009.jpg,0,synthetic,CLAHE blend (ours),0.0,65.2
+nominal,image009.jpg,0,synthetic,Gamma,0.0,11.0
+nominal,image009.jpg,0,synthetic,Laplacian,0.0,14.3
+nominal,image009.jpg,0,synthetic,Local USM (ours),0.125,177.3
+nominal,image009.jpg,0,synthetic,USM,0.125,16.0
+nominal,image010.jpg,0,-,None,0.0,0.1
+nominal,image010.jpg,0,real,CLAHE,0.0,7.8
+nominal,image010.jpg,0,real,CLAHE blend (ours),0.0,64.3
+nominal,image010.jpg,0,real,Gamma,0.0,9.1
+nominal,image010.jpg,0,real,Laplacian,0.0,12.2
+nominal,image010.jpg,0,real,Local USM (ours),0.0,135.2
+nominal,image010.jpg,0,real,USM,0.0,15.3
+nominal,image010.jpg,0,synthetic,CLAHE,0.0,7.0
+nominal,image010.jpg,0,synthetic,CLAHE blend (ours),0.0,49.7
+nominal,image010.jpg,0,synthetic,Gamma,0.0,12.5
+nominal,image010.jpg,0,synthetic,Laplacian,0.0,14.1
+nominal,image010.jpg,0,synthetic,Local USM (ours),0.0,119.3
+nominal,image010.jpg,0,synthetic,USM,0.0,14.2
+nominal,image014.jpg,0,-,None,0.0,0.1
+nominal,image014.jpg,0,real,CLAHE,0.0,14.3
+nominal,image014.jpg,0,real,CLAHE blend (ours),0.0,51.5
+nominal,image014.jpg,0,real,Gamma,0.0,11.2
+nominal,image014.jpg,0,real,Laplacian,0.0,12.2
+nominal,image014.jpg,0,real,Local USM (ours),0.0,118.3
+nominal,image014.jpg,0,real,USM,0.0,8.8
+nominal,image014.jpg,0,synthetic,CLAHE,0.0,8.6
+nominal,image014.jpg,0,synthetic,CLAHE blend (ours),0.0,53.8
+nominal,image014.jpg,0,synthetic,Gamma,0.0,7.6
+nominal,image014.jpg,0,synthetic,Laplacian,0.0,11.8
+nominal,image014.jpg,0,synthetic,Local USM (ours),0.0,119.7
+nominal,image014.jpg,0,synthetic,USM,0.0,12.8
+nominal,image015.jpg,0,-,None,0.125,0.0
+nominal,image015.jpg,0,real,CLAHE,0.125,10.6
+nominal,image015.jpg,0,real,CLAHE blend (ours),0.125,66.7
+nominal,image015.jpg,0,real,Gamma,0.125,10.2
+nominal,image015.jpg,0,real,Laplacian,0.125,21.9
+nominal,image015.jpg,0,real,Local USM (ours),0.125,180.6
+nominal,image015.jpg,0,real,USM,0.125,13.0
+nominal,image015.jpg,0,synthetic,CLAHE,0.125,12.1
+nominal,image015.jpg,0,synthetic,CLAHE blend (ours),0.125,79.0
+nominal,image015.jpg,0,synthetic,Gamma,0.125,14.1
+nominal,image015.jpg,0,synthetic,Laplacian,0.0,21.9
+nominal,image015.jpg,0,synthetic,Local USM (ours),0.125,177.2
+nominal,image015.jpg,0,synthetic,USM,0.125,17.1
+nominal,image016.jpg,0,-,None,0.0,0.1
+nominal,image016.jpg,0,real,CLAHE,0.0,13.5
+nominal,image016.jpg,0,real,CLAHE blend (ours),0.0,72.1
+nominal,image016.jpg,0,real,Gamma,0.0,10.9
+nominal,image016.jpg,0,real,Laplacian,0.0,17.4
+nominal,image016.jpg,0,real,Local USM (ours),0.0,172.1
+nominal,image016.jpg,0,real,USM,0.0,18.3
+nominal,image016.jpg,0,synthetic,CLAHE,0.0,13.6
+nominal,image016.jpg,0,synthetic,CLAHE blend (ours),0.0,92.1
+nominal,image016.jpg,0,synthetic,Gamma,0.0,11.9
+nominal,image016.jpg,0,synthetic,Laplacian,0.0,18.3
+nominal,image016.jpg,0,synthetic,Local USM (ours),0.0,168.9
+nominal,image016.jpg,0,synthetic,USM,0.0,18.3
+nominal,image017.jpg,0,-,None,0.0,0.0
+nominal,image017.jpg,0,real,CLAHE,0.0,10.9
+nominal,image017.jpg,0,real,CLAHE blend (ours),0.0,75.7
+nominal,image017.jpg,0,real,Gamma,0.0,15.0
+nominal,image017.jpg,0,real,Laplacian,0.0,16.0
+nominal,image017.jpg,0,real,Local USM (ours),0.0,168.9
+nominal,image017.jpg,0,real,USM,0.0,17.2
+nominal,image017.jpg,0,synthetic,CLAHE,0.0,14.4
+nominal,image017.jpg,0,synthetic,CLAHE blend (ours),0.0,74.3
+nominal,image017.jpg,0,synthetic,Gamma,0.0,12.0
+nominal,image017.jpg,0,synthetic,Laplacian,0.0,12.2
+nominal,image017.jpg,0,synthetic,Local USM (ours),0.0,158.1
+nominal,image017.jpg,0,synthetic,USM,0.0,17.4
+nominal,image019.jpg,0,-,None,0.0,0.1
+nominal,image019.jpg,0,real,CLAHE,0.0,8.3
+nominal,image019.jpg,0,real,CLAHE blend (ours),0.0,73.6
+nominal,image019.jpg,0,real,Gamma,0.0,14.1
+nominal,image019.jpg,0,real,Laplacian,0.0,23.1
+nominal,image019.jpg,0,real,Local USM (ours),0.0,167.5
+nominal,image019.jpg,0,real,USM,0.0,15.0
+nominal,image019.jpg,0,synthetic,CLAHE,0.0,13.5
+nominal,image019.jpg,0,synthetic,CLAHE blend (ours),0.0,75.9
+nominal,image019.jpg,0,synthetic,Gamma,0.0,20.4
+nominal,image019.jpg,0,synthetic,Laplacian,0.0,17.3
+nominal,image019.jpg,0,synthetic,Local USM (ours),0.0,203.8
+nominal,image019.jpg,0,synthetic,USM,0.0,20.3
+nominal,image020.jpg,0,-,None,1.0,0.2
+nominal,image020.jpg,0,real,CLAHE,1.0,13.1
+nominal,image020.jpg,0,real,CLAHE blend (ours),1.0,97.6
+nominal,image020.jpg,0,real,Gamma,1.0,13.2
+nominal,image020.jpg,0,real,Laplacian,1.0,28.7
+nominal,image020.jpg,0,real,Local USM (ours),1.0,252.4
+nominal,image020.jpg,0,real,USM,1.0,23.3
+nominal,image020.jpg,0,synthetic,CLAHE,0.875,13.0
+nominal,image020.jpg,0,synthetic,CLAHE blend (ours),1.0,132.7
+nominal,image020.jpg,0,synthetic,Gamma,1.0,28.2
+nominal,image020.jpg,0,synthetic,Laplacian,1.0,20.3
+nominal,image020.jpg,0,synthetic,Local USM (ours),1.0,231.8
+nominal,image020.jpg,0,synthetic,USM,0.375,33.4
+nominal,image021.jpg,0,-,None,0.0,0.2
+nominal,image021.jpg,0,real,CLAHE,0.0,16.4
+nominal,image021.jpg,0,real,CLAHE blend (ours),0.0,86.8
+nominal,image021.jpg,0,real,Gamma,0.0,18.9
+nominal,image021.jpg,0,real,Laplacian,0.0,29.4
+nominal,image021.jpg,0,real,Local USM (ours),0.0,227.2
+nominal,image021.jpg,0,real,USM,0.0,19.5
+nominal,image021.jpg,0,synthetic,CLAHE,0.0,14.0
+nominal,image021.jpg,0,synthetic,CLAHE blend (ours),0.0,96.0
+nominal,image021.jpg,0,synthetic,Gamma,0.0,18.9
+nominal,image021.jpg,0,synthetic,Laplacian,0.0,19.5
+nominal,image021.jpg,0,synthetic,Local USM (ours),0.0,253.2
+nominal,image021.jpg,0,synthetic,USM,0.0,25.7
+nominal,image022.jpg,0,-,None,1.0,0.2
+nominal,image022.jpg,0,real,CLAHE,0.5,15.9
+nominal,image022.jpg,0,real,CLAHE blend (ours),1.0,103.0
+nominal,image022.jpg,0,real,Gamma,1.0,15.4
+nominal,image022.jpg,0,real,Laplacian,1.0,28.2
+nominal,image022.jpg,0,real,Local USM (ours),1.0,243.0
+nominal,image022.jpg,0,real,USM,1.0,24.1
+nominal,image022.jpg,0,synthetic,CLAHE,0.0,12.4
+nominal,image022.jpg,0,synthetic,CLAHE blend (ours),0.875,113.2
+nominal,image022.jpg,0,synthetic,Gamma,1.0,17.7
+nominal,image022.jpg,0,synthetic,Laplacian,0.875,22.5
+nominal,image022.jpg,0,synthetic,Local USM (ours),1.0,233.8
+nominal,image022.jpg,0,synthetic,USM,1.0,44.8
+nominal,image023.jpg,0,-,None,1.0,0.1
+nominal,image023.jpg,0,real,CLAHE,0.625,12.2
+nominal,image023.jpg,0,real,CLAHE blend (ours),1.0,109.2
+nominal,image023.jpg,0,real,Gamma,1.0,20.6
+nominal,image023.jpg,0,real,Laplacian,1.0,29.5
+nominal,image023.jpg,0,real,Local USM (ours),1.0,249.3
+nominal,image023.jpg,0,real,USM,1.0,25.7
+nominal,image023.jpg,0,synthetic,CLAHE,0.75,15.3
+nominal,image023.jpg,0,synthetic,CLAHE blend (ours),0.75,111.2
+nominal,image023.jpg,0,synthetic,Gamma,1.0,14.8
+nominal,image023.jpg,0,synthetic,Laplacian,1.0,22.7
+nominal,image023.jpg,0,synthetic,Local USM (ours),1.0,228.0
+nominal,image023.jpg,0,synthetic,USM,1.0,32.2
+nominal,image025.jpg,0,-,None,1.0,0.6
+nominal,image025.jpg,0,real,CLAHE,1.0,35.4
+nominal,image025.jpg,0,real,CLAHE blend (ours),1.0,255.8
+nominal,image025.jpg,0,real,Gamma,1.0,46.1
+nominal,image025.jpg,0,real,Laplacian,1.0,57.6
+nominal,image025.jpg,0,real,Local USM (ours),0.75,651.4
+nominal,image025.jpg,0,real,USM,0.625,48.6
+nominal,image025.jpg,0,synthetic,CLAHE,1.0,51.6
+nominal,image025.jpg,0,synthetic,CLAHE blend (ours),0.625,279.4
+nominal,image025.jpg,0,synthetic,Gamma,1.0,54.2
+nominal,image025.jpg,0,synthetic,Laplacian,0.0,73.9
+nominal,image025.jpg,0,synthetic,Local USM (ours),0.375,587.4
+nominal,image025.jpg,0,synthetic,USM,0.0,75.6
+nominal,image026.jpg,0,-,None,1.0,0.7
+nominal,image026.jpg,0,real,CLAHE,0.875,44.4
+nominal,image026.jpg,0,real,CLAHE blend (ours),1.0,361.5
+nominal,image026.jpg,0,real,Gamma,0.75,54.4
+nominal,image026.jpg,0,real,Laplacian,0.625,75.0
+nominal,image026.jpg,0,real,Local USM (ours),0.25,731.6
+nominal,image026.jpg,0,real,USM,0.5,69.4
+nominal,image026.jpg,0,synthetic,CLAHE,0.0,44.4
+nominal,image026.jpg,0,synthetic,CLAHE blend (ours),0.0,311.8
+nominal,image026.jpg,0,synthetic,Gamma,1.0,44.8
+nominal,image026.jpg,0,synthetic,Laplacian,0.75,64.1
+nominal,image026.jpg,0,synthetic,Local USM (ours),1.0,642.4
+nominal,image026.jpg,0,synthetic,USM,0.875,120.5
+nominal,image026.jpg,1,-,None,0.5,0.7
+nominal,image026.jpg,1,real,CLAHE,0.875,44.4
+nominal,image026.jpg,1,real,CLAHE blend (ours),0.5,361.5
+nominal,image026.jpg,1,real,Gamma,0.25,54.4
+nominal,image026.jpg,1,real,Laplacian,0.25,75.0
+nominal,image026.jpg,1,real,Local USM (ours),0.625,731.6
+nominal,image026.jpg,1,real,USM,0.25,69.4
+nominal,image026.jpg,1,synthetic,CLAHE,0.125,44.4
+nominal,image026.jpg,1,synthetic,CLAHE blend (ours),0.5,311.8
+nominal,image026.jpg,1,synthetic,Gamma,0.25,44.8
+nominal,image026.jpg,1,synthetic,Laplacian,0.0,64.1
+nominal,image026.jpg,1,synthetic,Local USM (ours),0.5,642.4
+nominal,image026.jpg,1,synthetic,USM,0.0,120.5
+nominal,image027.jpg,0,-,None,1.0,0.7
+nominal,image027.jpg,0,real,CLAHE,1.0,40.3
+nominal,image027.jpg,0,real,CLAHE blend (ours),1.0,337.0
+nominal,image027.jpg,0,real,Gamma,0.75,60.1
+nominal,image027.jpg,0,real,Laplacian,1.0,76.3
+nominal,image027.jpg,0,real,Local USM (ours),0.625,755.0
+nominal,image027.jpg,0,real,USM,0.875,64.1
+nominal,image027.jpg,0,synthetic,CLAHE,0.0,44.8
+nominal,image027.jpg,0,synthetic,CLAHE blend (ours),0.375,310.9
+nominal,image027.jpg,0,synthetic,Gamma,1.0,46.5
+nominal,image027.jpg,0,synthetic,Laplacian,0.25,60.8
+nominal,image027.jpg,0,synthetic,Local USM (ours),1.0,686.7
+nominal,image027.jpg,0,synthetic,USM,0.5,110.7
+nominal,image027.jpg,1,-,None,0.375,0.7
+nominal,image027.jpg,1,real,CLAHE,1.0,40.3
+nominal,image027.jpg,1,real,CLAHE blend (ours),0.375,337.0
+nominal,image027.jpg,1,real,Gamma,0.25,60.1
+nominal,image027.jpg,1,real,Laplacian,0.25,76.3
+nominal,image027.jpg,1,real,Local USM (ours),0.5,755.0
+nominal,image027.jpg,1,real,USM,0.25,64.1
+nominal,image027.jpg,1,synthetic,CLAHE,0.0,44.8
+nominal,image027.jpg,1,synthetic,CLAHE blend (ours),0.25,310.9
+nominal,image027.jpg,1,synthetic,Gamma,0.25,46.5
+nominal,image027.jpg,1,synthetic,Laplacian,0.0,60.8
+nominal,image027.jpg,1,synthetic,Local USM (ours),0.875,686.7
+nominal,image027.jpg,1,synthetic,USM,0.0,110.7
+nominal,image029.jpg,0,-,None,0.625,0.2
+nominal,image029.jpg,0,real,CLAHE,0.75,22.7
+nominal,image029.jpg,0,real,CLAHE blend (ours),0.625,117.7
+nominal,image029.jpg,0,real,Gamma,0.125,25.0
+nominal,image029.jpg,0,real,Laplacian,0.625,33.3
+nominal,image029.jpg,0,real,Local USM (ours),0.5,288.7
+nominal,image029.jpg,0,real,USM,0.625,20.2
+nominal,image029.jpg,0,synthetic,CLAHE,0.0,16.7
+nominal,image029.jpg,0,synthetic,CLAHE blend (ours),0.125,165.9
+nominal,image029.jpg,0,synthetic,Gamma,0.125,19.5
+nominal,image029.jpg,0,synthetic,Laplacian,0.25,36.2
+nominal,image029.jpg,0,synthetic,Local USM (ours),0.5,292.8
+nominal,image029.jpg,0,synthetic,USM,0.125,28.8
+nominal,image029.jpg,1,-,None,0.0,0.2
+nominal,image029.jpg,1,real,CLAHE,0.25,22.7
+nominal,image029.jpg,1,real,CLAHE blend (ours),0.0,117.7
+nominal,image029.jpg,1,real,Gamma,0.0,25.0
+nominal,image029.jpg,1,real,Laplacian,0.0,33.3
+nominal,image029.jpg,1,real,Local USM (ours),0.0,288.7
+nominal,image029.jpg,1,real,USM,0.0,20.2
+nominal,image029.jpg,1,synthetic,CLAHE,0.25,16.7
+nominal,image029.jpg,1,synthetic,CLAHE blend (ours),0.0,165.9
+nominal,image029.jpg,1,synthetic,Gamma,0.0,19.5
+nominal,image029.jpg,1,synthetic,Laplacian,0.0,36.2
+nominal,image029.jpg,1,synthetic,Local USM (ours),0.0,292.8
+nominal,image029.jpg,1,synthetic,USM,0.0,28.8
+nominal,image030.jpg,0,-,None,1.0,0.4
+nominal,image030.jpg,0,real,CLAHE,1.0,37.6
+nominal,image030.jpg,0,real,CLAHE blend (ours),1.0,241.9
+nominal,image030.jpg,0,real,Gamma,0.875,39.5
+nominal,image030.jpg,0,real,Laplacian,1.0,58.8
+nominal,image030.jpg,0,real,Local USM (ours),1.0,577.0
+nominal,image030.jpg,0,real,USM,1.0,59.8
+nominal,image030.jpg,0,synthetic,CLAHE,0.625,31.4
+nominal,image030.jpg,0,synthetic,CLAHE blend (ours),1.0,224.3
+nominal,image030.jpg,0,synthetic,Gamma,0.75,42.2
+nominal,image030.jpg,0,synthetic,Laplacian,0.0,45.9
+nominal,image030.jpg,0,synthetic,Local USM (ours),1.0,447.5
+nominal,image030.jpg,0,synthetic,USM,0.0,59.9
+nominal,image031.jpg,0,-,None,0.5,0.8
+nominal,image031.jpg,0,real,CLAHE,0.75,44.7
+nominal,image031.jpg,0,real,CLAHE blend (ours),0.5,394.1
+nominal,image031.jpg,0,real,Gamma,0.0,48.3
+nominal,image031.jpg,0,real,Laplacian,0.125,95.2
+nominal,image031.jpg,0,real,Local USM (ours),0.25,697.5
+nominal,image031.jpg,0,real,USM,0.0,64.8
+nominal,image031.jpg,0,synthetic,CLAHE,0.0,41.1
+nominal,image031.jpg,0,synthetic,CLAHE blend (ours),0.5,403.0
+nominal,image031.jpg,0,synthetic,Gamma,0.0,47.0
+nominal,image031.jpg,0,synthetic,Laplacian,0.25,71.1
+nominal,image031.jpg,0,synthetic,Local USM (ours),0.0,717.1
+nominal,image031.jpg,0,synthetic,USM,0.0,88.1
+nominal,image031.jpg,1,-,None,0.0,0.8
+nominal,image031.jpg,1,real,CLAHE,0.0,44.7
+nominal,image031.jpg,1,real,CLAHE blend (ours),0.0,394.1
+nominal,image031.jpg,1,real,Gamma,0.0,48.3
+nominal,image031.jpg,1,real,Laplacian,0.0,95.2
+nominal,image031.jpg,1,real,Local USM (ours),0.0,697.5
+nominal,image031.jpg,1,real,USM,0.0,64.8
+nominal,image031.jpg,1,synthetic,CLAHE,0.0,41.1
+nominal,image031.jpg,1,synthetic,CLAHE blend (ours),0.0,403.0
+nominal,image031.jpg,1,synthetic,Gamma,0.0,47.0
+nominal,image031.jpg,1,synthetic,Laplacian,0.0,71.1
+nominal,image031.jpg,1,synthetic,Local USM (ours),0.0,717.1
+nominal,image031.jpg,1,synthetic,USM,0.0,88.1
+nominal,image032.jpg,0,-,None,1.0,0.8
+nominal,image032.jpg,0,real,CLAHE,0.375,52.1
+nominal,image032.jpg,0,real,CLAHE blend (ours),1.0,394.4
+nominal,image032.jpg,0,real,Gamma,1.0,65.5
+nominal,image032.jpg,0,real,Laplacian,1.0,68.8
+nominal,image032.jpg,0,real,Local USM (ours),1.0,704.0
+nominal,image032.jpg,0,real,USM,0.875,61.9
+nominal,image032.jpg,0,synthetic,CLAHE,0.0,54.6
+nominal,image032.jpg,0,synthetic,CLAHE blend (ours),0.875,311.1
+nominal,image032.jpg,0,synthetic,Gamma,1.0,45.3
+nominal,image032.jpg,0,synthetic,Laplacian,0.0,67.1
+nominal,image032.jpg,0,synthetic,Local USM (ours),1.0,672.6
+nominal,image032.jpg,0,synthetic,USM,0.375,101.4
+nominal,image033.jpg,0,-,None,0.5,0.8
+nominal,image033.jpg,0,real,CLAHE,0.25,43.5
+nominal,image033.jpg,0,real,CLAHE blend (ours),0.5,325.2
+nominal,image033.jpg,0,real,Gamma,0.5,52.1
+nominal,image033.jpg,0,real,Laplacian,0.5,72.1
+nominal,image033.jpg,0,real,Local USM (ours),0.5,756.5
+nominal,image033.jpg,0,real,USM,0.5,80.3
+nominal,image033.jpg,0,synthetic,CLAHE,0.0,43.3
+nominal,image033.jpg,0,synthetic,CLAHE blend (ours),0.5,319.3
+nominal,image033.jpg,0,synthetic,Gamma,1.0,57.1
+nominal,image033.jpg,0,synthetic,Laplacian,0.625,63.6
+nominal,image033.jpg,0,synthetic,Local USM (ours),0.375,759.6
+nominal,image033.jpg,0,synthetic,USM,1.0,104.7
+nominal,image036.jpg,0,-,None,0.75,0.2
+nominal,image036.jpg,0,real,CLAHE,0.5,16.2
+nominal,image036.jpg,0,real,CLAHE blend (ours),0.75,129.8
+nominal,image036.jpg,0,real,Gamma,0.875,22.2
+nominal,image036.jpg,0,real,Laplacian,0.75,26.1
+nominal,image036.jpg,0,real,Local USM (ours),0.75,281.3
+nominal,image036.jpg,0,real,USM,0.875,26.6
+nominal,image036.jpg,0,synthetic,CLAHE,0.0,14.2
+nominal,image036.jpg,0,synthetic,CLAHE blend (ours),0.625,115.1
+nominal,image036.jpg,0,synthetic,Gamma,1.0,18.8
+nominal,image036.jpg,0,synthetic,Laplacian,1.0,20.5
+nominal,image036.jpg,0,synthetic,Local USM (ours),0.625,263.8
+nominal,image036.jpg,0,synthetic,USM,1.0,30.2
+nominal,image038.jpg,0,-,None,0.0,0.2
+nominal,image038.jpg,0,real,CLAHE,0.0,17.4
+nominal,image038.jpg,0,real,CLAHE blend (ours),0.0,133.2
+nominal,image038.jpg,0,real,Gamma,0.0,18.2
+nominal,image038.jpg,0,real,Laplacian,0.0,42.5
+nominal,image038.jpg,0,real,Local USM (ours),0.0,288.6
+nominal,image038.jpg,0,real,USM,0.0,25.8
+nominal,image038.jpg,0,synthetic,CLAHE,0.0,16.7
+nominal,image038.jpg,0,synthetic,CLAHE blend (ours),0.0,114.7
+nominal,image038.jpg,0,synthetic,Gamma,0.0,15.6
+nominal,image038.jpg,0,synthetic,Laplacian,0.125,20.8
+nominal,image038.jpg,0,synthetic,Local USM (ours),0.0,275.3
+nominal,image038.jpg,0,synthetic,USM,0.375,26.2
+nominal,image039.jpg,0,-,None,1.0,0.2
+nominal,image039.jpg,0,real,CLAHE,0.625,20.3
+nominal,image039.jpg,0,real,CLAHE blend (ours),1.0,118.4
+nominal,image039.jpg,0,real,Gamma,1.0,29.8
+nominal,image039.jpg,0,real,Laplacian,1.0,33.4
+nominal,image039.jpg,0,real,Local USM (ours),1.0,280.9
+nominal,image039.jpg,0,real,USM,1.0,29.3
+nominal,image039.jpg,0,synthetic,CLAHE,0.0,19.7
+nominal,image039.jpg,0,synthetic,CLAHE blend (ours),1.0,117.6
+nominal,image039.jpg,0,synthetic,Gamma,0.875,16.9
+nominal,image039.jpg,0,synthetic,Laplacian,0.75,31.6
+nominal,image039.jpg,0,synthetic,Local USM (ours),1.0,275.8
+nominal,image039.jpg,0,synthetic,USM,0.75,39.8
+nominal,image040.jpg,0,-,None,0.0,0.1
+nominal,image040.jpg,0,real,CLAHE,0.0,3.4
+nominal,image040.jpg,0,real,CLAHE blend (ours),0.0,23.1
+nominal,image040.jpg,0,real,Gamma,0.0,4.3
+nominal,image040.jpg,0,real,Laplacian,0.0,6.5
+nominal,image040.jpg,0,real,Local USM (ours),0.0,65.5
+nominal,image040.jpg,0,real,USM,0.0,8.1
+nominal,image040.jpg,0,synthetic,CLAHE,0.0,4.5
+nominal,image040.jpg,0,synthetic,CLAHE blend (ours),0.0,23.8
+nominal,image040.jpg,0,synthetic,Gamma,0.0,5.6
+nominal,image040.jpg,0,synthetic,Laplacian,0.0,6.4
+nominal,image040.jpg,0,synthetic,Local USM (ours),0.0,55.1
+nominal,image040.jpg,0,synthetic,USM,0.0,6.7
+nominal,image040.jpg,1,-,None,0.0,0.1
+nominal,image040.jpg,1,real,CLAHE,0.0,3.4
+nominal,image040.jpg,1,real,CLAHE blend (ours),0.0,23.1
+nominal,image040.jpg,1,real,Gamma,0.0,4.3
+nominal,image040.jpg,1,real,Laplacian,0.0,6.5
+nominal,image040.jpg,1,real,Local USM (ours),0.0,65.5
+nominal,image040.jpg,1,real,USM,0.0,8.1
+nominal,image040.jpg,1,synthetic,CLAHE,0.0,4.5
+nominal,image040.jpg,1,synthetic,CLAHE blend (ours),0.0,23.8
+nominal,image040.jpg,1,synthetic,Gamma,0.0,5.6
+nominal,image040.jpg,1,synthetic,Laplacian,0.0,6.4
+nominal,image040.jpg,1,synthetic,Local USM (ours),0.0,55.1
+nominal,image040.jpg,1,synthetic,USM,0.0,6.7
+nominal,image044.jpg,0,-,None,0.0,0.6
+nominal,image044.jpg,0,real,CLAHE,0.0,45.0
+nominal,image044.jpg,0,real,CLAHE blend (ours),0.0,337.4
+nominal,image044.jpg,0,real,Gamma,0.0,59.5
+nominal,image044.jpg,0,real,Laplacian,0.0,65.4
+nominal,image044.jpg,0,real,Local USM (ours),0.0,738.9
+nominal,image044.jpg,0,real,USM,0.0,71.6
+nominal,image044.jpg,0,synthetic,CLAHE,0.0,41.3
+nominal,image044.jpg,0,synthetic,CLAHE blend (ours),0.0,323.6
+nominal,image044.jpg,0,synthetic,Gamma,0.0,52.6
+nominal,image044.jpg,0,synthetic,Laplacian,0.0,52.3
+nominal,image044.jpg,0,synthetic,Local USM (ours),0.0,650.9
+nominal,image044.jpg,0,synthetic,USM,0.0,80.6
+nominal,image045.jpg,0,-,None,1.0,0.4
+nominal,image045.jpg,0,real,CLAHE,1.0,25.9
+nominal,image045.jpg,0,real,CLAHE blend (ours),1.0,193.7
+nominal,image045.jpg,0,real,Gamma,1.0,38.3
+nominal,image045.jpg,0,real,Laplacian,1.0,48.8
+nominal,image045.jpg,0,real,Local USM (ours),1.0,469.5
+nominal,image045.jpg,0,real,USM,1.0,40.5
+nominal,image045.jpg,0,synthetic,CLAHE,0.5,28.7
+nominal,image045.jpg,0,synthetic,CLAHE blend (ours),1.0,180.5
+nominal,image045.jpg,0,synthetic,Gamma,0.625,28.4
+nominal,image045.jpg,0,synthetic,Laplacian,0.5,44.6
+nominal,image045.jpg,0,synthetic,Local USM (ours),1.0,447.4
+nominal,image045.jpg,0,synthetic,USM,0.5,51.5
+nominal,image045.jpg,1,-,None,0.875,0.4
+nominal,image045.jpg,1,real,CLAHE,1.0,25.9
+nominal,image045.jpg,1,real,CLAHE blend (ours),0.875,193.7
+nominal,image045.jpg,1,real,Gamma,1.0,38.3
+nominal,image045.jpg,1,real,Laplacian,1.0,48.8
+nominal,image045.jpg,1,real,Local USM (ours),1.0,469.5
+nominal,image045.jpg,1,real,USM,0.875,40.5
+nominal,image045.jpg,1,synthetic,CLAHE,0.0,28.7
+nominal,image045.jpg,1,synthetic,CLAHE blend (ours),1.0,180.5
+nominal,image045.jpg,1,synthetic,Gamma,0.875,28.4
+nominal,image045.jpg,1,synthetic,Laplacian,0.75,44.6
+nominal,image045.jpg,1,synthetic,Local USM (ours),1.0,447.4
+nominal,image045.jpg,1,synthetic,USM,1.0,51.5
+nominal,image049.jpg,0,-,None,1.0,1.0
+nominal,image049.jpg,0,real,CLAHE,1.0,56.5
+nominal,image049.jpg,0,real,CLAHE blend (ours),1.0,366.8
+nominal,image049.jpg,0,real,Gamma,1.0,62.8
+nominal,image049.jpg,0,real,Laplacian,1.0,86.3
+nominal,image049.jpg,0,real,Local USM (ours),1.0,866.6
+nominal,image049.jpg,0,real,USM,1.0,77.6
+nominal,image049.jpg,0,synthetic,CLAHE,1.0,52.0
+nominal,image049.jpg,0,synthetic,CLAHE blend (ours),1.0,354.5
+nominal,image049.jpg,0,synthetic,Gamma,1.0,76.7
+nominal,image049.jpg,0,synthetic,Laplacian,1.0,74.4
+nominal,image049.jpg,0,synthetic,Local USM (ours),0.875,866.9
+nominal,image049.jpg,0,synthetic,USM,0.625,113.1
+nominal,image050.jpg,0,-,None,1.0,0.3
+nominal,image050.jpg,0,real,CLAHE,1.0,29.2
+nominal,image050.jpg,0,real,CLAHE blend (ours),1.0,197.2
+nominal,image050.jpg,0,real,Gamma,1.0,35.5
+nominal,image050.jpg,0,real,Laplacian,1.0,38.6
+nominal,image050.jpg,0,real,Local USM (ours),1.0,452.2
+nominal,image050.jpg,0,real,USM,1.0,42.4
+nominal,image050.jpg,0,synthetic,CLAHE,1.0,30.9
+nominal,image050.jpg,0,synthetic,CLAHE blend (ours),1.0,240.9
+nominal,image050.jpg,0,synthetic,Gamma,1.0,30.6
+nominal,image050.jpg,0,synthetic,Laplacian,1.0,37.0
+nominal,image050.jpg,0,synthetic,Local USM (ours),1.0,415.2
+nominal,image050.jpg,0,synthetic,USM,1.0,50.2
+nominal,image051.jpg,0,-,None,1.0,0.5
+nominal,image051.jpg,0,real,CLAHE,1.0,38.4
+nominal,image051.jpg,0,real,CLAHE blend (ours),1.0,236.8
+nominal,image051.jpg,0,real,Gamma,1.0,48.9
+nominal,image051.jpg,0,real,Laplacian,1.0,54.8
+nominal,image051.jpg,0,real,Local USM (ours),1.0,622.9
+nominal,image051.jpg,0,real,USM,1.0,52.2
+nominal,image051.jpg,0,synthetic,CLAHE,1.0,46.6
+nominal,image051.jpg,0,synthetic,CLAHE blend (ours),1.0,244.6
+nominal,image051.jpg,0,synthetic,Gamma,1.0,36.5
+nominal,image051.jpg,0,synthetic,Laplacian,0.875,67.8
+nominal,image051.jpg,0,synthetic,Local USM (ours),0.75,600.1
+nominal,image051.jpg,0,synthetic,USM,0.875,90.4
+nominal,image054.jpg,0,-,None,1.0,0.9
+nominal,image054.jpg,0,real,CLAHE,1.0,49.4
+nominal,image054.jpg,0,real,CLAHE blend (ours),1.0,392.1
+nominal,image054.jpg,0,real,Gamma,1.0,77.8
+nominal,image054.jpg,0,real,Laplacian,1.0,92.5
+nominal,image054.jpg,0,real,Local USM (ours),1.0,945.2
+nominal,image054.jpg,0,real,USM,1.0,90.3
+nominal,image054.jpg,0,synthetic,CLAHE,1.0,54.9
+nominal,image054.jpg,0,synthetic,CLAHE blend (ours),1.0,755.0
+nominal,image054.jpg,0,synthetic,Gamma,0.0,63.9
+nominal,image054.jpg,0,synthetic,Laplacian,0.0,90.5
+nominal,image054.jpg,0,synthetic,Local USM (ours),1.0,924.1
+nominal,image054.jpg,0,synthetic,USM,0.0,106.1
+nominal,image058.jpg,0,-,None,1.0,1.0
+nominal,image058.jpg,0,real,CLAHE,1.0,54.3
+nominal,image058.jpg,0,real,CLAHE blend (ours),1.0,350.0
+nominal,image058.jpg,0,real,Gamma,1.0,54.4
+nominal,image058.jpg,0,real,Laplacian,1.0,83.3
+nominal,image058.jpg,0,real,Local USM (ours),1.0,763.2
+nominal,image058.jpg,0,real,USM,1.0,75.9
+nominal,image058.jpg,0,synthetic,CLAHE,1.0,61.4
+nominal,image058.jpg,0,synthetic,CLAHE blend (ours),1.0,353.3
+nominal,image058.jpg,0,synthetic,Gamma,1.0,67.7
+nominal,image058.jpg,0,synthetic,Laplacian,0.0,70.3
+nominal,image058.jpg,0,synthetic,Local USM (ours),1.0,723.1
+nominal,image058.jpg,0,synthetic,USM,0.125,79.5
+nominal,image059.jpg,0,-,None,1.0,1.1
+nominal,image059.jpg,0,real,CLAHE,1.0,64.5
+nominal,image059.jpg,0,real,CLAHE blend (ours),1.0,389.0
+nominal,image059.jpg,0,real,Gamma,1.0,72.3
+nominal,image059.jpg,0,real,Laplacian,1.0,95.8
+nominal,image059.jpg,0,real,Local USM (ours),1.0,862.6
+nominal,image059.jpg,0,real,USM,1.0,81.2
+nominal,image059.jpg,0,synthetic,CLAHE,1.0,77.7
+nominal,image059.jpg,0,synthetic,CLAHE blend (ours),1.0,526.6
+nominal,image059.jpg,0,synthetic,Gamma,1.0,129.5
+nominal,image059.jpg,0,synthetic,Laplacian,0.875,101.5
+nominal,image059.jpg,0,synthetic,Local USM (ours),1.0,930.4
+nominal,image059.jpg,0,synthetic,USM,1.0,114.0
+nominal,image061.jpg,0,-,None,1.0,0.2
+nominal,image061.jpg,0,real,CLAHE,1.0,12.4
+nominal,image061.jpg,0,real,CLAHE blend (ours),1.0,81.1
+nominal,image061.jpg,0,real,Gamma,1.0,14.9
+nominal,image061.jpg,0,real,Laplacian,1.0,38.4
+nominal,image061.jpg,0,real,Local USM (ours),1.0,271.7
+nominal,image061.jpg,0,real,USM,1.0,16.8
+nominal,image061.jpg,0,synthetic,CLAHE,1.0,11.4
+nominal,image061.jpg,0,synthetic,CLAHE blend (ours),1.0,90.5
+nominal,image061.jpg,0,synthetic,Gamma,0.0,16.3
+nominal,image061.jpg,0,synthetic,Laplacian,0.0,21.7
+nominal,image061.jpg,0,synthetic,Local USM (ours),0.25,195.0
+nominal,image061.jpg,0,synthetic,USM,0.0,26.6
+nominal,image062.jpg,0,-,None,0.0,0.0
+nominal,image062.jpg,0,real,CLAHE,0.0,6.8
+nominal,image062.jpg,0,real,CLAHE blend (ours),0.0,48.5
+nominal,image062.jpg,0,real,Gamma,0.0,6.6
+nominal,image062.jpg,0,real,Laplacian,0.0,12.6
+nominal,image062.jpg,0,real,Local USM (ours),0.0,127.1
+nominal,image062.jpg,0,real,USM,0.0,9.7
+nominal,image062.jpg,0,synthetic,CLAHE,0.0,8.6
+nominal,image062.jpg,0,synthetic,CLAHE blend (ours),0.0,49.2
+nominal,image062.jpg,0,synthetic,Gamma,0.0,7.2
+nominal,image062.jpg,0,synthetic,Laplacian,0.0,11.5
+nominal,image062.jpg,0,synthetic,Local USM (ours),0.0,101.3
+nominal,image062.jpg,0,synthetic,USM,0.0,16.2
+nominal,image065.jpg,0,-,None,0.5,0.1
+nominal,image065.jpg,0,real,CLAHE,0.25,9.9
+nominal,image065.jpg,0,real,CLAHE blend (ours),0.125,74.9
+nominal,image065.jpg,0,real,Gamma,0.125,9.7
+nominal,image065.jpg,0,real,Laplacian,0.125,20.8
+nominal,image065.jpg,0,real,Local USM (ours),0.125,161.1
+nominal,image065.jpg,0,real,USM,0.125,20.6
+nominal,image065.jpg,0,synthetic,CLAHE,0.25,11.8
+nominal,image065.jpg,0,synthetic,CLAHE blend (ours),0.375,68.1
+nominal,image065.jpg,0,synthetic,Gamma,0.0,11.6
+nominal,image065.jpg,0,synthetic,Laplacian,0.0,11.7
+nominal,image065.jpg,0,synthetic,Local USM (ours),0.0,175.6
+nominal,image065.jpg,0,synthetic,USM,0.0,22.5
+shadows,image001.jpg,0,-,None,0.25,0.9
+shadows,image001.jpg,0,real,CLAHE,0.625,63.1
+shadows,image001.jpg,0,real,CLAHE blend (ours),0.25,430.9
+shadows,image001.jpg,0,real,Gamma,0.125,156.0
+shadows,image001.jpg,0,real,Laplacian,0.25,67.7
+shadows,image001.jpg,0,real,Local USM (ours),0.25,790.2
+shadows,image001.jpg,0,real,USM,0.125,84.1
+shadows,image001.jpg,0,synthetic,CLAHE,0.875,41.2
+shadows,image001.jpg,0,synthetic,CLAHE blend (ours),0.625,318.0
+shadows,image001.jpg,0,synthetic,Gamma,0.0,66.5
+shadows,image001.jpg,0,synthetic,Laplacian,0.0,80.6
+shadows,image001.jpg,0,synthetic,Local USM (ours),0.25,804.7
+shadows,image001.jpg,0,synthetic,USM,0.0,89.3
+shadows,image001.jpg,1,-,None,1.0,0.9
+shadows,image001.jpg,1,real,CLAHE,1.0,63.1
+shadows,image001.jpg,1,real,CLAHE blend (ours),1.0,430.9
+shadows,image001.jpg,1,real,Gamma,1.0,156.0
+shadows,image001.jpg,1,real,Laplacian,1.0,67.7
+shadows,image001.jpg,1,real,Local USM (ours),1.0,790.2
+shadows,image001.jpg,1,real,USM,1.0,84.1
+shadows,image001.jpg,1,synthetic,CLAHE,1.0,41.2
+shadows,image001.jpg,1,synthetic,CLAHE blend (ours),1.0,318.0
+shadows,image001.jpg,1,synthetic,Gamma,1.0,66.5
+shadows,image001.jpg,1,synthetic,Laplacian,1.0,80.6
+shadows,image001.jpg,1,synthetic,Local USM (ours),1.0,804.7
+shadows,image001.jpg,1,synthetic,USM,1.0,89.3
+shadows,image001.jpg,2,-,None,0.875,0.9
+shadows,image001.jpg,2,real,CLAHE,1.0,63.1
+shadows,image001.jpg,2,real,CLAHE blend (ours),0.875,430.9
+shadows,image001.jpg,2,real,Gamma,0.875,156.0
+shadows,image001.jpg,2,real,Laplacian,0.875,67.7
+shadows,image001.jpg,2,real,Local USM (ours),0.875,790.2
+shadows,image001.jpg,2,real,USM,0.875,84.1
+shadows,image001.jpg,2,synthetic,CLAHE,0.875,41.2
+shadows,image001.jpg,2,synthetic,CLAHE blend (ours),1.0,318.0
+shadows,image001.jpg,2,synthetic,Gamma,0.375,66.5
+shadows,image001.jpg,2,synthetic,Laplacian,0.25,80.6
+shadows,image001.jpg,2,synthetic,Local USM (ours),0.875,804.7
+shadows,image001.jpg,2,synthetic,USM,0.875,89.3
+shadows,image003.jpg,0,-,None,1.0,0.5
+shadows,image003.jpg,0,real,CLAHE,1.0,69.9
+shadows,image003.jpg,0,real,CLAHE blend (ours),1.0,479.9
+shadows,image003.jpg,0,real,Gamma,0.875,94.3
+shadows,image003.jpg,0,real,Laplacian,1.0,94.8
+shadows,image003.jpg,0,real,Local USM (ours),1.0,711.0
+shadows,image003.jpg,0,real,USM,1.0,75.3
+shadows,image003.jpg,0,synthetic,CLAHE,1.0,42.0
+shadows,image003.jpg,0,synthetic,CLAHE blend (ours),1.0,355.6
+shadows,image003.jpg,0,synthetic,Gamma,0.375,50.4
+shadows,image003.jpg,0,synthetic,Laplacian,0.125,74.5
+shadows,image003.jpg,0,synthetic,Local USM (ours),0.875,812.7
+shadows,image003.jpg,0,synthetic,USM,0.75,137.5
+shadows,image003.jpg,1,-,None,1.0,0.5
+shadows,image003.jpg,1,real,CLAHE,1.0,69.9
+shadows,image003.jpg,1,real,CLAHE blend (ours),1.0,479.9
+shadows,image003.jpg,1,real,Gamma,1.0,94.3
+shadows,image003.jpg,1,real,Laplacian,1.0,94.8
+shadows,image003.jpg,1,real,Local USM (ours),1.0,711.0
+shadows,image003.jpg,1,real,USM,1.0,75.3
+shadows,image003.jpg,1,synthetic,CLAHE,1.0,42.0
+shadows,image003.jpg,1,synthetic,CLAHE blend (ours),1.0,355.6
+shadows,image003.jpg,1,synthetic,Gamma,1.0,50.4
+shadows,image003.jpg,1,synthetic,Laplacian,0.75,74.5
+shadows,image003.jpg,1,synthetic,Local USM (ours),1.0,812.7
+shadows,image003.jpg,1,synthetic,USM,0.625,137.5
+shadows,image003.jpg,2,-,None,1.0,0.5
+shadows,image003.jpg,2,real,CLAHE,0.5,69.9
+shadows,image003.jpg,2,real,CLAHE blend (ours),1.0,479.9
+shadows,image003.jpg,2,real,Gamma,0.75,94.3
+shadows,image003.jpg,2,real,Laplacian,0.875,94.8
+shadows,image003.jpg,2,real,Local USM (ours),1.0,711.0
+shadows,image003.jpg,2,real,USM,0.625,75.3
+shadows,image003.jpg,2,synthetic,CLAHE,0.875,42.0
+shadows,image003.jpg,2,synthetic,CLAHE blend (ours),0.5,355.6
+shadows,image003.jpg,2,synthetic,Gamma,0.875,50.4
+shadows,image003.jpg,2,synthetic,Laplacian,0.0,74.5
+shadows,image003.jpg,2,synthetic,Local USM (ours),0.375,812.7
+shadows,image003.jpg,2,synthetic,USM,0.25,137.5
+shadows,image004.jpg,0,-,None,0.875,0.6
+shadows,image004.jpg,0,real,CLAHE,1.0,51.0
+shadows,image004.jpg,0,real,CLAHE blend (ours),0.875,320.4
+shadows,image004.jpg,0,real,Gamma,0.875,68.7
+shadows,image004.jpg,0,real,Laplacian,0.875,183.7
+shadows,image004.jpg,0,real,Local USM (ours),0.875,973.9
+shadows,image004.jpg,0,real,USM,0.875,77.5
+shadows,image004.jpg,0,synthetic,CLAHE,1.0,33.3
+shadows,image004.jpg,0,synthetic,CLAHE blend (ours),1.0,242.7
+shadows,image004.jpg,0,synthetic,Gamma,0.125,71.4
+shadows,image004.jpg,0,synthetic,Laplacian,0.0,65.7
+shadows,image004.jpg,0,synthetic,Local USM (ours),0.5,720.3
+shadows,image004.jpg,0,synthetic,USM,0.5,88.3
+shadows,image004.jpg,1,-,None,0.875,0.6
+shadows,image004.jpg,1,real,CLAHE,1.0,51.0
+shadows,image004.jpg,1,real,CLAHE blend (ours),0.875,320.4
+shadows,image004.jpg,1,real,Gamma,1.0,68.7
+shadows,image004.jpg,1,real,Laplacian,1.0,183.7
+shadows,image004.jpg,1,real,Local USM (ours),1.0,973.9
+shadows,image004.jpg,1,real,USM,1.0,77.5
+shadows,image004.jpg,1,synthetic,CLAHE,0.875,33.3
+shadows,image004.jpg,1,synthetic,CLAHE blend (ours),1.0,242.7
+shadows,image004.jpg,1,synthetic,Gamma,0.0,71.4
+shadows,image004.jpg,1,synthetic,Laplacian,0.0,65.7
+shadows,image004.jpg,1,synthetic,Local USM (ours),0.5,720.3
+shadows,image004.jpg,1,synthetic,USM,0.125,88.3
+shadows,image008.jpg,0,-,None,0.0,10.2
+shadows,image008.jpg,0,real,CLAHE,0.0,56.1
+shadows,image008.jpg,0,real,CLAHE blend (ours),0.0,401.3
+shadows,image008.jpg,0,real,Gamma,0.0,53.6
+shadows,image008.jpg,0,real,Laplacian,0.0,186.8
+shadows,image008.jpg,0,real,Local USM (ours),0.0,1068.2
+shadows,image008.jpg,0,real,USM,0.0,87.7
+shadows,image008.jpg,0,synthetic,CLAHE,0.0,51.8
+shadows,image008.jpg,0,synthetic,CLAHE blend (ours),0.0,308.8
+shadows,image008.jpg,0,synthetic,Gamma,0.0,53.9
+shadows,image008.jpg,0,synthetic,Laplacian,0.0,54.6
+shadows,image008.jpg,0,synthetic,Local USM (ours),0.0,802.1
+shadows,image008.jpg,0,synthetic,USM,0.0,89.1
+shadows,image010.jpg,0,-,None,0.75,0.9
+shadows,image010.jpg,0,real,CLAHE,0.75,24.0
+shadows,image010.jpg,0,real,CLAHE blend (ours),0.375,134.9
+shadows,image010.jpg,0,real,Gamma,0.5,23.5
+shadows,image010.jpg,0,real,Laplacian,0.875,50.6
+shadows,image010.jpg,0,real,Local USM (ours),0.875,402.4
+shadows,image010.jpg,0,real,USM,0.875,44.4
+shadows,image010.jpg,0,synthetic,CLAHE,0.125,25.7
+shadows,image010.jpg,0,synthetic,CLAHE blend (ours),0.125,152.4
+shadows,image010.jpg,0,synthetic,Gamma,0.375,24.3
+shadows,image010.jpg,0,synthetic,Laplacian,0.0,31.8
+shadows,image010.jpg,0,synthetic,Local USM (ours),0.0,354.4
+shadows,image010.jpg,0,synthetic,USM,0.0,53.7
+shadows,image011.jpg,0,-,None,0.0,0.3
+shadows,image011.jpg,0,real,CLAHE,0.0,42.1
+shadows,image011.jpg,0,real,CLAHE blend (ours),0.0,195.8
+shadows,image011.jpg,0,real,Gamma,0.0,29.5
+shadows,image011.jpg,0,real,Laplacian,0.0,41.4
+shadows,image011.jpg,0,real,Local USM (ours),0.0,445.1
+shadows,image011.jpg,0,real,USM,0.0,34.5
+shadows,image011.jpg,0,synthetic,CLAHE,0.0,25.3
+shadows,image011.jpg,0,synthetic,CLAHE blend (ours),0.0,135.4
+shadows,image011.jpg,0,synthetic,Gamma,0.0,23.1
+shadows,image011.jpg,0,synthetic,Laplacian,0.0,41.9
+shadows,image011.jpg,0,synthetic,Local USM (ours),0.0,332.0
+shadows,image011.jpg,0,synthetic,USM,0.0,53.2
+shadows,image012.jpg,0,-,None,0.25,0.6
+shadows,image012.jpg,0,real,CLAHE,0.5,19.6
+shadows,image012.jpg,0,real,CLAHE blend (ours),0.5,168.3
+shadows,image012.jpg,0,real,Gamma,0.25,34.1
+shadows,image012.jpg,0,real,Laplacian,0.25,63.2
+shadows,image012.jpg,0,real,Local USM (ours),0.125,545.1
+shadows,image012.jpg,0,real,USM,0.25,81.0
+shadows,image012.jpg,0,synthetic,CLAHE,0.0,61.9
+shadows,image012.jpg,0,synthetic,CLAHE blend (ours),0.125,188.3
+shadows,image012.jpg,0,synthetic,Gamma,0.125,34.3
+shadows,image012.jpg,0,synthetic,Laplacian,0.0,35.9
+shadows,image012.jpg,0,synthetic,Local USM (ours),0.0,330.4
+shadows,image012.jpg,0,synthetic,USM,0.0,54.0
+shadows,image014.jpg,0,-,None,0.0,0.7
+shadows,image014.jpg,0,real,CLAHE,0.0,41.9
+shadows,image014.jpg,0,real,CLAHE blend (ours),0.0,244.6
+shadows,image014.jpg,0,real,Gamma,0.0,42.1
+shadows,image014.jpg,0,real,Laplacian,0.0,106.0
+shadows,image014.jpg,0,real,Local USM (ours),0.0,637.3
+shadows,image014.jpg,0,real,USM,0.0,64.3
+shadows,image014.jpg,0,synthetic,CLAHE,0.0,28.9
+shadows,image014.jpg,0,synthetic,CLAHE blend (ours),0.0,212.0
+shadows,image014.jpg,0,synthetic,Gamma,0.0,28.5
+shadows,image014.jpg,0,synthetic,Laplacian,0.0,36.5
+shadows,image014.jpg,0,synthetic,Local USM (ours),0.0,408.7
+shadows,image014.jpg,0,synthetic,USM,0.0,51.5

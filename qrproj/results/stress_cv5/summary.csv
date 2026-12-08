@@ -1,0 +1,17 @@
+artifact,psf,method,n,single_pct,jit_pct,ci_low,ci_high,noise_low_pct,noise_mid_pct,median_ms,noise_high_pct,normal_pct,qr_lit_pct,half_bright_pct
+spatial,-,None,64,51.6,50.6,36.7,64.3,53.5,47.7,0.1,,,,
+spatial,-,USM,64,79.7,78.7,69.9,87.3,86.3,71.1,6.3,,,,
+spatial,-,Laplacian,64,84.4,84.0,78.9,88.7,85.9,82.0,5.25,,,,
+spatial,-,Local USM (ours),64,79.7,80.7,70.5,89.3,86.3,75.0,36.35,,,,
+motion,exact,None,144,11.1,10.9,7.8,13.7,11.2,11.2,0.2,10.2,,,
+motion,exact,Wiener,144,69.4,76.3,71.7,81.0,94.0,86.2,29.15,48.7,,,
+motion,exact,RL,144,70.1,71.8,66.1,76.9,84.4,72.4,299.15,58.6,,,
+motion,exact,Smoothed RL (ours),144,77.1,79.4,76.2,82.6,91.4,80.5,932.2,66.4,,,
+motion,small_error,None,144,11.1,10.9,7.8,13.7,11.2,11.2,0.2,10.2,,,
+motion,small_error,Wiener,144,40.3,44.8,42.2,47.0,57.0,48.4,36.9,28.9,,,
+motion,small_error,RL,144,39.6,45.6,41.8,49.7,53.4,50.8,513.5999999999999,32.6,,,
+motion,small_error,Smoothed RL (ours),144,44.4,48.7,43.3,53.9,54.7,50.3,654.4,41.1,,,
+lowlight,-,None,80,67.5,67.5,63.0,72.0,,,0.2,,99.2,99.6,19.5
+lowlight,-,Gamma,80,75.0,77.5,75.8,78.9,,,2.8499999999999996,,99.2,98.4,45.7
+lowlight,-,CLAHE,80,77.5,78.3,76.9,79.7,,,3.55,,98.4,98.8,47.7
+lowlight,-,CLAHE blend (ours),80,77.5,78.9,77.0,80.5,,,21.5,,98.4,99.6,48.4

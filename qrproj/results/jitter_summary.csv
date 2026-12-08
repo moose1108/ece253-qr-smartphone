@@ -1,0 +1,31 @@
+artifact,kernel,method,n,single,single_pct,jit_acc_pct,ci_low,ci_high
+spatial,known,Laplacian,64,58,90.6,92.2,89.3,95.1
+spatial,known,Local USM (ours),64,58,90.6,92.0,88.1,95.5
+spatial,known,None,64,41,64.1,63.9,56.6,71.1
+spatial,known,USM,64,57,89.1,90.8,85.2,95.7
+motion,known,None,48,7,14.6,11.2,7.6,14.3
+motion,known,RL,48,48,100.0,98.7,97.1,99.7
+motion,known,Smoothed RL (ours),48,46,95.8,98.4,96.9,99.5
+motion,known,Wiener,48,43,89.6,89.3,83.3,94.8
+motion,mismatch,None,48,7,14.6,11.2,7.6,14.3
+motion,mismatch,RL,48,5,10.4,12.0,4.7,20.6
+motion,mismatch,Smoothed RL (ours),48,5,10.4,13.5,6.5,21.6
+motion,mismatch,Wiener,48,7,14.6,13.3,10.2,16.4
+lowlight,known,CLAHE,64,62,96.9,94.9,91.0,97.9
+lowlight,known,CLAHE blend (ours),64,62,96.9,95.1,91.2,98.0
+lowlight,known,Gamma,64,47,73.4,76.8,68.9,83.4
+lowlight,known,None,64,20,31.2,31.8,23.4,40.2
+joint,known,None,48,25,52.1,54.2,45.6,62.0
+joint,known,P1 baseline,48,5,10.4,15.6,9.6,21.9
+joint,known,P1 modified,48,0,0.0,0.3,0.0,0.8
+joint,known,P1 re-tuned,48,42,87.5,85.4,77.1,93.2
+joint,known,P2 baseline,48,5,10.4,16.7,11.5,21.4
+joint,known,P2 modified,48,1,2.1,2.3,1.3,3.4
+joint,known,P2 re-tuned,48,39,81.2,84.9,78.9,90.9
+joint,mismatch,None,48,25,52.1,54.2,45.6,62.0
+joint,mismatch,P1 baseline,48,1,2.1,2.6,0.5,4.7
+joint,mismatch,P1 modified,48,0,0.0,0.0,0.0,0.0
+joint,mismatch,P1 re-tuned,48,35,72.9,79.9,71.1,88.3
+joint,mismatch,P2 baseline,48,2,4.2,7.0,3.1,11.5
+joint,mismatch,P2 modified,48,0,0.0,0.5,0.0,1.6
+joint,mismatch,P2 re-tuned,48,36,75.0,78.9,72.4,85.7

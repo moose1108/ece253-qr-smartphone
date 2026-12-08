@@ -1,0 +1,60 @@
+{
+ "spatial|-": {
+  "None": {},
+  "USM": {
+   "sigma": 3.0,
+   "alpha": 12.0
+  },
+  "Laplacian": {
+   "c": 5.0,
+   "pre_sigma": 1.5
+  },
+  "Local USM (ours)": {
+   "sigma": 4.0,
+   "alpha_min": 2.0,
+   "alpha_max": 16.0
+  }
+ },
+ "motion|exact": {
+  "None": {},
+  "Wiener": {
+   "K": 0.01
+  },
+  "RL": {
+   "n_iter": 50
+  },
+  "Smoothed RL (ours)": {
+   "n_iter": 120,
+   "smooth_sigma": 0.3
+  }
+ },
+ "motion|small_error": {
+  "None": {},
+  "Wiener": {
+   "K": 0.01
+  },
+  "RL": {
+   "n_iter": 80
+  },
+  "Smoothed RL (ours)": {
+   "n_iter": 80,
+   "smooth_sigma": 0.3
+  }
+ },
+ "lowlight|-": {
+  "None": {},
+  "Gamma": {
+   "gamma": 0.5
+  },
+  "CLAHE": {
+   "clip": 10.0,
+   "tiles": 4
+  },
+  "CLAHE blend (ours)": {
+   "clip": 16.0,
+   "tiles": 4,
+   "t_lo": 0.02,
+   "t_hi": 0.6
+  }
+ }
+}

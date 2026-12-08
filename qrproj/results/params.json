@@ -1,0 +1,79 @@
+{
+ "spatial": {
+  "None": {},
+  "USM": {
+   "sigma": 4.0,
+   "alpha": 6.0
+  },
+  "Laplacian": {
+   "c": 2.0,
+   "pre_sigma": 1.0
+  },
+  "Local USM (ours)": {
+   "sigma": 4.0,
+   "alpha_min": 2.0,
+   "alpha_max": 12.0
+  }
+ },
+ "motion": {
+  "None": {},
+  "Wiener": {
+   "K": 0.03
+  },
+  "RL": {
+   "n_iter": 80
+  },
+  "Smoothed RL (ours)": {
+   "n_iter": 80,
+   "smooth_sigma": 0.3
+  }
+ },
+ "lowlight": {
+  "None": {},
+  "Gamma": {
+   "gamma": 0.5
+  },
+  "CLAHE": {
+   "clip": 10.0,
+   "tiles": 4
+  },
+  "CLAHE blend (ours)": {
+   "clip": 10.0,
+   "tiles": 4,
+   "t_lo": 0.1,
+   "t_hi": 0.35
+  }
+ },
+ "_dev_score": {
+  "spatial": {
+   "None": NaN,
+   "USM": 30.4408,
+   "Laplacian": 30.5577,
+   "Local USM (ours)": 30.3942
+  },
+  "motion": {
+   "None": NaN,
+   "Wiener": 23.7584,
+   "RL": 22.6575,
+   "Smoothed RL (ours)": 22.7119
+  },
+  "lowlight": {
+   "None": NaN,
+   "Gamma": 22.3873,
+   "CLAHE": 28.4284,
+   "CLAHE blend (ours)": 29.4562
+  }
+ },
+ "_joint_sets": {
+  "baseline": {
+   "spatial": "Laplacian",
+   "motion": "Wiener",
+   "lowlight": "CLAHE"
+  },
+  "modified": {
+   "spatial": "Local USM (ours)",
+   "motion": "Smoothed RL (ours)",
+   "lowlight": "CLAHE blend (ours)"
+  }
+ }
+}

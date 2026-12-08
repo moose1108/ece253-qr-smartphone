@@ -1,0 +1,53 @@
+category,tuned_on,method,n_images,n_qr,decode_pct,ci_low,ci_high
+nominal,-,None,39,47,50.0,36.7,63.8
+nominal,real,CLAHE,39,47,48.4,34.7,62.8
+nominal,real,CLAHE blend (ours),39,47,49.2,35.9,63.1
+nominal,real,Gamma,39,47,41.8,28.3,56.8
+nominal,real,Laplacian,39,47,46.8,33.6,61.0
+nominal,real,Local USM (ours),39,47,44.1,31.2,58.2
+nominal,real,USM,39,47,42.3,29.5,56.4
+nominal,synthetic,CLAHE,39,47,28.5,17.3,41.4
+nominal,synthetic,CLAHE blend (ours),39,47,43.4,30.9,57.0
+nominal,synthetic,Gamma,39,47,38.0,25.0,52.0
+nominal,synthetic,Laplacian,39,47,25.3,14.7,37.0
+nominal,synthetic,Local USM (ours),39,47,45.5,31.8,60.4
+nominal,synthetic,USM,39,47,30.9,19.9,43.5
+blurred,-,None,27,36,16.7,6.9,29.3
+blurred,real,CLAHE,27,36,22.9,11.8,37.2
+blurred,real,CLAHE blend (ours),27,36,17.0,7.0,29.5
+blurred,real,Gamma,27,36,14.2,4.6,25.5
+blurred,real,Laplacian,27,36,17.7,8.0,30.6
+blurred,real,Local USM (ours),27,36,16.3,6.8,28.6
+blurred,real,USM,27,36,18.4,8.2,31.6
+blurred,synthetic,CLAHE,27,36,16.0,4.7,29.4
+blurred,synthetic,CLAHE blend (ours),27,36,20.5,9.6,34.7
+blurred,synthetic,Gamma,27,36,8.3,1.8,17.1
+blurred,synthetic,Laplacian,27,36,8.0,1.7,16.9
+blurred,synthetic,Local USM (ours),27,36,12.8,4.0,23.0
+blurred,synthetic,USM,27,36,13.2,4.9,24.1
+brightness,-,None,17,52,18.3,6.1,31.8
+brightness,real,CLAHE,17,52,16.8,5.0,31.4
+brightness,real,CLAHE blend (ours),17,52,17.1,4.6,32.1
+brightness,real,Gamma,17,52,20.4,7.6,35.6
+brightness,real,Laplacian,17,52,18.0,6.0,31.5
+brightness,real,Local USM (ours),17,52,18.3,6.1,32.0
+brightness,real,USM,17,52,20.2,6.9,35.0
+brightness,synthetic,CLAHE,17,52,15.9,4.2,30.2
+brightness,synthetic,CLAHE blend (ours),17,52,15.1,4.3,28.4
+brightness,synthetic,Gamma,17,52,10.6,4.3,18.1
+brightness,synthetic,Laplacian,17,52,1.2,0.0,3.2
+brightness,synthetic,Local USM (ours),17,52,20.2,7.4,34.1
+brightness,synthetic,USM,17,52,4.3,0.5,10.6
+shadows,-,None,8,13,60.6,25.0,81.6
+shadows,real,CLAHE,8,13,64.4,30.5,82.8
+shadows,real,CLAHE blend (ours),8,13,59.6,23.6,80.9
+shadows,real,Gamma,8,13,55.8,21.9,75.0
+shadows,real,Laplacian,8,13,61.5,26.2,82.4
+shadows,real,Local USM (ours),8,13,61.5,23.7,83.3
+shadows,real,USM,8,13,58.7,25.0,78.6
+shadows,synthetic,CLAHE,8,13,58.7,7.8,82.9
+shadows,synthetic,CLAHE blend (ours),8,13,56.7,9.4,79.0
+shadows,synthetic,Gamma,8,13,32.7,6.2,52.7
+shadows,synthetic,Laplacian,8,13,16.3,0.0,28.9
+shadows,synthetic,Local USM (ours),8,13,41.3,0.0,60.4
+shadows,synthetic,USM,8,13,31.7,0.0,47.8

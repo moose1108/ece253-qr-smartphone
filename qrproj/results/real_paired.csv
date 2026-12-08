@@ -1,0 +1,13 @@
+condition,ours,vs,diff,lo,hi
+spatial,Local USM (ours),USM,4.7,-1.6,9.4
+spatial,Local USM (ours),Laplacian,-20.3,-42.2,-4.7
+spatial,Local USM (ours),None,-21.9,-42.2,-6.2
+motion,Smoothed RL (ours),Wiener,-35.9,-65.6,-10.9
+motion,Smoothed RL (ours),RL,10.9,1.6,26.6
+motion,Smoothed RL (ours),None,-39.1,-68.8,-10.9
+lowlight,CLAHE blend (ours),Gamma,3.1,0.0,7.8
+lowlight,CLAHE blend (ours),CLAHE,0.0,0.0,0.0
+lowlight,CLAHE blend (ours),None,0.0,0.0,0.0
+joint,P1 re-tuned (ours),P1 re-tuned,-18.8,-40.6,-3.1
+joint,P1 re-tuned (ours),P2 re-tuned,-17.2,-34.4,-3.1
+joint,P1 re-tuned (ours),None,-35.9,-62.5,-10.9

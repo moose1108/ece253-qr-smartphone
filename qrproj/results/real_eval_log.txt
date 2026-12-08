@@ -1,0 +1,266 @@
+kernels chosen on dev (Wiener ranking, shared): [(13, 90), (5, 135), (5, 90)] | dev decodes per kernel: [1, 0, 0]
+R01 clean None                   correct 1.0
+R02 clean None                   correct 1.0
+R01 lowlight None                   correct 1.0
+R01 lowlight Gamma                  correct 1.0
+R01 lowlight CLAHE                  correct 1.0
+R01 lowlight CLAHE blend (ours)     correct 1.0
+R02 lowlight None                   not_detected 0.0
+R02 lowlight Gamma                  correct 1.0
+R02 lowlight CLAHE                  correct 1.0
+R02 lowlight CLAHE blend (ours)     correct 1.0
+R03 clean None                   correct 1.0
+R02 spatial None                   correct 1.0
+R02 spatial USM                    correct 1.0
+R02 spatial Laplacian              correct 0.875
+R02 spatial Local USM (ours)       correct 1.0
+R01 spatial None                   detected_not_decoded 0.0
+R01 spatial USM                    detected_not_decoded 0.0
+R01 spatial Laplacian              detected_not_decoded 0.0
+R01 spatial Local USM (ours)       detected_not_decoded 0.0
+R03 lowlight None                   correct 1.0
+R03 lowlight Gamma                  correct 1.0
+R03 lowlight CLAHE                  correct 1.0
+R03 lowlight CLAHE blend (ours)     correct 1.0
+R04 clean None                   correct 1.0
+R04 spatial None                   not_detected 0.0
+R04 spatial USM                    not_detected 0.0
+R04 spatial Laplacian              not_detected 0.0
+R04 spatial Local USM (ours)       not_detected 0.0
+R03 spatial None                   detected_not_decoded 0.375
+R03 spatial USM                    not_detected 0.0
+R03 spatial Laplacian              not_detected 0.375
+R03 spatial Local USM (ours)       not_detected 0.125
+R04 lowlight None                   correct 1.0
+R04 lowlight Gamma                  correct 1.0
+R04 lowlight CLAHE                  correct 1.0
+R04 lowlight CLAHE blend (ours)     correct 1.0
+R02 joint None                   not_detected 0.0
+R02 joint P1 baseline            not_detected 0.0
+R02 joint P2 baseline            not_detected 0.0
+R02 joint P1 modified            not_detected 0.0
+R02 joint P2 modified            not_detected 0.0
+R02 joint P1 re-tuned            not_detected 0.0
+R02 joint P2 re-tuned            not_detected 0.0
+R02 joint P1 re-tuned (ours)     detected_not_decoded 0.0
+R02 joint P2 re-tuned (ours)     not_detected 0.0
+R01 joint None                   not_detected 0.0
+R01 joint P1 baseline            not_detected 0.0
+R01 joint P2 baseline            not_detected 0.0
+R01 joint P1 modified            not_detected 0.0
+R01 joint P2 modified            not_detected 0.0
+R01 joint P1 re-tuned            not_detected 0.0
+R01 joint P2 re-tuned            detected_not_decoded 0.0
+R01 joint P1 re-tuned (ours)     not_detected 0.125
+R01 joint P2 re-tuned (ours)     detected_not_decoded 0.0
+R05 clean None                   correct 1.0
+R05 spatial None                   correct 0.75
+R05 spatial USM                    correct 0.75
+R05 spatial Laplacian              correct 0.25
+R05 spatial Local USM (ours)       correct 0.625
+R05 lowlight None                   correct 1.0
+R05 lowlight Gamma                  correct 1.0
+R05 lowlight CLAHE                  correct 1.0
+R05 lowlight CLAHE blend (ours)     correct 1.0
+R01 motion None                   detected_not_decoded 0.0
+R01 motion Wiener                 correct 0.875
+R01 motion RL                     not_detected 0.0
+R01 motion Smoothed RL (ours)     not_detected 0.0
+R02 motion None                   detected_not_decoded 0.0
+R02 motion Wiener                 not_detected 0.0
+R02 motion RL                     not_detected 0.0
+R02 motion Smoothed RL (ours)     not_detected 0.0
+R06 clean None                   correct 1.0
+R03 motion None                   detected_not_decoded 0.125
+R03 motion Wiener                 detected_not_decoded 0.0
+R03 motion RL                     not_detected 0.0
+R03 motion Smoothed RL (ours)     not_detected 0.125
+R06 lowlight None                   correct 1.0
+R06 lowlight Gamma                  correct 0.875
+R06 lowlight CLAHE                  correct 1.0
+R06 lowlight CLAHE blend (ours)     correct 1.0
+R06 spatial None                   correct 1.0
+R06 spatial USM                    detected_not_decoded 0.125
+R06 spatial Laplacian              correct 1.0
+R06 spatial Local USM (ours)       detected_not_decoded 0.125
+R07 clean None                   correct 1.0
+R04 joint None                   detected_not_decoded 0.0
+R04 joint P1 baseline            not_detected 0.0
+R04 joint P2 baseline            not_detected 0.0
+R04 joint P1 modified            not_detected 0.0
+R04 joint P2 modified            not_detected 0.0
+R04 joint P1 re-tuned            detected_not_decoded 0.125
+R04 joint P2 re-tuned            correct 0.375
+R04 joint P1 re-tuned (ours)     detected_not_decoded 0.125
+R04 joint P2 re-tuned (ours)     detected_not_decoded 0.0
+R03 joint None                   not_detected 0.0
+R03 joint P1 baseline            detected_not_decoded 0.0
+R03 joint P2 baseline            not_detected 0.0
+R03 joint P1 modified            not_detected 0.0
+R03 joint P2 modified            not_detected 0.0
+R03 joint P1 re-tuned            not_detected 0.0
+R03 joint P2 re-tuned            not_detected 0.0
+R03 joint P1 re-tuned (ours)     not_detected 0.0
+R03 joint P2 re-tuned (ours)     not_detected 0.0
+R07 spatial None                   correct 1.0
+R07 spatial USM                    correct 0.875
+R07 spatial Laplacian              correct 1.0
+R07 spatial Local USM (ours)       correct 1.0
+R07 lowlight None                   correct 1.0
+R07 lowlight Gamma                  correct 1.0
+R07 lowlight CLAHE                  correct 1.0
+R07 lowlight CLAHE blend (ours)     correct 1.0
+R08 clean None                   correct 1.0
+R04 motion None                   detected_not_decoded 0.0
+R04 motion Wiener                 detected_not_decoded 0.0
+R04 motion RL                     detected_not_decoded 0.0
+R04 motion Smoothed RL (ours)     detected_not_decoded 0.0
+R08 spatial None                   correct 1.0
+R08 spatial USM                    correct 0.75
+R08 spatial Laplacian              correct 1.0
+R08 spatial Local USM (ours)       correct 0.875
+R08 lowlight None                   correct 1.0
+R08 lowlight Gamma                  correct 1.0
+R08 lowlight CLAHE                  correct 1.0
+R08 lowlight CLAHE blend (ours)     correct 1.0
+R05 joint None                   detected_not_decoded 0.0
+R05 joint P1 baseline            not_detected 0.0
+R05 joint P2 baseline            not_detected 0.0
+R05 joint P1 modified            not_detected 0.0
+R05 joint P2 modified            not_detected 0.0
+R05 joint P1 re-tuned            detected_not_decoded 0.0
+R05 joint P2 re-tuned            detected_not_decoded 0.0
+R05 joint P1 re-tuned (ours)     detected_not_decoded 0.0
+R05 joint P2 re-tuned (ours)     detected_not_decoded 0.0
+R09 clean None                   correct 1.0
+R06 joint None                   detected_not_decoded 0.125
+R06 joint P1 baseline            not_detected 0.0
+R06 joint P2 baseline            not_detected 0.0
+R06 joint P1 modified            not_detected 0.0
+R06 joint P2 modified            not_detected 0.0
+R06 joint P1 re-tuned            not_detected 0.0
+R06 joint P2 re-tuned            not_detected 0.0
+R06 joint P1 re-tuned (ours)     not_detected 0.0
+R06 joint P2 re-tuned (ours)     not_detected 0.0
+R05 motion None                   detected_not_decoded 0.0
+R05 motion Wiener                 not_detected 0.0
+R05 motion RL                     not_detected 0.0
+R05 motion Smoothed RL (ours)     not_detected 0.0
+R09 lowlight None                   not_detected 0.0
+R09 lowlight Gamma                  correct 1.0
+R09 lowlight CLAHE                  correct 1.0
+R09 lowlight CLAHE blend (ours)     correct 1.0
+R09 spatial None                   detected_not_decoded 0.0
+R09 spatial USM                    not_detected 0.0
+R09 spatial Laplacian              not_detected 0.0
+R09 spatial Local USM (ours)       detected_not_decoded 0.0
+R10 clean None                   correct 1.0
+R07 joint None                   detected_not_decoded 0.625
+R07 joint P1 baseline            not_detected 0.0
+R07 joint P2 baseline            not_detected 0.0
+R07 joint P1 modified            not_detected 0.0
+R07 joint P2 modified            not_detected 0.0
+R07 joint P1 re-tuned            not_detected 0.625
+R07 joint P2 re-tuned            not_detected 0.375
+R07 joint P1 re-tuned (ours)     not_detected 0.25
+R07 joint P2 re-tuned (ours)     not_detected 0.625
+R06 motion None                   correct 0.875
+R06 motion Wiener                 not_detected 0.125
+R06 motion RL                     not_detected 0.0
+R06 motion Smoothed RL (ours)     not_detected 0.0
+R10 spatial None                   correct 1.0
+R10 spatial USM                    correct 0.75
+R10 spatial Laplacian              correct 1.0
+R10 spatial Local USM (ours)       correct 0.875
+R07 motion None                   correct 0.875
+R07 motion Wiener                 correct 1.0
+R07 motion RL                     not_detected 0.0
+R07 motion Smoothed RL (ours)     not_detected 0.0
+R11 clean None                   correct 1.0
+R10 lowlight None                   correct 1.0
+R10 lowlight Gamma                  correct 0.875
+R10 lowlight CLAHE                  correct 1.0
+R10 lowlight CLAHE blend (ours)     correct 1.0
+R08 joint None                   correct 1.0
+R08 joint P1 baseline            not_detected 0.0
+R08 joint P2 baseline            not_detected 0.0
+R08 joint P1 modified            not_detected 0.0
+R08 joint P2 modified            not_detected 0.0
+R08 joint P1 re-tuned            correct 1.0
+R08 joint P2 re-tuned            correct 1.0
+R08 joint P1 re-tuned (ours)     correct 0.75
+R08 joint P2 re-tuned (ours)     correct 1.0
+R11 spatial None                   correct 1.0
+R11 spatial USM                    correct 1.0
+R11 spatial Laplacian              correct 1.0
+R11 spatial Local USM (ours)       correct 1.0
+R11 lowlight None                   correct 1.0
+R11 lowlight Gamma                  correct 1.0
+R11 lowlight CLAHE                  correct 1.0
+R11 lowlight CLAHE blend (ours)     correct 1.0
+R12 clean None                   correct 1.0
+R08 motion None                   correct 1.0
+R08 motion Wiener                 correct 0.625
+R08 motion RL                     not_detected 0.0
+R08 motion Smoothed RL (ours)     detected_not_decoded 0.0
+R12 spatial None                   correct 1.0
+R12 spatial USM                    correct 0.75
+R12 spatial Laplacian              correct 0.875
+R12 spatial Local USM (ours)       detected_not_decoded 0.625
+R12 lowlight None                   correct 1.0
+R12 lowlight Gamma                  correct 1.0
+R12 lowlight CLAHE                  correct 1.0
+R12 lowlight CLAHE blend (ours)     correct 1.0
+R10 motion None                   correct 0.875
+R10 motion Wiener                 correct 0.875
+R10 motion RL                     not_detected 0.0
+R10 motion Smoothed RL (ours)     correct 0.625
+R09 joint None                   detected_not_decoded 0.0
+R09 joint P1 baseline            not_detected 0.0
+R09 joint P2 baseline            not_detected 0.0
+R09 joint P1 modified            not_detected 0.0
+R09 joint P2 modified            not_detected 0.0
+R09 joint P1 re-tuned            not_detected 0.0
+R09 joint P2 re-tuned            detected_not_decoded 0.0
+R09 joint P1 re-tuned (ours)     detected_not_decoded 0.0
+R09 joint P2 re-tuned (ours)     not_detected 0.0
+R09 motion None                   detected_not_decoded 0.0
+R09 motion Wiener                 detected_not_decoded 0.0
+R09 motion RL                     not_detected 0.0
+R09 motion Smoothed RL (ours)     not_detected 0.0
+R11 motion None                   correct 1.0
+R11 motion Wiener                 correct 1.0
+R11 motion RL                     correct 0.75
+R11 motion Smoothed RL (ours)     correct 0.875
+R10 joint None                   correct 1.0
+R10 joint P1 baseline            not_detected 0.0
+R10 joint P2 baseline            not_detected 0.0
+R10 joint P1 modified            not_detected 0.0
+R10 joint P2 modified            detected_not_decoded 0.0
+R10 joint P1 re-tuned            not_detected 0.0
+R10 joint P2 re-tuned            not_detected 0.0
+R10 joint P1 re-tuned (ours)     not_detected 0.0
+R10 joint P2 re-tuned (ours)     not_detected 0.125
+R11 joint None                   correct 1.0
+R11 joint P1 baseline            not_detected 0.0
+R11 joint P2 baseline            not_detected 0.0
+R11 joint P1 modified            not_detected 0.0
+R11 joint P2 modified            not_detected 0.0
+R11 joint P1 re-tuned            correct 1.0
+R11 joint P2 re-tuned            correct 0.875
+R11 joint P1 re-tuned (ours)     not_detected 0.125
+R11 joint P2 re-tuned (ours)     not_detected 0.375
+R12 joint None                   correct 0.375
+R12 joint P1 baseline            not_detected 0.0
+R12 joint P2 baseline            not_detected 0.0
+R12 joint P1 modified            not_detected 0.0
+R12 joint P2 modified            not_detected 0.0
+R12 joint P1 re-tuned            detected_not_decoded 0.0
+R12 joint P2 re-tuned            detected_not_decoded 0.0
+R12 joint P1 re-tuned (ours)     detected_not_decoded 0.0
+R12 joint P2 re-tuned (ours)     detected_not_decoded 0.0
+R12 motion None                   detected_not_decoded 0.0
+R12 motion Wiener                 correct 0.875
+R12 motion RL                     not_detected 0.0
+R12 motion Smoothed RL (ours)     not_detected 0.0
+wrote results/real_runs.csv

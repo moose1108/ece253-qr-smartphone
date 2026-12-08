@@ -1,0 +1,45 @@
+split,condition,method,n,correct,jit,jit_lo,jit_hi,detected,fixed,broken,not_detected,detected_not_decoded,wrong_message,median_ms,scenes_correct
+dev,clean,None,4,4,100.0,100.0,100.0,4,0,0,0,0,0,0.4,R01 R02 R05 R09
+dev,spatial,None,4,2,43.8,0.0,87.5,4,0,0,0,2,0,0.6,R02 R05
+dev,spatial,USM,4,2,43.8,0.0,87.5,3,0,0,1,1,0,46.5,R02 R05
+dev,spatial,Laplacian,4,2,28.1,0.0,65.6,3,0,0,1,1,0,29.0,R02 R05
+dev,spatial,Local USM (ours),4,2,40.6,0.0,81.2,4,0,0,0,2,0,194.4,R02 R05
+dev,motion,None,4,0,0.0,0.0,0.0,4,0,0,0,4,0,0.4,
+dev,motion,Wiener,4,1,21.9,0.0,65.6,2,1,0,2,1,0,872.9,R01
+dev,motion,RL,4,0,0.0,0.0,0.0,0,0,0,4,0,0,10231.8,
+dev,motion,Smoothed RL (ours),4,0,0.0,0.0,0.0,0,0,0,4,0,0,13090.2,
+dev,lowlight,None,4,2,50.0,0.0,100.0,2,0,0,2,0,0,0.8,R01 R05
+dev,lowlight,Gamma,4,4,100.0,100.0,100.0,4,2,0,0,0,0,23.8,R01 R02 R05 R09
+dev,lowlight,CLAHE,4,4,100.0,100.0,100.0,4,2,0,0,0,0,15.8,R01 R02 R05 R09
+dev,lowlight,CLAHE blend (ours),4,4,100.0,100.0,100.0,4,2,0,0,0,0,95.0,R01 R02 R05 R09
+dev,joint,None,4,0,0.0,0.0,0.0,2,0,0,2,2,0,0.5,
+dev,joint,P1 baseline,4,0,0.0,0.0,0.0,0,0,0,4,0,0,180.8,
+dev,joint,P2 baseline,4,0,0.0,0.0,0.0,0,0,0,4,0,0,152.5,
+dev,joint,P1 modified,4,0,0.0,0.0,0.0,0,0,0,4,0,0,4677.3,
+dev,joint,P2 modified,4,0,0.0,0.0,0.0,0,0,0,4,0,0,5365.6,
+dev,joint,P1 re-tuned,4,0,0.0,0.0,0.0,1,0,0,3,1,0,226.6,
+dev,joint,P2 re-tuned,4,0,0.0,0.0,0.0,3,0,0,1,3,0,171.8,
+dev,joint,P1 re-tuned (ours),4,0,3.1,0.0,9.4,3,0,0,1,3,0,743.2,
+dev,joint,P2 re-tuned (ours),4,0,0.0,0.0,0.0,2,0,0,2,2,0,784.5,
+test,clean,None,8,8,100.0,100.0,100.0,8,0,0,0,0,0,0.2,R03 R04 R06 R07 R08 R10 R11 R12
+test,spatial,None,8,6,79.7,54.7,100.0,7,0,0,1,1,0,0.2,R06 R07 R08 R10 R11 R12
+test,spatial,USM,8,5,53.1,25.0,79.7,6,0,1,2,1,0,29.4,R07 R08 R10 R11 R12
+test,spatial,Laplacian,8,6,78.1,50.0,98.4,6,0,0,2,0,0,27.4,R06 R07 R08 R10 R11 R12
+test,spatial,Local USM (ours),8,4,57.8,29.7,82.8,6,0,2,2,2,0,228.1,R07 R08 R10 R11
+test,motion,None,8,5,59.4,26.6,89.1,8,0,0,0,3,0,0.6,R06 R07 R08 R10 R11
+test,motion,Wiener,8,5,56.2,26.6,82.8,7,1,1,1,2,0,345.2,R07 R08 R10 R11 R12
+test,motion,RL,8,1,9.4,0.0,28.1,2,0,4,6,1,0,10991.8,R11
+test,motion,Smoothed RL (ours),8,2,20.3,1.6,45.3,4,0,3,4,2,0,10584.6,R10 R11
+test,lowlight,None,8,8,100.0,100.0,100.0,8,0,0,0,0,0,0.3,R03 R04 R06 R07 R08 R10 R11 R12
+test,lowlight,Gamma,8,8,96.9,92.2,100.0,8,0,0,0,0,0,13.6,R03 R04 R06 R07 R08 R10 R11 R12
+test,lowlight,CLAHE,8,8,100.0,100.0,100.0,8,0,0,0,0,0,16.0,R03 R04 R06 R07 R08 R10 R11 R12
+test,lowlight,CLAHE blend (ours),8,8,100.0,100.0,100.0,8,0,0,0,0,0,90.2,R03 R04 R06 R07 R08 R10 R11 R12
+test,joint,None,8,4,51.6,23.4,79.7,7,0,0,1,3,0,0.4,R08 R10 R11 R12
+test,joint,P1 baseline,8,0,0.0,0.0,0.0,1,0,4,7,1,0,179.6,
+test,joint,P2 baseline,8,0,0.0,0.0,0.0,0,0,4,8,0,0,163.9,
+test,joint,P1 modified,8,0,0.0,0.0,0.0,0,0,4,8,0,0,4453.4,
+test,joint,P2 modified,8,0,0.0,0.0,0.0,1,0,4,7,1,0,4215.0,
+test,joint,P1 re-tuned,8,2,34.4,9.3,65.6,4,0,2,4,2,0,149.4,R08 R11
+test,joint,P2 re-tuned,8,3,32.8,9.4,60.9,4,1,2,4,1,0,139.4,R04 R08 R11
+test,joint,P1 re-tuned (ours),8,1,15.6,3.1,34.4,3,0,3,5,2,0,605.0,R08
+test,joint,P2 re-tuned (ours),8,1,26.6,4.7,53.1,3,0,3,5,2,0,675.8,R08

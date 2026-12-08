@@ -1,0 +1,28 @@
+{
+ "USM": {
+  "alpha": 0.25,
+  "sigma": 1.0
+ },
+ "Laplacian": {
+  "c": 0.1,
+  "pre_sigma": 2.0
+ },
+ "Local USM (ours)": {
+  "alpha_max": 1.0,
+  "alpha_min": 0.0,
+  "sigma": 4.0
+ },
+ "Gamma": {
+  "gamma": 0.8
+ },
+ "CLAHE": {
+  "clip": 1.0,
+  "tiles": 4
+ },
+ "CLAHE blend (ours)": {
+  "clip": 2.0,
+  "t_hi": 0.3,
+  "t_lo": 0.05,
+  "tiles": 4
+ }
+}

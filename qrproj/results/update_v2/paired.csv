@@ -1,0 +1,13 @@
+artifact,kernel,comparison,diff,lo,hi,significant
+spatial,known,Local USM (ours) - USM,1.2,-1.2,3.5,0
+spatial,known,Local USM (ours) - Laplacian,-0.2,-2.0,1.8,0
+motion,known,Smoothed RL (ours) - RL,-0.3,-1.3,0.8,0
+motion,known,Smoothed RL (ours) - Wiener,9.1,3.1,15.6,1
+motion,mismatch,Smoothed RL (ours) - RL,1.6,-1.0,4.4,0
+motion,mismatch,Smoothed RL (ours) - Wiener,0.3,-8.3,10.2,0
+lowlight,known,CLAHE blend (ours) - CLAHE,0.2,0.0,0.6,0
+lowlight,known,CLAHE blend (ours) - Gamma,18.4,12.5,24.0,1
+joint,known,P1 re-tuned - P2 re-tuned,0.5,-4.9,5.7,0
+joint,mismatch,P1 re-tuned - P2 re-tuned,1.0,-5.2,6.8,0
+joint,known,P1 modified - P1 baseline,-15.4,-21.1,-9.9,1
+joint,known,P2 modified - P2 baseline,-14.3,-18.8,-9.1,1

@@ -1,0 +1,27 @@
+artifact,kernel,method,n,correct,acc,detected,fixed,broken,psnr,ssim,median_ms
+spatial,known,None,64,41,64.1,85.9,0,0,27.32,0.919,0.1
+spatial,known,USM,64,57,89.1,90.6,19,3,13.99,0.423,5.6
+spatial,known,Laplacian,64,58,90.6,90.6,18,1,17.17,0.536,3.6
+spatial,known,Local USM (ours),64,58,90.6,90.6,19,2,13.5,0.394,35.9
+motion,known,None,48,7,14.6,62.5,0,0,19.91,0.645,0.1
+motion,known,Wiener,48,43,89.6,97.9,36,0,22.78,0.715,30.5
+motion,known,RL,48,48,100.0,100.0,41,0,23.51,0.633,450.2
+motion,known,Smoothed RL (ours),48,46,95.8,95.8,40,1,23.9,0.681,542.8
+motion,mismatch,None,48,7,14.6,62.5,0,0,19.91,0.645,0.1
+motion,mismatch,Wiener,48,7,14.6,50.0,2,2,20.35,0.607,28.8
+motion,mismatch,RL,48,5,10.4,54.2,4,6,18.7,0.474,463.5
+motion,mismatch,Smoothed RL (ours),48,5,10.4,64.6,4,6,19.26,0.525,573.6
+lowlight,known,None,64,20,31.2,39.1,0,0,6.94,0.189,0.1
+lowlight,known,Gamma,64,47,73.4,78.1,27,0,8.87,0.375,2.0
+lowlight,known,CLAHE,64,62,96.9,98.4,43,1,10.0,0.398,2.5
+lowlight,known,CLAHE blend (ours),64,62,96.9,98.4,43,1,10.15,0.433,14.0
+joint,known,None,48,25,52.1,89.6,0,0,6.54,0.12,0.1
+joint,known,P1 baseline,48,5,10.4,18.8,0,20,11.3,0.22,24.8
+joint,known,P2 baseline,48,5,10.4,43.8,2,22,10.21,0.204,24.7
+joint,known,P1 modified,48,0,0.0,4.2,0,25,9.34,0.18,552.2
+joint,known,P2 modified,48,1,2.1,8.3,0,24,8.39,0.152,552.0
+joint,mismatch,None,48,25,52.1,89.6,0,0,6.54,0.12,0.1
+joint,mismatch,P1 baseline,48,1,2.1,10.4,0,24,11.06,0.205,26.4
+joint,mismatch,P2 baseline,48,2,4.2,18.8,1,24,10.01,0.191,26.7
+joint,mismatch,P1 modified,48,0,0.0,8.3,0,25,9.06,0.163,555.4
+joint,mismatch,P2 modified,48,0,0.0,8.3,0,25,8.14,0.138,556.9

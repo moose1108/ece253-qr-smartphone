@@ -1,0 +1,620 @@
+% ECE 253 Final Report -- Team Smartphone
+% ICASSP 2027 template (spconf.sty), double column, as required by Handout #7.
+\documentclass[10pt,letterpaper]{article}
+\usepackage{spconf}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{../figures/}}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{9pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{0.9}\renewcommand{\bottomfraction}{0.6}\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.8}\renewcommand{\dbltopfraction}{0.9}\renewcommand{\dblfloatpagefraction}{0.8}
+\setcounter{topnumber}{3}\setcounter{dbltopnumber}{2}\setcounter{totalnumber}{5}
+\setlist{nosep,leftmargin=*}
+
+\newcommand{\ours}[1]{\textbf{#1}}
+% >>> Replace with the real repository URL before submission <<<
+\newcommand{\githuburl}{https://github.com/TODO/ece253-qr-smartphone}
+\definecolor{boxblue}{HTML}{E8EEFA}
+\definecolor{boxgray}{HTML}{F1F0EA}
+\definecolor{boxorange}{HTML}{FBEDE6}
+\definecolor{boxgreen}{HTML}{E5F3EC}
+\definecolor{boxred}{HTML}{F8E3E3}
+
+\title{Improving QR Code Recognition under Three Common Smartphone Camera Artifacts}
+\name{Yun-Chen Tsai \qquad Meng-Chi Tsai \qquad Ting-Yu Yu}
+\address{ECE 253: Digital Image Processing, University of California San Diego\\
+Final Project Report (Team Smartphone) --- December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+QR codes connect printed objects to payments, menus and tickets, but the photos a phone takes of them are often degraded. We studied three everyday smartphone artifacts, water droplets on the code's plastic sleeve, motion blur from hand shake, and low illumination, and asked whether classical image processing placed in front of a fixed OpenCV QR decoder makes the decoder return the correct message. For each artifact we compared no processing, two textbook baselines and one modification of our own (local-strength unsharp masking, smoothed Richardson--Lucy and a brightness-aware CLAHE blend); for all three artifacts at once we compared two processing orders. On 224 synthetic test images whose degradation is known, restoration raised exact decoding accuracy from 64\% to 92\% (droplets), from 11\% to 99\% (motion, true blur kernel) and from 32\% to 95\% (low light), and from 54\% to 89\% with all three artifacts after the chain was re-tuned jointly. Targeted stress tests showed where each modification beats its own baseline, for example smoothed RL over Wiener by 17.7 points under heavy noise. On 40 real iPad test photos that we captured blind, the decoder already read most degraded photos without help (droplets 80\%, motion 59\%, low light 100\%, all three 52\%), and filters tuned on synthetic models rarely helped and often hurt: smoothed RL beat plain RL by 11 points but stayed below doing nothing. No method ever returned a wrong message, so the best system decodes first and restores only when decoding fails.
+\end{abstract}
+
+\begin{keywords}
+QR code recognition, water droplets, motion blur, low light, image restoration, downstream accuracy
+\end{keywords}
+
+%======================================================================
+\section{Introduction}
+
+QR codes are everywhere: on restaurant menus, posters, boarding passes, parcels, medicine labels and payment stands. A phone camera reads them in conditions that nobody controls, behind a wet plastic cover, with a shaking hand, or in a dim room. A failed scan wastes time and can lock a user out of a menu, a ticket or a payment; for people with limited mobility or vision, repeated attempts are a real barrier. A \emph{wrong} scan is worse, because it can open the wrong link or send money to the wrong place. Making scans robust to everyday degradation therefore has a broad practical impact.
+
+This project asked a simple question: \emph{can classical image processing help a phone read a QR code when the photo is degraded?} Each team member studied one artifact (Fig.~\ref{fig:conditions}). Yun-Chen Tsai studied \textbf{water droplets} on the code's transparent sleeve, which act as small lenses that bend and magnify the modules under them. Meng-Chi Tsai studied \textbf{motion blur}, where hand shake during the exposure smears each module into its neighbors. Ting-Yu Yu studied \textbf{low illumination}, where the code keeps only a few gray levels and sensor noise is large compared with its contrast.
+
+If the data is corrupted, the decoder fails at a specific stage. A QR decoder first finds three finder patterns, then estimates the module grid, binarizes the code, samples each module and corrects errors. Droplets disturb the geometry, blur breaks the module grid and darkness makes the threshold unreliable (Section~\ref{sec:artifacts}). When the damage exceeds what the error-correcting code can fix, the scan fails; when a module is flipped in a way the code cannot detect, the scan could return wrong text.
+
+Our approach places one restoration step in front of a fixed, unmodified decoder, so that any change in accuracy comes from the restoration alone. For each artifact we compare no processing, two classical baselines, and a small modification of an existing method that targets a specific weakness of its baseline. We then chain the three steps for photos that show all three artifacts, compare two processing orders, and re-tune the chain jointly. We judge every method by whether the decoder returns the \emph{exact} message, not by how the image looks, and we evaluate on both controlled synthetic images and real photos that we collected.
+
+\textbf{Summary of results.} When the degradation model was right, restoration helped a lot (for example, motion blur from 11\% to 99\% with the true blur kernel). Our modifications beat their direct baselines in the conditions they were designed for, such as heavy noise for smoothed RL. On real iPad photos, however, the decoder already read most degraded codes, and filters tuned on synthetic models rarely helped. Because no method ever produced a wrong message, the most useful system decodes first and restores only when decoding fails.
+
+Our contributions are: (1) a synthetic benchmark of 336 degraded images plus 864 mixed-severity and stress-test images, all with saved parameters and seeds; (2) 60 real iPad photos captured under a frozen protocol, with 4 development and 8 blind test scenes; (3) a comparison of six baselines, three modifications and two joint processing orders with confidence intervals; and (4) an analysis of why large synthetic gains do not transfer to real photos, together with a decode-first system that cannot hurt.
+
+\textbf{Change from the proposal.} We planned water on a removable cover in front of the lens. In pilot shots the water would not stay 1--2\,cm in front of the lens, so the droplet artifact became water on the QR code's plastic sleeve, as on a wet menu. This is refraction rather than defocus blur, and Section~\ref{sec:discussion} shows that the difference matters.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.9\textwidth]{final_real_conditions_R07.png}
+\caption{One of our real test scenes (R07) under the five conditions. Labels give the result of the unprocessed photo with the fixed OpenCV decoder.}
+\label{fig:conditions}
+\end{figure*}
+
+%======================================================================
+\section{Literature Review}
+\label{sec:review}
+
+Each artifact has a family of classical fixes and, more recently, learned ones (Table~\ref{tab:review}). For every artifact we review both, then describe in detail the two methods we selected as baselines. We chose two classical methods per artifact: they need no training data, run on a laptop CPU, and cannot invent structure. The last point matters for QR codes, where a learned model that hallucinates even a few modules could change the message.
+
+\begin{table*}[t]
+\centering
+\caption{Previous methods for the three artifacts and their trade-offs. Methods marked $\star$ are the baselines we implemented; we also implemented one modification per artifact (Section~\ref{sec:approach}).}
+\label{tab:review}
+\small
+\begin{tabular}{@{}p{1.4cm}p{2.4cm}p{4.0cm}p{3.5cm}p{4.6cm}@{}}
+\toprule
+Artifact & Family & Examples & Pros & Cons \\
+\midrule
+\multirow{3}{*}{Droplets} & Sharpening & USM$^\star$, Laplacian$^\star$~\cite{gonzalez}; adaptive USM~\cite{polesel} & Fast; no blur model needed & Amplifies noise and halos; cannot move modules displaced by refraction \\
+ & Detection + inpainting & Raindrop modeling in video~\cite{you}; exemplar inpainting~\cite{criminisi} & Removes the drop region & Needs several frames or a reliable mask; guesses the hidden content \\
+ & Learned removal & Dirt/rain CNN~\cite{eigen}; attentive GAN~\cite{qian}; dirty-lens data~\cite{sidl,droplets} & Learns complex drop appearance & Needs paired training data; may invent structure \\
+\midrule
+\multirow{3}{*}{Motion blur} & Non-blind deconvolution & Wiener$^\star$~\cite{wiener,gonzalez}; Richardson--Lucy$^\star$~\cite{richardson,lucy}; regularized RL~\cite{dey} & Near-exact inverse when the PSF is known & Needs the PSF; rings when it is wrong; RL is iterative and slow \\
+ & Blind deconvolution & Natural-image priors~\cite{fergus}; QR priors~\cite{vangennip} & Estimates the blur from the photo & Heavy optimization; many parameters \\
+ & Learned deblurring & Multi-scale CNN~\cite{nah}; DeblurGAN~\cite{deblurgan}; SRN~\cite{srn}; Restormer~\cite{restormer} & Handles non-uniform, unknown blur & Training data and GPU; may hallucinate edges \\
+\midrule
+\multirow{3}{*}{Low light} & Global and local contrast & Gamma$^\star$; CLAHE$^\star$~\cite{pizer,zuiderveld} & Simple and controllable; CLAHE adapts locally & Gamma boosts noise everywhere; CLAHE over-enhances lit regions \\
+ & Retinex & Retinex theory~\cite{land}; multiscale Retinex~\cite{msr}; LIME~\cite{lime} & Separates illumination from reflectance & Halos; illumination estimate is ill-posed \\
+ & Learned enhancement & See-in-the-dark~\cite{sid}; RetinexNet~\cite{retinexnet}; EnlightenGAN~\cite{enlightengan}; Zero-DCE~\cite{zerodce} & Strong benchmark results; some need no paired data & Tuned for appearance; raw input or training data needed \\
+\midrule
+All & QR-specific recognition & Blob-based detection~\cite{lopez}; QR super-resolution~\cite{sancar} & Targets decoding directly & Needs a different detector or trained model \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Water droplets and lens contamination}
+Droplets on a lens or a cover blur, bend and scatter light in only part of the image. Real contamination has been studied with paired smartphone photos of dirty lenses~\cite{sidl} and with deterministic rendering of synthetic droplets~\cite{droplets}. Classical approaches either detect the drops and fill them in, using several video frames~\cite{you} or exemplar-based inpainting~\cite{criminisi}, or sharpen the image to restore lost detail~\cite{gonzalez,polesel}. Learned methods remove dirt and rain with a CNN trained on paired images~\cite{eigen} or with an attentive GAN that first predicts where the drops are~\cite{qian}. Inpainting and learned removal guess the hidden content, which is risky for a code whose every module carries data, so we selected two sharpening methods.
+
+\textbf{Unsharp masking (USM).} USM adds back a scaled copy of the detail that a Gaussian blur $G_\sigma$ removes:
+\begin{equation}
+U_\alpha(y) = y + \alpha\,[y - G_\sigma * y].
+\end{equation}
+The radius $\sigma$ sets which spatial frequencies are boosted and $\alpha$ sets how much. USM steepens module edges that a drop has softened. Its weakness is that one global $\alpha$ is applied everywhere, so the sharp part of the code receives the same boost as the blurred part, and noise and halos grow with $\alpha$.
+
+\textbf{Laplacian sharpening.} This method subtracts the second derivative of a lightly smoothed image:
+\begin{equation}
+L_c(y) = y - c\,\nabla^2(G_{\sigma_0} * y).
+\end{equation}
+The pre-smoothing $\sigma_0$ keeps the Laplacian from amplifying pixel noise, and $c$ sets the strength. It sharpens only the finest scale, so it is gentler on large regions but has a smaller effect on wide blur.
+
+\subsection{Motion blur}
+Uniform camera shake is modeled as convolution with a point spread function (PSF) $k$ plus noise, $y = k * x + n$. Non-blind methods invert a known PSF: the Wiener filter~\cite{wiener} in the frequency domain, Richardson--Lucy (RL)~\cite{richardson,lucy} iteratively, and regularized RL with a total-variation or smoothing term~\cite{dey}. Blind methods estimate the PSF from the photo, using natural-image statistics~\cite{fergus} or the binary module grid of a QR code~\cite{vangennip}. Learned methods deblur without an explicit PSF, using multi-scale CNNs~\cite{nah}, adversarial training~\cite{deblurgan}, scale-recurrent networks~\cite{srn} or transformers~\cite{restormer}. We selected the two standard non-blind methods.
+
+\textbf{Wiener deconvolution.} With $H$ the Fourier transform of $k$ and $Y$ that of $y$, the Wiener estimate is
+\begin{equation}
+\hat X = \frac{H^{*}\,Y}{|H|^2 + K}.
+\end{equation}
+The constant $K$ approximates the noise-to-signal power ratio: a small $K$ approaches the inverse filter and amplifies noise at frequencies where $|H|$ is small, while a large $K$ leaves more blur. It is one FFT and runs fast.
+
+\textbf{Richardson--Lucy.} RL is the maximum-likelihood estimate under Poisson noise, computed by the multiplicative update
+\begin{equation}
+x_{n+1} = x_n \odot \Big[k^{\top} * \frac{y}{k * x_n + \varepsilon}\Big],
+\end{equation}
+where $k^{\top}$ is the flipped PSF. It keeps the image non-negative and converges to sharp edges when $k$ is exact, but as iterations continue it starts fitting noise, which appears as ringing near edges. The number of iterations is the regularizer, and each iteration costs two convolutions.
+
+\subsection{Low illumination}
+In a dark photo the signal occupies only a few gray levels and is close to the noise floor. Gamma correction and histogram equalization stretch the intensity range globally; CLAHE does so in local tiles with a clip limit that bounds noise gain~\cite{pizer,zuiderveld}. Retinex methods separate illumination from reflectance~\cite{land,msr}, and LIME estimates a smooth illumination map~\cite{lime}. Learned methods enhance raw sensor data~\cite{sid}, learn a Retinex decomposition~\cite{retinexnet}, or need no paired data~\cite{enlightengan,zerodce}. We selected one global and one local classical method.
+
+\textbf{Gamma correction} maps each normalized intensity as $y \mapsto y^{\gamma}$ with $\gamma<1$. It brightens dark values more than bright ones, is monotonic, and therefore never changes the order of module intensities; however, it multiplies noise in dark areas and cannot adapt to uneven lighting.
+
+\textbf{CLAHE} divides the image into tiles, equalizes the histogram of each tile after clipping it at a limit, and interpolates bilinearly between tiles. The clip limit caps the slope of the mapping and hence the noise gain. CLAHE handles uneven light well, but it also stretches tiles that were already well exposed, which can push the paper texture and print noise up to the level of the modules.
+
+\subsection{Restoration for recognition}
+Earlier QR work studied detection in uncontrolled environments with preprocessing~\cite{lopez} and deep super-resolution of unreadable codes~\cite{sancar}. Most restoration papers report PSNR or SSIM~\cite{ssim} rather than whether a decoder reads the right text. QR codes include Reed--Solomon error correction~\cite{iso18004}, so a restored image only has to bring the number of wrong codewords below the correction capacity. We therefore kept the decoder fixed and scored restoration only by exact decoding.
+
+%======================================================================
+\section{Artifacts and Data Collection}
+\label{sec:artifacts}
+
+\subsection{How the artifacts break a QR decoder}
+
+Fig.~\ref{fig:decoder} shows the stages of a QR decoder and where each artifact interferes. Our codes are version~2 ($25\times25$ modules) with error-correction level~M, which can recover about 15\% of the codewords~\cite{iso18004}.
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[node distance=0.32cm,
+  st/.style={draw=black!45, rounded corners=2pt, align=center, font=\footnotesize, minimum height=1.05cm, text width=1.9cm, inner sep=3pt, fill=boxgray},
+  art/.style={draw=black!45, rounded corners=2pt, align=center, font=\footnotesize, text width=3.9cm, inner sep=3pt},
+  arr/.style={-{Stealth[length=5pt]}, thick, black!60},
+  hit/.style={-{Stealth[length=5pt]}, thick, red!55!black, dashed}]
+\node[st, fill=boxblue] (s0) {Photo};
+\node[st, right=of s0] (s1) {Find 3 finder patterns (1:1:3:1:1)};
+\node[st, right=of s1] (s2) {Estimate grid and perspective};
+\node[st, right=of s2] (s3) {Binarize};
+\node[st, right=of s3] (s4) {Sample $25\times25$ modules};
+\node[st, right=of s4] (s5) {Reed--Solomon correction};
+\node[st, right=of s5, fill=boxgreen] (s6) {Message};
+\foreach \a/\b in {s0/s1,s1/s2,s2/s3,s3/s4,s4/s5,s5/s6} \draw[arr] (\a) -- (\b);
+\node[art, fill=boxred, below=0.75cm of $(s1)!0.5!(s2)$] (d) {\textbf{Droplets}: a drop is a small lens; it magnifies and shifts modules and breaks the finder ratio};
+\node[art, fill=boxred, below=0.75cm of $(s3)!0.5!(s4)$] (m) {\textbf{Motion blur}: each module is smeared into its neighbors; edges and the grid wash out};
+\node[art, fill=boxred, below=0.75cm of $(s5)!0.35!(s3)$, xshift=3.9cm] (l) {\textbf{Low light}: only a few gray levels; noise crosses the binarization threshold};
+\draw[hit] (d.north) -- (s1.south); \draw[hit] (d.north) -- (s2.south);
+\draw[hit] (m.north) -- (s3.south); \draw[hit] (m.north) -- (s4.south);
+\draw[hit] (l.north) -- (s3.south east);
+\end{tikzpicture}
+\caption{Stages of a QR decoder and the stages each artifact disrupts. A scan fails when the finder patterns are not found (\emph{not detected}) or when more codewords are wrong than Reed--Solomon can correct (\emph{detected but not read}).}
+\label{fig:decoder}
+\end{figure*}
+
+\textbf{Droplets.} The decoder locates each finder pattern by the 1:1:3:1:1 ratio of dark and light runs along a scan line. A drop on the sleeve is a small plano-convex lens: it magnifies and shifts the modules under it and adds a bright specular highlight. If it sits on a finder pattern, the ratio breaks and the code is not detected; if it sits on data modules, the sampled grid is misaligned there and codewords become wrong.
+
+\textbf{Motion blur.} During the exposure the image moves by a few pixels, so each module is averaged with its neighbors along the motion direction. When the streak approaches the module size, neighboring dark and light modules mix into gray, the finder ratio is lost along that direction, and binarization no longer separates the modules.
+
+\textbf{Low illumination.} With little light the code's white may reach only 10--20 of 255 gray levels. The difference between dark and light modules is then a few levels, comparable to sensor noise and JPEG quantization, so local thresholding produces speckle and the sampled modules become unreliable.
+
+\subsection{Synthetic data}
+We pasted a printed-style QR card (version 2, level M, 5\,px per module, slightly rotated) onto 12 BSDS500 photos~\cite{bsds}: S01--S04 for development and S05--S12 for testing. For a clean scene $x$,
+\begin{gather}
+y_S = S(x), \qquad y_M = x * k_{L,\theta},\\
+y_L = x \odot \ell(u,v), \qquad y_J = S(x\odot\ell) * k_{L,\theta}.
+\end{gather}
+$S$ applies Gaussian blur ($\sigma = 3$ or 3.5) plus 10\% haze inside an elliptical drop placed at the center, on a finder pattern, at the edge, or away from the code (8 variants per scene). $k_{L,\theta}$ is a line PSF of 9 or 12\,px at $0^\circ$, $45^\circ$ or $90^\circ$ (6 variants). $\ell$ is a global, gradient, shadow or half-shadow illumination mask that leaves the QR white at 4--7 of 255 gray levels (8 variants). Joint images use $\sigma=2$, a 6\,px PSF at a random angle and illumination level 0.06 (6 variants). All images then receive sensor noise and JPEG compression at quality 88. This gives 64 droplet, 48 motion, 64 low-light and 48 joint test images (336 in total with the development scenes). To mimic an estimated kernel, we also ran the motion methods with a \emph{wrong PSF} (20\% too long, rotated $10^\circ$).
+
+\textbf{Mixed-severity and stress sets.} The main set has one severity band and no clean images, so it cannot test the weakness each modification targets. We therefore built two more sets on the same scenes and split. The \emph{mixed-severity} set (432 images) requires one parameter setting to handle clean, mild, moderate and severe images: droplet blur $\sigma\in\{2, 3.5, 5\}$, PSF length $\in\{5, 9, 14\}$\,px, and QR light level $\in\{0.10, 0.03, 0.018\}$, plus clean copies for droplets and low light. The \emph{stress} set (432 images) is built around each weakness: three droplets of different strength per image with added noise; the same blur (9 or 14\,px) at three sensor-noise levels; and low light where the code is lit but the rest of the frame is dark (\emph{QR lit}), where a bright/dark edge crosses the code (\emph{half bright}), or with normal light and noise.
+
+\subsection{Real data that we collected}
+We printed 12 QR labels (R01--R12, 6\,cm wide) in transparent sleeves and photographed each with an iPad (A16, built-in camera, $1\times$ lens, portrait) under the five conditions of Table~\ref{tab:capture}. The photos were saved in HEIC and converted to JPEG at quality 95. Every scene was shot on its own background; Fig.~\ref{fig:scenes} shows the eight test scenes and Fig.~\ref{fig:closeups} the artifacts at close range.
+
+\begin{table}[t]
+\centering
+\caption{How the five real conditions were captured.}
+\label{tab:capture}
+\footnotesize
+\begin{tabular}{@{}p{1.45cm}p{6.1cm}@{}}
+\toprule
+Condition & How we collected it \\
+\midrule
+Clean & Dry sleeve, room light, tap to focus. \\
+Droplets & 2--3 drops of 3--4\,mm on the sleeve, at least one over a finder pattern. \\
+Motion & Vertical push of the iPad during the shot; streak of about one module (13\,px at 1280\,px), typically 1/60\,s. \\
+Low light & Room lights off, one distant lamp, exposure lowered by 2--3.3\,EV; QR white at about 10--20 gray levels. \\
+All three & Drops, low light and a smaller vertical push together. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{final_real_test_scenes.png}
+\caption{Clean photos of the eight real test scenes.}
+\label{fig:scenes}
+\end{figure}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.86\textwidth]{final_artifact_closeups.png}
+\caption{Close-ups of real artifacts (crops around the detected code). A flat drop barely moves the modules, while a bead drop on a hazy sleeve (R04) magnifies them. Hand shake gives a smooth streak (R10), a double image (R12) or a bent streak (R07), and only the first is well described by a line PSF. The low-light code is nearly black as shot but still holds clean module structure once stretched for display.}
+\label{fig:closeups}
+\end{figure*}
+
+\textbf{Development and test split.} R01, R02, R05 and R09 were development scenes, used to settle the capture protocol and choose the motion kernel bank. Because the protocol was still changing, most development photos do not match it: all joint photos and three of the four droplet photos used an earlier setup with a plastic sheet in front of the lens, which hazed the whole image; the fourth droplet photo (R02) was milder than planned; and three of the four motion photos were irregular and stronger than planned. Apart from the kernel bank, no method was tuned on real photos. The other eight scenes were test scenes, shot blind with frozen settings, one photo per condition; no photo was decoded until all 40 test photos were taken.
+
+\textbf{Measured severity.} From EXIF, the low-light test scenes were 1--4 stops darker than the development scenes, with the exposure lowered by 2.0--3.3\,EV. To compare blur, we measured the mean gradient magnitude inside the detected code relative to the clean photo of the same scene: the development motion photos kept 27--71\% of it, the test photos 48--95\%, so most test blur was milder. The loss was mainly vertical in R04, R10 and R12 and about equal in both directions in the others.
+
+\textbf{Deviations.} We kept every photo as shot and recorded deviations from the protocol, which are limitations of the test set. \emph{Droplets:} only R12 has a drop fully on a finder pattern (not the planned one); in R07 and R10 a drop touches a finder edge, in R06 small drops sit near one, and in R03, R04, R08 and R11 no finder is covered; R07 has a single drop; R03's and R04's droplet photos and R03's joint photo are hazy over the whole image, likely from water or fog on the lens; R04 has an extra plastic sheet and fingers in frame (droplet and joint). \emph{Other:} R03's joint photo is landscape and R03's background matches the development scenes; R06's clean and droplet photos are rotated $180^\circ$; R08 uses the same book as R07; R04 and R11 joint photos were taken twice and the first was kept. Only vertical hand shake was tested, on one device.
+
+\subsection{Public outside check}
+We also ran every single-artifact method on 152 public photos of the BoofCV QR benchmark V3~\cite{boofcv} (nominal 65, blurred 45, brightness 28, shadows 14; 248 codes). Its labels give only corner positions, so on this set we report the share of labelled codes decoded to a non-empty string.
+
+%======================================================================
+\section{Approach}
+\label{sec:approach}
+
+\subsection{Overall system and how it improves performance}
+
+Fig.~\ref{fig:pipeline} shows our system. Every method receives the full image, converts it to YCrCb, processes only the luminance $Y$ and returns an image of the same size. The result goes to OpenCV~5.0.0 \texttt{QRCodeDetector} with default settings~\cite{opencv}; we never crop the code. Real photos are resized to a 1280\,px long side. Restoration improves recognition by undoing the damage at the stage where it occurs (Fig.~\ref{fig:decoder}): sharpening restores module edges, deconvolution separates smeared modules, and contrast enhancement spreads the few gray levels so that binarization can separate them. Each of our modifications targets the weakness of one baseline: a global strength (USM), noise amplification (RL) and over-enhancement of lit regions (CLAHE). For the combined case we chain the three steps and, on real photos, run restoration only when the unprocessed photo fails to decode.
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[node distance=0.55cm,
+  box/.style={draw=black!45, rounded corners=2pt, align=center, font=\footnotesize, minimum height=0.95cm, inner sep=4pt, text width=3.55cm},
+  arr/.style={-{Stealth[length=5pt]}, thick, black!60}]
+\node[box, fill=boxblue] (a) {Known QR messages\\12 BSDS500 scenes + 12 printed labels};
+\node[box, fill=boxgray, right=of a] (b) {Synthetic degradations or iPad photos\\single / joint artifacts};
+\node[box, fill=boxorange, right=of b] (c) {Restore luminance $Y$\\none, two baselines, ours};
+\node[box, fill=boxgreen, right=of c] (d) {Fixed OpenCV 5.0 decoder\\exact accuracy, 8 re-scans, time};
+\draw[arr] (a) -- (b); \draw[arr] (b) -- (c); \draw[arr] (c) -- (d);
+\end{tikzpicture}
+\caption{Overview of our experiment. Synthetic and real images use the same fixed QR decoder; parameters are chosen on development scenes and frozen for test scenes.}
+\label{fig:pipeline}
+\end{figure*}
+
+\textbf{Metrics.} Exact decoding accuracy is our main metric. If $s_i$ is the message of image $i$ and $\hat s_i$ the decoded text,
+\begin{equation}
+\mathrm{Acc} = \frac{1}{N}\sum_{i=1}^{N} \mathbf{1}(\hat s_i = s_i).
+\end{equation}
+OpenCV is unstable near its limit: when we perturbed the unprocessed synthetic test images in ways a person cannot see, 17--44\% of the codes changed between read and not read, depending on the artifact. We therefore decode each output 8 times (the original; rescales by 0.95, 0.98, 1.02 and 1.05; a 1\,px shift; a JPEG re-save at quality 95; a 2\% brightness change) and report the average as \emph{re-scan accuracy}. This gives a rate per image instead of a 0/1 result and lowers the variance of comparisons. We report 95\% bootstrap confidence intervals over test scenes, paired intervals for differences between methods, the failure type (not detected, detected but not read, wrong message), the number of codes each method \emph{fixed} or \emph{broke} relative to the unprocessed image, and median CPU time.
+
+\subsection{Droplets: local-strength USM}
+A droplet affects only part of the code, so one global $\alpha$ either under-sharpens the drop or over-sharpens the rest. Our modification makes the strength a map $\alpha(u,v)$. In windows of width $\rho$ we compute the ratio of local detail to local contrast,
+\begin{equation}
+r = \frac{G_\rho * |y - G_\sigma * y|}{s_\rho + 0.02},
+\end{equation}
+where $s_\rho$ is the local standard deviation. A sharp region has much detail for its contrast (high $r$); a blurred region has little (low $r$). After normalizing $r$ to $\tilde r\in[0,1]$ with its 10th and 90th percentiles, the strength map is
+\begin{equation}
+\alpha(u,v) = G_\rho * \big[\alpha_{\min} + (\alpha_{\max}-\alpha_{\min})(1-\tilde r)\big],
+\end{equation}
+and the output is $y + \alpha(u,v)\odot[y - G_\sigma * y]$. Blurred regions are sharpened more, sharp regions less, and smoothing the map avoids seams.
+
+\subsection{Motion blur: smoothed Richardson--Lucy}
+Plain RL fits noise and builds ringing as iterations go on. Our modification applies a very light Gaussian after every iteration,
+\begin{equation}
+x_{n+1} \leftarrow G_{\sigma_s} * x_{n+1}, \qquad \sigma_s \approx 0.3\,\text{px},
+\end{equation}
+a cheap form of the regularization in~\cite{dey}. The smoothing removes the pixel-scale oscillations that noise creates, but is too small to blur module edges of 5 or more pixels.
+
+\textbf{PSF for real photos.} The true PSF of a real photo is unknown. As planned, we did not tune a kernel per test photo. We scored 16 line kernels (5--17\,px, $0$--$135^\circ$) with Wiener on the four real development motion photos. Only $(13\,\text{px}, 90^\circ)$ decoded any of them: R01, the only development photo with a straight vertical streak. The bank keeps this kernel first, followed by $(5\,\text{px}, 135^\circ)$ and $(5\,\text{px}, 90^\circ)$, which scored zero and were kept in grid order as milder fallbacks. The bank is shared by Wiener, RL and smoothed RL, so the three differ only in the algorithm. Each kernel is tried in order and the first output that decodes is kept; this needs no ground truth because the decoder itself reports success.
+
+\subsection{Low illumination: brightness-aware CLAHE blend}
+CLAHE also enhances regions that were already well lit. We therefore blend it in only where the local mean $\mu = G_\rho * y$ is dark:
+\begin{equation}
+\hat x = a \odot \mathrm{CLAHE}(y) + (1-a)\odot y,\quad a = \mathrm{clip}\Big(\frac{t_{hi}-\mu}{t_{hi}-t_{lo}},0,1\Big).
+\end{equation}
+Dark regions ($\mu \le t_{lo}$, $a=1$) receive full CLAHE, bright ones ($\mu \ge t_{hi}$, $a=0$) stay unchanged, and the ramp between them avoids visible borders.
+
+\subsection{Combined artifacts}
+With $S$, $M$ and $L$ the droplet, motion and low-light steps, we compare two orders:
+\begin{equation}
+P_1(y) = L(M(S(y))), \qquad P_2(y) = M(S(L(y))).
+\end{equation}
+$P_1$ undoes the artifacts in the reverse order of a simple image-formation model; $P_2$ brightens first so that the later steps work on a wider gray range. The \emph{baseline chain} uses the best baseline on development data for each artifact (Laplacian, Wiener, CLAHE); the \emph{modified chain} uses our three methods. Each chain runs with every step's single-artifact parameters (\emph{per-artifact}) and with the three strengths re-tuned together on joint development images (\emph{re-tuned}). Section~\ref{sec:joint} shows that re-tuning is essential and leads to the decode-first system of Fig.~\ref{fig:cascade}.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[node distance=0.35cm and 0.45cm,
+  box/.style={draw=black!45, rounded corners=2pt, align=center, font=\footnotesize, minimum height=0.75cm, inner sep=3pt},
+  arr/.style={-{Stealth[length=4pt]}, thick, black!60}, lab/.style={font=\scriptsize, black!70}]
+\node[box, fill=boxgray] (p) {Photo};
+\node[box, fill=boxgreen, right=of p] (d1) {Decode};
+\node[box, fill=boxblue, right=1.0cm of d1] (ok) {Message};
+\node[box, fill=boxorange, below=0.55cm of d1, text width=2.4cm] (r) {Restore\\(re-tuned $P_2$ / Wiener)};
+\node[box, fill=boxgreen, right=1.0cm of r] (d2) {Decode};
+\draw[arr] (p) -- (d1);
+\draw[arr] (d1) -- node[lab, above]{success} (ok);
+\draw[arr] (d1) -- node[lab, left]{fail} (r);
+\draw[arr] (r) -- (d2);
+\draw[arr] (d2) -- node[lab, right]{success} (ok);
+\end{tikzpicture}
+\caption{Decode-first system. Restoration runs only when the unprocessed photo fails, so it cannot break a code that already reads.}
+\label{fig:cascade}
+\end{figure}
+
+\subsection{Parameter selection}
+All parameters for the main experiments were chosen by grid search on the four synthetic development scenes, ranked by the number of correct decodes and then by mean SSIM~\cite{ssim}, and frozen for every test image, synthetic and real (Table~\ref{tab:params}). For the mixed-severity and stress sets, each method was re-tuned on the development scenes of that set, ranked by re-scan accuracy and then by accuracy on clean images, and frozen for its test scenes.
+
+\begin{table}[t]
+\centering
+\caption{Chosen parameters and median CPU time per image (synthetic / real 1280\,px). Real times include up to three kernels and were measured with 8 parallel workers.}
+\label{tab:params}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Method & Parameters & Time (ms) \\
+\midrule
+USM & $\sigma=4$, $\alpha=6$ & 6 / 29 \\
+Laplacian & $c=2$, $\sigma_0=1$ & 4 / 27 \\
+\ours{Local USM} & $\sigma=4$, $\alpha\in[2,12]$, $\rho=8$ & 36 / 228 \\
+Wiener & $K=0.03$ & 31 / 345 \\
+RL & 80 iterations & 450 / 10\,992 \\
+\ours{Smoothed RL} & 80 iterations, $\sigma_s=0.3$ & 543 / 10\,585 \\
+Gamma & $\gamma=0.5$ & 2 / 14 \\
+CLAHE & clip 10, $4\times4$ tiles & 3 / 16 \\
+\ours{CLAHE blend} & + $t_{lo}=0.10$, $t_{hi}=0.35$, $\rho=15$ & 14 / 90 \\
+\midrule
+Baseline chain, re-tuned & $c=0.5$, $K=0.1$, clip 4 & -- \\
+Modified chain, re-tuned & $\alpha_{\max}=0.5$, 10 RL it., clip 2 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+%======================================================================
+\section{Simulation Results and Comparisons}
+\label{sec:results}
+
+Table~\ref{tab:single} and Fig.~\ref{fig:single} give the single-artifact results, Table~\ref{tab:stress} and Fig.~\ref{fig:stress} the stress tests, and Table~\ref{tab:joint} and Fig.~\ref{fig:joint} the combined case. All numbers are on test scenes only.
+
+\begin{table*}[t]
+\centering
+\caption{Single-artifact test results: re-scan accuracy (\%) with 95\% bootstrap CI, and the number of images decoded correctly in a single scan. Synthetic and real results are reported separately. Bold marks our modifications.}
+\label{tab:single}
+\small
+\begin{tabular}{@{}llllll@{}}
+\toprule
+Artifact (methods) & Test set & Unprocessed & Baseline 1 & Baseline 2 & Ours \\
+\midrule
+\multirow{2}{3.6cm}{Droplets (USM, Laplacian, \ours{Local USM})} & Synthetic (64) & 63.9 [57, 71] \;41 & 90.8 [85, 96] \;57 & 92.2 [89, 95] \;58 & 92.0 [88, 95] \;58 \\
+ & Real (8) & 79.7 [55, 100] \;6 & 53.1 [25, 80] \;5 & 78.1 [50, 98] \;6 & 57.8 [30, 83] \;4 \\
+\midrule
+\multirow{3}{3.6cm}{Motion (Wiener, RL, \ours{Smoothed RL})} & Synthetic, true PSF (48) & 11.2 [8, 14] \;7 & 89.3 [83, 95] \;43 & 98.7 [97, 100] \;48 & 98.4 [97, 100] \;46 \\
+ & Synthetic, wrong PSF (48) & 11.2 [8, 14] \;7 & 13.3 [10, 16] \;7 & 12.0 [5, 21] \;5 & 13.5 [7, 22] \;5 \\
+ & Real (8) & 59.4 [27, 89] \;5 & 56.2 [27, 83] \;5 & \phantom{0}9.4 [0, 28] \;1 & 20.3 [2, 45] \;2 \\
+\midrule
+\multirow{2}{3.6cm}{Low light (Gamma, CLAHE, \ours{CLAHE blend})} & Synthetic (64) & 31.8 [23, 40] \;20 & 76.8 [69, 83] \;47 & 94.9 [91, 98] \;62 & 95.1 [91, 98] \;62 \\
+ & Real (8) & 100 \;8 & 96.9 [92, 100] \;8 & 100 \;8 & 100 \;8 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\begin{minipage}[c]{0.43\textwidth}\includegraphics[width=\linewidth]{final_spatial_bars.png}\end{minipage}\hfill
+\begin{minipage}[c]{0.55\textwidth}\includegraphics[width=\linewidth]{final_spatial_example.png}\end{minipage}\\[-1pt]
+{\small (a) Droplets: R06 is read unprocessed and after Laplacian, but USM and local USM break it.}\\[5pt]
+\begin{minipage}[c]{0.56\textwidth}\includegraphics[width=\linewidth]{final_motion_bars.png}\end{minipage}\hfill
+\begin{minipage}[c]{0.42\textwidth}\includegraphics[width=\linewidth]{final_motion_example.png}\end{minipage}\\[-1pt]
+{\small (b) Motion blur: true PSF, wrong PSF and real photos; only Wiener rescues R12.}\\[5pt]
+\begin{minipage}[c]{0.43\textwidth}\includegraphics[width=\linewidth]{final_lowlight_bars.png}\end{minipage}\hfill
+\begin{minipage}[c]{0.55\textwidth}\includegraphics[width=\linewidth]{final_lowlight_example.png}\end{minipage}\\[-1pt]
+{\small (c) Low light: R10, the darkest real test photo (input brightened for display only), is read by every method.}
+\caption{Single-artifact results. Left: re-scan accuracy on synthetic and real test sets (error bars: 95\% CI over test scenes). Right: one real test photo after each method.}
+\label{fig:single}
+\end{figure*}
+
+\subsection{Synthetic results}
+\textbf{Every method helped when its model was right.} Droplets rose from 64\% to 91--92\%, motion from 11\% to 89--99\% with the true PSF, and low light from 32\% to 77--95\%. On this set our modifications tied their baselines: local USM tied USM ($+1.2$ points, CI $[-1.2, +3.5]$) and Laplacian ($-0.2$); smoothed RL tied RL ($-0.3$) and beat Wiener ($+9.1$, $[+3.1, +15.6]$); the CLAHE blend tied CLAHE ($+0.2$) and beat gamma ($+18.4$, $[+12.5, +24.0]$). With one severity band and little noise, the baselines were already near their ceiling.
+
+\textbf{A wrong PSF erased the motion gain}: with a kernel 20\% too long and $10^\circ$ off, all three deconvolution methods fell back to the unprocessed 11--14\%. \textbf{Image quality was a poor proxy for decoding}: USM lowered SSIM on droplet images from 0.92 to 0.42 yet raised correct decodes from 41 to 57 of 64. The decoder needs sharp module edges, not a faithful image.
+
+\subsection{Stress tests: where the modifications matter}
+
+\begin{table}[t]
+\centering
+\caption{Mixed-severity (M) and stress (S) synthetic tests: paired difference in re-scan accuracy, ours minus baseline (points), with 95\% bootstrap CI over test scenes. Bold: CI excludes zero.}
+\label{tab:stress}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llr@{}}
+\toprule
+Comparison & Subset & Difference [CI] \\
+\midrule
+M: Local USM $-$ USM & all & \textbf{+2.2 [+1.3, +3.1]} \\
+M: Local USM $-$ USM & moderate & \textbf{+5.7 [+2.1, +9.4]} \\
+M: Local USM $-$ Laplacian & all & +0.7 [$-$3.3, +4.8] \\
+M: Local USM $-$ Laplacian & severe & \textbf{$-$8.3 [$-$16.1, $-$0.5]} \\
+\midrule
+S: Smoothed RL $-$ RL & true PSF & \textbf{+7.6 [+4.6, +10.9]} \\
+S: Smoothed RL $-$ Wiener & true PSF, high noise & \textbf{+17.7 [+10.7, +24.2]} \\
+S: Smoothed RL $-$ Wiener & true PSF, low noise & \textbf{$-$2.6 [$-$4.9, $-$0.5]} \\
+S: Smoothed RL $-$ Wiener & PSF error, high noise & \textbf{+12.2 [+5.2, +20.6]} \\
+M: Smoothed RL $-$ RL & true PSF & $-$0.2 [$-$0.5, 0.0] \\
+\midrule
+M: CLAHE blend $-$ Gamma & all & \textbf{+8.6 [+4.9, +13.0]} \\
+M: CLAHE blend $-$ Gamma & severe & \textbf{+24.2 [+12.9, +35.2]} \\
+M: CLAHE blend $-$ CLAHE & all & +0.3 [$-$0.3, +1.2] \\
+S: CLAHE blend $-$ CLAHE & QR lit & +0.8 [0.0, +1.6] \\
+M: CLAHE blend $-$ None & clean & 0.0 [0.0, 0.0] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{final_stress.png}
+\caption{Stress tests on synthetic test images (re-scan accuracy). (a) One setting must handle clean to severe droplets. (b) The same blur under rising sensor noise, true PSF. (c) One setting must handle clean to severe low light.}
+\label{fig:stress}
+\end{figure*}
+
+Table~\ref{tab:stress} and Fig.~\ref{fig:stress} test the weakness each modification targets. \textbf{Smoothed RL} beat plain RL by 7.6 points with the true PSF and beat Wiener by 17.7 points under high noise (12.2 with a small PSF error), while Wiener stayed slightly better at low and medium noise ($-2.6$ and $-5.7$). Smoothing pays off exactly where RL turns noise into ringing; on the mixed-severity set, which has little noise, it tied RL. \textbf{Local USM} beat USM when one setting had to cover clean to severe droplets ($+2.2$, and $+5.7$ on moderate drops): a global USM must keep its strength low to spare clean codes, while the strength map can sharpen the drop alone. It tied Laplacian overall and lost to it on severe drops ($-8.3$). The \textbf{CLAHE blend} left clean images untouched and beat gamma ($+8.6$; $+24.2$ on severe darkness), but tied CLAHE in every subset, including the QR-lit case it was designed for. Under exact decoding, CLAHE's over-enhancement of lit regions rarely mattered on synthetic images; it mattered on the BoofCV photos (Section~\ref{sec:boof}).
+
+\subsection{Real-photo results}
+\textbf{Droplets.} The unprocessed photo already read 6 of 8. Laplacian kept that, USM broke one code and local USM broke two; ours was 20.3 points below Laplacian (paired CI $[-42.2, -4.7]$) and tied USM ($+4.7$, $[-1.6, +9.4]$).
+
+\textbf{Motion.} Wiener fixed R12 but broke R06, tying the unprocessed 5 of 8. RL broke four codes. Smoothed RL beat plain RL by 10.9 points (paired CI $[+1.6, +26.6]$), our only significant gain on real photos, but stayed below Wiener ($-35.9$, $[-65.6, -10.9]$) and below the unprocessed photo.
+
+\textbf{Low light.} All eight test photos decoded without processing, although the QR white was only 12--18 of 255 gray levels. No method hurt (97--100\%), but this test set could not separate them. The test scenes were darker than the development scenes (EXIF scene brightness 1--4 stops lower), yet all eight decoded. On the development photos, two of four (R02, R09) failed unprocessed and every enhancement method read all four; those photos were used only to set the capture darkness, and so few photos cannot support a claim.
+
+\subsection{All three artifacts and the best combined system}
+\label{sec:joint}
+
+\begin{table}[t]
+\centering
+\caption{Joint test results: re-scan accuracy (\%) with 95\% CI, and single-scan correct count.}
+\label{tab:joint}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Pipeline & Synthetic (48) & Real (8) \\
+\midrule
+Unprocessed & 54.2 [46, 62] \;25 & 51.6 [23, 80] \;4 \\
+$P_1$ baseline, per-artifact & 15.6 [10, 22] \;5 & 0 \;0 \\
+$P_2$ baseline, per-artifact & 16.7 [11, 21] \;5 & 0 \;0 \\
+$P_1$ ours, per-artifact & \phantom{0}0.3 [0, 1] \;0 & 0 \;0 \\
+$P_2$ ours, per-artifact & \phantom{0}2.3 [1, 3] \;1 & 0 \;0 \\
+$P_1$ baseline, re-tuned & 85.4 [77, 93] \;42 & 34.4 [9, 66] \;2 \\
+$P_2$ baseline, re-tuned & 84.9 [79, 91] \;39 & 32.8 [9, 61] \;3 \\
+$P_1$ \ours{ours}, re-tuned & 86.5 [80, 91] \;40 & 15.6 [3, 34] \;1 \\
+$P_2$ \ours{ours}, re-tuned & 89.3 [83, 94] \;41 & 26.6 [5, 53] \;1 \\
+\midrule
+Decode-first, re-tuned $P_2$ baseline & -- & \;5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\begin{minipage}[c]{0.45\textwidth}\includegraphics[width=\linewidth]{final_joint_bars.png}\end{minipage}\hfill
+\begin{minipage}[c]{0.53\textwidth}\includegraphics[width=\linewidth]{final_joint_example.png}\end{minipage}
+\caption{All three artifacts. Left: nine pipelines on synthetic and real test sets. Right: real test photo R04 (input brightened for display), which only the re-tuned $P_2$ baseline chain decodes.}
+\label{fig:joint}
+\end{figure*}
+
+\textbf{Per-artifact settings collapsed when chained.} On synthetic joint images each step alone helped (single-scan correct decodes: droplet step 37, deblurring 27, brightening 32 of 48, from 25 unprocessed), but sharpening followed by deconvolution fell to 8--10 of 48: both steps boost high frequencies, so halos and noise stack. Re-tuning the three strengths together fixed this: 85\% for the baseline chains and up to 89\% for our $P_2$ chain. The order ($P_1$ vs.\ $P_2$) made no significant difference ($+0.5$, $[-4.9, +5.7]$). On real photos no chain beat the unprocessed photo, and our re-tuned $P_1$ chain was 18.8 points below the baseline $P_1$ chain ($[-40.6, -3.1]$).
+
+\textbf{Best combined system: decode first, restore only on failure} (Fig.~\ref{fig:cascade}). No method returned a wrong message in any of the 264 real-photo outputs; every failure was ``not detected'' or ``not read'', which the system can see. Running restoration only after the unprocessed photo fails can therefore add decodes but never lose one. With the re-tuned $P_2$ baseline chain as the fallback, the joint test set rose from 4 to 5 of 8 (R04); with Wiener as the fallback, motion rose from 5 to 6 of 8 (R12); droplets and low light were unchanged. Because restoration runs only on failures, the usual cost is a single decode. We designed this rule after seeing the test results, so it is an analysis rather than a pre-registered result.
+
+\subsection{Outside check and cost}
+\label{sec:boof}
+
+On the BoofCV photos (Table~\ref{tab:boofcv}) the filters tuned on our synthetic data also lowered decoding, except our CLAHE blend, which fixed 10 codes and broke 11 overall. It barely changes well-exposed regions, which the decoder already reads, while global CLAHE dropped the nominal photos from 47\% to 13\%. In CPU time (Table~\ref{tab:params}), local USM and the CLAHE blend cost 6--8$\times$ their baselines but stay under a quarter of a second, smoothed RL costs about the same as RL, and RL at 80 iterations (about 11\,s per real photo) is too slow for a phone.
+
+\begin{table}[t]
+\centering
+\caption{BoofCV benchmark: share of labelled codes decoded (\%).}
+\label{tab:boofcv}
+\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Category (codes) & None & USM & Lap. & \ours{L-USM} & Gam. & CLAHE & \ours{Blend} \\
+\midrule
+Nominal (78) & 47.4 & 26.9 & 32.1 & 29.5 & 30.8 & 12.8 & 48.7 \\
+Blurred (65) & 24.6 & 7.7 & 6.2 & 6.2 & 7.7 & 6.2 & 23.1 \\
+Brightness (85) & 22.4 & 2.4 & 1.2 & 2.4 & 16.5 & 21.2 & 22.4 \\
+Shadows (20) & 60.0 & 25.0 & 40.0 & 30.0 & 35.0 & 45.0 & 55.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+%======================================================================
+\section{Discussion}
+\label{sec:discussion}
+
+\textbf{Pros and cons of each method.} Table~\ref{tab:proscons} summarizes what we observed for every method across the three kinds of test data.
+
+\begin{table*}[t]
+\centering
+\caption{Observed pros and cons of each method in our experiments. Bold marks our modifications.}
+\label{tab:proscons}
+\small
+\begin{tabular}{@{}p{2.3cm}p{6.6cm}p{7.9cm}@{}}
+\toprule
+Method & Pros & Cons \\
+\midrule
+USM & Large synthetic gain (41 to 57 of 64 droplet images); 6\,ms & One global strength; broke a real code; amplified BoofCV noise (nominal 47\% to 27\%) \\
+Laplacian & Best real droplet method (kept 6 of 8); fast & No real gain; strong boost hurts BoofCV photos \\
+\ours{Local USM} & Adapts strength to local blur; beat USM when one setting must cover all severities (+2.2; +5.7 on moderate drops) & 6--8$\times$ slower; broke two real codes; cannot undo refraction \\
+\midrule
+Wiener & Fast (0.35\,s real); the only method that rescued a real photo (R12) & Needs the PSF; rings with a wrong PSF; 17.7 points below smoothed RL under high noise \\
+RL & 99\% with the true PSF & 11\,s per real photo; broke four real codes; fits noise as ringing \\
+\ours{Smoothed RL} & Beat RL on real photos (+10.9) and beat Wiener under high noise (+17.7) & Same cost as RL; still needs the PSF; below Wiener and below no processing on real photos \\
+\midrule
+Gamma & 2\,ms; monotonic, never reorders modules & Global curve: 77\% vs.\ 95\% for CLAHE on synthetic darkness \\
+CLAHE & 95\% on synthetic darkness; adapts locally & Over-enhances lit regions (BoofCV nominal 47\% to 13\%) \\
+\ours{CLAHE blend} & Never lowered accuracy on clean or real photos; only filter neutral on BoofCV; beat gamma on mixed severity (+8.6) & No gain over CLAHE when the whole code is dark; 6$\times$ the cost of CLAHE \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\textbf{Interpreting the results.} Our proposal expected to learn as much from failures as from successful scans, and the real photos explain why the synthetic gains did not transfer.
+\begin{itemize}
+\item \textbf{Droplets are refraction, not blur.} We modeled a drop as local Gaussian blur, but a real drop on the sleeve is a small lens that magnifies and shifts the modules under it (Fig.~\ref{fig:closeups}). Sharpening cannot move modules back; it only amplifies paper texture and drop edges. Two test photos (R03, R04) also had haze over the whole image, so the real droplet condition mixed refraction with global haze; neither is local blur.
+\item \textbf{The real PSF is unknown and not always a line.} The kernel bank came from the one usable development photo (a 13\,px vertical streak). Most test blur was milder (48--95\% of the clean gradient kept, against 27--71\% on development photos), and several test streaks were double images or bent (Fig.~\ref{fig:closeups}), which no line kernel describes. Deconvolution then over-corrected and rang, exactly as the wrong-PSF test predicted.
+\item \textbf{The phone already handles this darkness.} The iPad most likely denoises and tone-maps before saving, so even 12 gray levels of contrast still binarize. Our synthetic darkness (4--7 levels plus raw-like noise) was harsher.
+\item \textbf{Chains compound errors.} Each step undoes one artifact exactly on synthetic data; on a real photo each step is slightly wrong, and the errors add up.
+\item \textbf{The decoder is stronger than our models assumed.} OpenCV read 52--100\% of the degraded real photos unprocessed, so a method must be both correct and gentle to add anything.
+\item \textbf{Statistics.} With eight test scenes, intervals span 30--50 points, and one scan changes accuracy by 12.5 points. Only large effects were significant.
+\end{itemize}
+
+\textbf{Pros and cons of the overall approach.} Keeping the decoder fixed and scoring only exact decoding made the comparison fair and directly relevant to users, and the dev/test split with blind capture kept the real-photo results honest. The cost is that every method depends on a degradation model, and a model that is slightly wrong (a line PSF for a double image, blur for refraction) can turn a large synthetic gain into a loss. The decode-first system removes that risk because the decoder itself reports success, and it costs nothing when the first scan works.
+
+\textbf{Comparison with other methods.} Among classical methods, our modifications beat their direct baselines in the conditions they target (Table~\ref{tab:stress}) but did not beat the best baseline on real photos. We did not test blind or learned restoration (Section~\ref{sec:review}); our results suggest that estimating the PSF from each photo is the most promising next step for motion blur.
+
+%======================================================================
+\section{Summary and Future Work}
+
+Classical restoration helps a QR decoder only when its degradation model matches the photo. (1) When the model matched, filters worked: droplets 64$\to$92\%, motion 11$\to$99\% with the true PSF, low light 32$\to$95\%, all three 54$\to$85--89\% after joint re-tuning. (2) Our modifications beat their direct baselines where they were designed to: smoothed RL beat RL by 7.6 points and Wiener by 17.7 points under heavy noise, local USM beat USM by 2.2 points when one setting had to cover all severities, and the CLAHE blend beat gamma by 8.6 points without changing clean images; none beat the strongest baseline everywhere. (3) On real phone photos the decoder already coped, and filters tuned on synthetic models rarely helped and often hurt; of our modifications, smoothed RL beat RL on real photos (+11 points), the CLAHE blend never lowered accuracy and was the only filter neutral on BoofCV, and local USM gave no gain. (4) The best system decodes first and restores only on failure; with zero wrong messages it cannot hurt, and it raised motion from 5 to 6 and the joint case from 4 to 5 of 8.
+
+\textbf{Future work.} (i) Estimate the motion PSF from each photo~\cite{fergus,vangennip}, including two-impulse kernels for double images, instead of using a fixed bank. (ii) Model a droplet as a local geometric warp and undo it by un-warping instead of sharpening, or detect the drop and let error correction treat its modules as erasures. (iii) Test darker scenes, more phones and raw capture, with more test scenes to narrow the intervals. (iv) Compare with learned restoration~\cite{deblurgan,zerodce} under the same exact-decoding metric, checking for wrong messages. (v) Repeat the study with other decoders to check how much the results depend on OpenCV.
+
+%======================================================================
+\section{Team Member Contribution}
+
+Each member contributed one third (33.3\%) of the project.
+\begin{itemize}
+\item \textbf{Yun-Chen Tsai (33.3\%)}: droplet artifact; synthetic droplet model; USM, Laplacian sharpening and local-strength USM; analysis of the droplet photos.
+\item \textbf{Meng-Chi Tsai (33.3\%)}: motion blur; line-PSF model; Wiener, RL and smoothed RL; the real-photo kernel bank; the joint pipelines and their re-tuning.
+\item \textbf{Ting-Yu Yu (33.3\%)}: low illumination; illumination model; gamma correction, CLAHE and the CLAHE blend; the BoofCV outside check.
+\end{itemize}
+All three members wrote the capture protocol, photographed the real scenes, shared one evaluation code base and set of metrics, and wrote the presentation and this report together.
+
+%======================================================================
+\section{GitHub Repository}
+
+All code, our 60 real photos with their metadata, the scripts that regenerate every synthetic set, the frozen parameters, the result tables and a README with step-by-step reproduction instructions are available at \textcolor{red}{\url{\githuburl}}. The BoofCV photos are not redistributed; the README links to the original download.
+
+%======================================================================
+\begin{thebibliography}{99}
+\setlength{\itemsep}{0pt}
+\small
+\bibitem{gonzalez} R.~C. Gonzalez and R.~E. Woods, \emph{Digital Image Processing}, 4th ed., Pearson, 2018.
+\bibitem{polesel} A.~Polesel, G.~Ramponi, and V.~J. Mathews, ``Image enhancement via adaptive unsharp masking,'' \emph{IEEE Trans. Image Process.}, vol.~9, no.~3, pp.~505--510, 2000.
+\bibitem{you} S.~You, R.~T. Tan, R.~Kawakami, Y.~Mukaigawa, and K.~Ikeuchi, ``Adherent raindrop modeling, detection and removal in video,'' \emph{IEEE Trans. Pattern Anal. Mach. Intell.}, vol.~38, no.~9, pp.~1721--1733, 2016.
+\bibitem{criminisi} A.~Criminisi, P.~P\'erez, and K.~Toyama, ``Region filling and object removal by exemplar-based image inpainting,'' \emph{IEEE Trans. Image Process.}, vol.~13, no.~9, pp.~1200--1212, 2004.
+\bibitem{eigen} D.~Eigen, D.~Krishnan, and R.~Fergus, ``Restoring an image taken through a window covered with dirt or rain,'' in \emph{Proc. ICCV}, 2013.
+\bibitem{qian} R.~Qian, R.~T. Tan, W.~Yang, J.~Su, and J.~Liu, ``Attentive generative adversarial network for raindrop removal from a single image,'' in \emph{Proc. CVPR}, 2018.
+\bibitem{sidl} S.~Choi, S.~Park, and H.~Kim, ``SIDL: A real-world dataset for restoring smartphone images with dirty lenses,'' in \emph{Proc. AAAI}, vol.~39, no.~3, pp.~2545--2554, 2025.
+\bibitem{droplets} T.~D. Eberhardt \emph{et al.}, ``Clarity amidst blur: A deterministic method for synthetic generation of water droplets on camera lenses,'' in \emph{Proc. WACV}, pp.~5187--5196, 2025.
+\bibitem{wiener} N.~Wiener, \emph{Extrapolation, Interpolation, and Smoothing of Stationary Time Series}, MIT Press, 1949.
+\bibitem{richardson} W.~H. Richardson, ``Bayesian-based iterative method of image restoration,'' \emph{J. Opt. Soc. Am.}, vol.~62, no.~1, pp.~55--59, 1972.
+\bibitem{lucy} L.~B. Lucy, ``An iterative technique for the rectification of observed distributions,'' \emph{Astron. J.}, vol.~79, pp.~745--754, 1974.
+\bibitem{dey} N.~Dey \emph{et al.}, ``Richardson--Lucy algorithm with total variation regularization for 3D confocal microscope deconvolution,'' \emph{Microsc. Res. Tech.}, vol.~69, no.~4, pp.~260--266, 2006.
+\bibitem{fergus} R.~Fergus, B.~Singh, A.~Hertzmann, S.~T. Roweis, and W.~T. Freeman, ``Removing camera shake from a single photograph,'' \emph{ACM Trans. Graph.}, vol.~25, no.~3, pp.~787--794, 2006.
+\bibitem{vangennip} Y.~van Gennip, P.~Athavale, J.~Gilles, and R.~Choksi, ``A regularization approach to blind deblurring and denoising of QR barcodes,'' \emph{IEEE Trans. Image Process.}, vol.~24, no.~9, pp.~2864--2873, 2015.
+\bibitem{nah} S.~Nah, T.~H. Kim, and K.~M. Lee, ``Deep multi-scale convolutional neural network for dynamic scene deblurring,'' in \emph{Proc. CVPR}, 2017.
+\bibitem{deblurgan} O.~Kupyn, V.~Budzan, M.~Mykhailych, D.~Mishkin, and J.~Matas, ``DeblurGAN: Blind motion deblurring using conditional adversarial networks,'' in \emph{Proc. CVPR}, 2018.
+\bibitem{srn} X.~Tao, H.~Gao, X.~Shen, J.~Wang, and J.~Jia, ``Scale-recurrent network for deep image deblurring,'' in \emph{Proc. CVPR}, 2018.
+\bibitem{restormer} S.~W. Zamir, A.~Arora, S.~Khan, M.~Hayat, F.~S. Khan, and M.-H. Yang, ``Restormer: Efficient transformer for high-resolution image restoration,'' in \emph{Proc. CVPR}, 2022.
+\bibitem{pizer} S.~M. Pizer \emph{et al.}, ``Adaptive histogram equalization and its variations,'' \emph{Comput. Vis. Graph. Image Process.}, vol.~39, no.~3, pp.~355--368, 1987.
+\bibitem{zuiderveld} K.~Zuiderveld, ``Contrast limited adaptive histogram equalization,'' in \emph{Graphics Gems IV}, Academic Press, 1994, pp.~474--485.
+\bibitem{land} E.~H. Land and J.~J. McCann, ``Lightness and retinex theory,'' \emph{J. Opt. Soc. Am.}, vol.~61, no.~1, pp.~1--11, 1971.
+\bibitem{msr} D.~J. Jobson, Z.~Rahman, and G.~A. Woodell, ``A multiscale retinex for bridging the gap between color images and the human observation of scenes,'' \emph{IEEE Trans. Image Process.}, vol.~6, no.~7, pp.~965--976, 1997.
+\bibitem{lime} X.~Guo, Y.~Li, and H.~Ling, ``LIME: Low-light image enhancement via illumination map estimation,'' \emph{IEEE Trans. Image Process.}, vol.~26, no.~2, pp.~982--993, 2017.
+\bibitem{sid} C.~Chen, Q.~Chen, J.~Xu, and V.~Koltun, ``Learning to see in the dark,'' in \emph{Proc. CVPR}, 2018.
+\bibitem{retinexnet} C.~Wei, W.~Wang, W.~Yang, and J.~Liu, ``Deep Retinex decomposition for low-light enhancement,'' in \emph{Proc. BMVC}, 2018.
+\bibitem{enlightengan} Y.~Jiang \emph{et al.}, ``EnlightenGAN: Deep light enhancement without paired supervision,'' \emph{IEEE Trans. Image Process.}, vol.~30, pp.~2340--2349, 2021.
+\bibitem{zerodce} C.~Guo \emph{et al.}, ``Zero-reference deep curve estimation for low-light image enhancement,'' in \emph{Proc. CVPR}, 2020.
+\bibitem{lopez} O.~Lopez-Rincon \emph{et al.}, ``Binary large object-based approach for QR code detection in uncontrolled environments,'' \emph{J. Sensors}, Article 4613628, 2017.
+\bibitem{sancar} Y.~Sancar, ``Reconstructing unreadable QR codes: A deep learning based super resolution strategy,'' \emph{PeerJ Comput. Sci.}, vol.~11, e2841, 2025.
+\bibitem{ssim} Z.~Wang, A.~C. Bovik, H.~R. Sheikh, and E.~P. Simoncelli, ``Image quality assessment: From error visibility to structural similarity,'' \emph{IEEE Trans. Image Process.}, vol.~13, no.~4, pp.~600--612, 2004.
+\bibitem{iso18004} ISO/IEC 18004:2015, \emph{Information technology --- Automatic identification and data capture techniques --- QR Code bar code symbology specification}, 2015.
+\bibitem{opencv} OpenCV, ``cv::QRCodeDetector class reference,'' OpenCV 5.x documentation, \url{https://docs.opencv.org/}, 2026.
+\bibitem{bsds} P.~Arbel\'aez, M.~Maire, C.~Fowlkes, and J.~Malik, ``Contour detection and hierarchical image segmentation,'' \emph{IEEE Trans. Pattern Anal. Mach. Intell.}, vol.~33, no.~5, pp.~898--916, 2011.
+\bibitem{boofcv} P.~Abeles, ``Study of QR code scanning performance in different environments, V3,'' BoofCV, \url{https://boofcv.org/index.php?title=Performance:QrCode}.
+\end{thebibliography}
+
+\end{document}

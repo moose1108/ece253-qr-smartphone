@@ -1,0 +1,135 @@
+method,params,dev_score,dev_nominal
+USM,"{""alpha"": 0.25, ""sigma"": 1.0}",19.625,12.375
+USM,"{""alpha"": 0.5, ""sigma"": 1.0}",19.0,11.875
+USM,"{""alpha"": 1.0, ""sigma"": 1.0}",15.875,10.875
+USM,"{""alpha"": 2.0, ""sigma"": 1.0}",13.0,10.125
+USM,"{""alpha"": 4.0, ""sigma"": 1.0}",10.5,8.0
+USM,"{""alpha"": 0.25, ""sigma"": 2.0}",19.25,11.875
+USM,"{""alpha"": 0.5, ""sigma"": 2.0}",17.625,11.375
+USM,"{""alpha"": 1.0, ""sigma"": 2.0}",15.0,11.0
+USM,"{""alpha"": 2.0, ""sigma"": 2.0}",13.375,10.125
+USM,"{""alpha"": 4.0, ""sigma"": 2.0}",11.25,9.5
+USM,"{""alpha"": 0.25, ""sigma"": 4.0}",18.375,11.125
+USM,"{""alpha"": 0.5, ""sigma"": 4.0}",17.25,10.75
+USM,"{""alpha"": 1.0, ""sigma"": 4.0}",14.375,10.25
+USM,"{""alpha"": 2.0, ""sigma"": 4.0}",13.25,9.5
+USM,"{""alpha"": 4.0, ""sigma"": 4.0}",12.125,9.125
+USM,"{""alpha"": 0.25, ""sigma"": 8.0}",18.375,11.25
+USM,"{""alpha"": 0.5, ""sigma"": 8.0}",15.125,9.875
+USM,"{""alpha"": 1.0, ""sigma"": 8.0}",15.25,11.0
+USM,"{""alpha"": 2.0, ""sigma"": 8.0}",13.25,10.125
+USM,"{""alpha"": 4.0, ""sigma"": 8.0}",12.25,9.0
+Laplacian,"{""c"": 0.1, ""pre_sigma"": 0.0}",16.125,10.75
+Laplacian,"{""c"": 0.1, ""pre_sigma"": 1.0}",19.375,11.875
+Laplacian,"{""c"": 0.1, ""pre_sigma"": 2.0}",19.375,12.25
+Laplacian,"{""c"": 0.25, ""pre_sigma"": 0.0}",12.5,9.5
+Laplacian,"{""c"": 0.25, ""pre_sigma"": 1.0}",17.75,11.5
+Laplacian,"{""c"": 0.25, ""pre_sigma"": 2.0}",18.875,11.75
+Laplacian,"{""c"": 0.5, ""pre_sigma"": 0.0}",9.5,7.75
+Laplacian,"{""c"": 0.5, ""pre_sigma"": 1.0}",16.25,10.75
+Laplacian,"{""c"": 0.5, ""pre_sigma"": 2.0}",16.875,10.625
+Laplacian,"{""c"": 1.0, ""pre_sigma"": 0.0}",5.375,5.0
+Laplacian,"{""c"": 1.0, ""pre_sigma"": 1.0}",13.375,10.25
+Laplacian,"{""c"": 1.0, ""pre_sigma"": 2.0}",17.0,10.875
+Laplacian,"{""c"": 2.0, ""pre_sigma"": 0.0}",2.875,2.875
+Laplacian,"{""c"": 2.0, ""pre_sigma"": 1.0}",12.5,9.75
+Laplacian,"{""c"": 2.0, ""pre_sigma"": 2.0}",14.125,9.25
+Local USM (ours),"{""alpha_max"": 1.0, ""alpha_min"": 0.0, ""sigma"": 2.0}",16.875,10.75
+Local USM (ours),"{""alpha_max"": 2.0, ""alpha_min"": 0.0, ""sigma"": 2.0}",17.5,11.125
+Local USM (ours),"{""alpha_max"": 4.0, ""alpha_min"": 0.0, ""sigma"": 2.0}",14.125,9.875
+Local USM (ours),"{""alpha_max"": 1.0, ""alpha_min"": 0.25, ""sigma"": 2.0}",17.625,11.0
+Local USM (ours),"{""alpha_max"": 2.0, ""alpha_min"": 0.25, ""sigma"": 2.0}",17.75,11.0
+Local USM (ours),"{""alpha_max"": 4.0, ""alpha_min"": 0.25, ""sigma"": 2.0}",13.375,9.625
+Local USM (ours),"{""alpha_max"": 1.0, ""alpha_min"": 0.5, ""sigma"": 2.0}",16.75,10.75
+Local USM (ours),"{""alpha_max"": 2.0, ""alpha_min"": 0.5, ""sigma"": 2.0}",15.875,10.75
+Local USM (ours),"{""alpha_max"": 4.0, ""alpha_min"": 0.5, ""sigma"": 2.0}",12.875,9.25
+Local USM (ours),"{""alpha_max"": 1.0, ""alpha_min"": 0.0, ""sigma"": 4.0}",19.0,11.625
+Local USM (ours),"{""alpha_max"": 2.0, ""alpha_min"": 0.0, ""sigma"": 4.0}",18.5,11.0
+Local USM (ours),"{""alpha_max"": 4.0, ""alpha_min"": 0.0, ""sigma"": 4.0}",15.375,10.75
+Local USM (ours),"{""alpha_max"": 1.0, ""alpha_min"": 0.25, ""sigma"": 4.0}",18.0,11.25
+Local USM (ours),"{""alpha_max"": 2.0, ""alpha_min"": 0.25, ""sigma"": 4.0}",16.375,10.875
+Local USM (ours),"{""alpha_max"": 4.0, ""alpha_min"": 0.25, ""sigma"": 4.0}",14.375,10.0
+Local USM (ours),"{""alpha_max"": 1.0, ""alpha_min"": 0.5, ""sigma"": 4.0}",16.0,10.5
+Local USM (ours),"{""alpha_max"": 2.0, ""alpha_min"": 0.5, ""sigma"": 4.0}",15.75,10.5
+Local USM (ours),"{""alpha_max"": 4.0, ""alpha_min"": 0.5, ""sigma"": 4.0}",13.375,9.0
+Local USM (ours),"{""alpha_max"": 1.0, ""alpha_min"": 0.0, ""sigma"": 8.0}",18.5,12.0
+Local USM (ours),"{""alpha_max"": 2.0, ""alpha_min"": 0.0, ""sigma"": 8.0}",17.375,11.125
+Local USM (ours),"{""alpha_max"": 4.0, ""alpha_min"": 0.0, ""sigma"": 8.0}",15.75,10.875
+Local USM (ours),"{""alpha_max"": 1.0, ""alpha_min"": 0.25, ""sigma"": 8.0}",15.875,10.625
+Local USM (ours),"{""alpha_max"": 2.0, ""alpha_min"": 0.25, ""sigma"": 8.0}",16.0,10.875
+Local USM (ours),"{""alpha_max"": 4.0, ""alpha_min"": 0.25, ""sigma"": 8.0}",14.875,10.75
+Local USM (ours),"{""alpha_max"": 1.0, ""alpha_min"": 0.5, ""sigma"": 8.0}",15.125,10.375
+Local USM (ours),"{""alpha_max"": 2.0, ""alpha_min"": 0.5, ""sigma"": 8.0}",15.375,10.5
+Local USM (ours),"{""alpha_max"": 4.0, ""alpha_min"": 0.5, ""sigma"": 8.0}",13.625,10.625
+Gamma,"{""gamma"": 0.4}",14.875,6.875
+Gamma,"{""gamma"": 0.5}",18.375,9.125
+Gamma,"{""gamma"": 0.6}",18.125,9.25
+Gamma,"{""gamma"": 0.7}",18.625,9.25
+Gamma,"{""gamma"": 0.8}",20.0,10.375
+Gamma,"{""gamma"": 0.9}",18.625,9.75
+CLAHE,"{""clip"": 1.0, ""tiles"": 4}",19.25,12.375
+CLAHE,"{""clip"": 1.0, ""tiles"": 8}",18.25,12.25
+CLAHE,"{""clip"": 1.0, ""tiles"": 16}",16.75,10.875
+CLAHE,"{""clip"": 2.0, ""tiles"": 4}",16.625,9.875
+CLAHE,"{""clip"": 2.0, ""tiles"": 8}",15.75,10.125
+CLAHE,"{""clip"": 2.0, ""tiles"": 16}",15.25,10.375
+CLAHE,"{""clip"": 4.0, ""tiles"": 4}",15.625,8.75
+CLAHE,"{""clip"": 4.0, ""tiles"": 8}",15.0,9.0
+CLAHE,"{""clip"": 4.0, ""tiles"": 16}",14.0,9.0
+CLAHE,"{""clip"": 8.0, ""tiles"": 4}",9.875,3.75
+CLAHE,"{""clip"": 8.0, ""tiles"": 8}",11.625,7.25
+CLAHE,"{""clip"": 8.0, ""tiles"": 16}",11.875,8.5
+CLAHE blend (ours),"{""clip"": 2.0, ""t_hi"": 0.3, ""t_lo"": 0.02, ""tiles"": 4}",23.375,13.0
+CLAHE blend (ours),"{""clip"": 2.0, ""t_hi"": 0.6, ""t_lo"": 0.02, ""tiles"": 4}",19.625,11.375
+CLAHE blend (ours),"{""clip"": 2.0, ""t_hi"": 0.3, ""t_lo"": 0.05, ""tiles"": 4}",23.75,13.0
+CLAHE blend (ours),"{""clip"": 2.0, ""t_hi"": 0.6, ""t_lo"": 0.05, ""tiles"": 4}",19.125,11.5
+CLAHE blend (ours),"{""clip"": 2.0, ""t_hi"": 0.3, ""t_lo"": 0.1, ""tiles"": 4}",21.0,12.875
+CLAHE blend (ours),"{""clip"": 2.0, ""t_hi"": 0.6, ""t_lo"": 0.1, ""tiles"": 4}",19.125,11.375
+CLAHE blend (ours),"{""clip"": 2.0, ""t_hi"": 0.3, ""t_lo"": 0.02, ""tiles"": 8}",20.5,12.75
+CLAHE blend (ours),"{""clip"": 2.0, ""t_hi"": 0.6, ""t_lo"": 0.02, ""tiles"": 8}",17.125,11.125
+CLAHE blend (ours),"{""clip"": 2.0, ""t_hi"": 0.3, ""t_lo"": 0.05, ""tiles"": 8}",20.875,12.5
+CLAHE blend (ours),"{""clip"": 2.0, ""t_hi"": 0.6, ""t_lo"": 0.05, ""tiles"": 8}",17.0,11.125
+CLAHE blend (ours),"{""clip"": 2.0, ""t_hi"": 0.3, ""t_lo"": 0.1, ""tiles"": 8}",21.125,13.0
+CLAHE blend (ours),"{""clip"": 2.0, ""t_hi"": 0.6, ""t_lo"": 0.1, ""tiles"": 8}",16.625,11.125
+CLAHE blend (ours),"{""clip"": 2.0, ""t_hi"": 0.3, ""t_lo"": 0.02, ""tiles"": 16}",18.5,11.75
+CLAHE blend (ours),"{""clip"": 2.0, ""t_hi"": 0.6, ""t_lo"": 0.02, ""tiles"": 16}",16.5,10.875
+CLAHE blend (ours),"{""clip"": 2.0, ""t_hi"": 0.3, ""t_lo"": 0.05, ""tiles"": 16}",18.875,12.0
+CLAHE blend (ours),"{""clip"": 2.0, ""t_hi"": 0.6, ""t_lo"": 0.05, ""tiles"": 16}",16.375,10.5
+CLAHE blend (ours),"{""clip"": 2.0, ""t_hi"": 0.3, ""t_lo"": 0.1, ""tiles"": 16}",17.625,11.25
+CLAHE blend (ours),"{""clip"": 2.0, ""t_hi"": 0.6, ""t_lo"": 0.1, ""tiles"": 16}",15.625,9.625
+CLAHE blend (ours),"{""clip"": 4.0, ""t_hi"": 0.3, ""t_lo"": 0.02, ""tiles"": 4}",23.0,13.0
+CLAHE blend (ours),"{""clip"": 4.0, ""t_hi"": 0.6, ""t_lo"": 0.02, ""tiles"": 4}",20.25,11.375
+CLAHE blend (ours),"{""clip"": 4.0, ""t_hi"": 0.3, ""t_lo"": 0.05, ""tiles"": 4}",21.75,12.75
+CLAHE blend (ours),"{""clip"": 4.0, ""t_hi"": 0.6, ""t_lo"": 0.05, ""tiles"": 4}",19.5,11.125
+CLAHE blend (ours),"{""clip"": 4.0, ""t_hi"": 0.3, ""t_lo"": 0.1, ""tiles"": 4}",22.5,13.0
+CLAHE blend (ours),"{""clip"": 4.0, ""t_hi"": 0.6, ""t_lo"": 0.1, ""tiles"": 4}",20.125,12.125
+CLAHE blend (ours),"{""clip"": 4.0, ""t_hi"": 0.3, ""t_lo"": 0.02, ""tiles"": 8}",20.0,13.0
+CLAHE blend (ours),"{""clip"": 4.0, ""t_hi"": 0.6, ""t_lo"": 0.02, ""tiles"": 8}",16.625,10.75
+CLAHE blend (ours),"{""clip"": 4.0, ""t_hi"": 0.3, ""t_lo"": 0.05, ""tiles"": 8}",19.875,13.0
+CLAHE blend (ours),"{""clip"": 4.0, ""t_hi"": 0.6, ""t_lo"": 0.05, ""tiles"": 8}",16.5,10.75
+CLAHE blend (ours),"{""clip"": 4.0, ""t_hi"": 0.3, ""t_lo"": 0.1, ""tiles"": 8}",19.375,12.75
+CLAHE blend (ours),"{""clip"": 4.0, ""t_hi"": 0.6, ""t_lo"": 0.1, ""tiles"": 8}",15.625,10.125
+CLAHE blend (ours),"{""clip"": 4.0, ""t_hi"": 0.3, ""t_lo"": 0.02, ""tiles"": 16}",17.875,12.0
+CLAHE blend (ours),"{""clip"": 4.0, ""t_hi"": 0.6, ""t_lo"": 0.02, ""tiles"": 16}",15.625,10.0
+CLAHE blend (ours),"{""clip"": 4.0, ""t_hi"": 0.3, ""t_lo"": 0.05, ""tiles"": 16}",18.875,12.625
+CLAHE blend (ours),"{""clip"": 4.0, ""t_hi"": 0.6, ""t_lo"": 0.05, ""tiles"": 16}",16.0,10.25
+CLAHE blend (ours),"{""clip"": 4.0, ""t_hi"": 0.3, ""t_lo"": 0.1, ""tiles"": 16}",17.375,12.25
+CLAHE blend (ours),"{""clip"": 4.0, ""t_hi"": 0.6, ""t_lo"": 0.1, ""tiles"": 16}",15.625,10.375
+CLAHE blend (ours),"{""clip"": 8.0, ""t_hi"": 0.3, ""t_lo"": 0.02, ""tiles"": 4}",21.875,13.0
+CLAHE blend (ours),"{""clip"": 8.0, ""t_hi"": 0.6, ""t_lo"": 0.02, ""tiles"": 4}",18.25,10.75
+CLAHE blend (ours),"{""clip"": 8.0, ""t_hi"": 0.3, ""t_lo"": 0.05, ""tiles"": 4}",22.0,13.0
+CLAHE blend (ours),"{""clip"": 8.0, ""t_hi"": 0.6, ""t_lo"": 0.05, ""tiles"": 4}",19.5,11.625
+CLAHE blend (ours),"{""clip"": 8.0, ""t_hi"": 0.3, ""t_lo"": 0.1, ""tiles"": 4}",19.5,13.0
+CLAHE blend (ours),"{""clip"": 8.0, ""t_hi"": 0.6, ""t_lo"": 0.1, ""tiles"": 4}",18.625,11.625
+CLAHE blend (ours),"{""clip"": 8.0, ""t_hi"": 0.3, ""t_lo"": 0.02, ""tiles"": 8}",18.5,13.0
+CLAHE blend (ours),"{""clip"": 8.0, ""t_hi"": 0.6, ""t_lo"": 0.02, ""tiles"": 8}",14.5,9.75
+CLAHE blend (ours),"{""clip"": 8.0, ""t_hi"": 0.3, ""t_lo"": 0.05, ""tiles"": 8}",19.375,13.0
+CLAHE blend (ours),"{""clip"": 8.0, ""t_hi"": 0.6, ""t_lo"": 0.05, ""tiles"": 8}",14.75,10.0
+CLAHE blend (ours),"{""clip"": 8.0, ""t_hi"": 0.3, ""t_lo"": 0.1, ""tiles"": 8}",18.625,12.75
+CLAHE blend (ours),"{""clip"": 8.0, ""t_hi"": 0.6, ""t_lo"": 0.1, ""tiles"": 8}",14.5,9.75
+CLAHE blend (ours),"{""clip"": 8.0, ""t_hi"": 0.3, ""t_lo"": 0.02, ""tiles"": 16}",17.125,12.25
+CLAHE blend (ours),"{""clip"": 8.0, ""t_hi"": 0.6, ""t_lo"": 0.02, ""tiles"": 16}",14.625,10.5
+CLAHE blend (ours),"{""clip"": 8.0, ""t_hi"": 0.3, ""t_lo"": 0.05, ""tiles"": 16}",17.375,12.25
+CLAHE blend (ours),"{""clip"": 8.0, ""t_hi"": 0.6, ""t_lo"": 0.05, ""tiles"": 16}",14.75,10.625
+CLAHE blend (ours),"{""clip"": 8.0, ""t_hi"": 0.3, ""t_lo"": 0.1, ""tiles"": 16}",17.375,12.25
+CLAHE blend (ours),"{""clip"": 8.0, ""t_hi"": 0.6, ""t_lo"": 0.1, ""tiles"": 16}",14.625,10.5
