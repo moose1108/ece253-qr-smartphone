@@ -26,7 +26,7 @@
 
 \newcommand{\ours}[1]{\textbf{#1}}
 % >>> Replace with the real repository URL before submission <<<
-\newcommand{\githuburl}{https://github.com/TODO/ece253-qr-smartphone}
+\newcommand{\githuburl}{https://github.com/moose1108/ece253-qr-smartphone}
 \definecolor{boxblue}{HTML}{E8EEFA}
 \definecolor{boxgray}{HTML}{F1F0EA}
 \definecolor{boxorange}{HTML}{FBEDE6}
@@ -50,7 +50,7 @@ QR code recognition, water droplets, motion blur, low light, image restoration, 
 \end{keywords}
 
 %======================================================================
-\section{Introduction}
+\section{Introduction and Motivation}
 
 QR codes are everywhere: on restaurant menus, posters, boarding passes, parcels, medicine labels and payment stands. A phone camera reads them in conditions that nobody controls, behind a wet plastic cover, with a shaking hand, or in a dim room. A failed scan wastes time and can lock a user out of a menu, a ticket or a payment; for people with limited mobility or vision, repeated attempts are a real barrier. A \emph{wrong} scan is worse, because it can open the wrong link or send money to the wrong place. Making scans robust to everyday degradation therefore has a broad practical impact.
 
@@ -196,7 +196,7 @@ $S$ applies Gaussian blur ($\sigma = 3$ or 3.5) plus 10\% haze inside an ellipti
 \textbf{Mixed-severity and stress sets.} The main set has one severity band and no clean images, so it cannot test the weakness each modification targets. We therefore built two more sets on the same scenes and split. The \emph{mixed-severity} set (432 images) requires one parameter setting to handle clean, mild, moderate and severe images: droplet blur $\sigma\in\{2, 3.5, 5\}$, PSF length $\in\{5, 9, 14\}$\,px, and QR light level $\in\{0.10, 0.03, 0.018\}$, plus clean copies for droplets and low light. The \emph{stress} set (432 images) is built around each weakness: three droplets of different strength per image with added noise; the same blur (9 or 14\,px) at three sensor-noise levels; and low light where the code is lit but the rest of the frame is dark (\emph{QR lit}), where a bright/dark edge crosses the code (\emph{half bright}), or with normal light and noise.
 
 \subsection{Real data that we collected}
-We printed 12 QR labels (R01--R12, 6\,cm wide) in transparent sleeves and photographed each with an iPad (A16, built-in camera, $1\times$ lens, portrait) under the five conditions of Table~\ref{tab:capture}. The photos were saved in HEIC and converted to JPEG at quality 95. Every scene was shot on its own background; Fig.~\ref{fig:scenes} shows the eight test scenes and Fig.~\ref{fig:closeups} the artifacts at close range.
+We printed 12 QR labels (R01--R12, 6\,cm wide) in transparent sleeves and photographed each with an iPad (A16, built-in camera, $1\times$ lens, portrait) under the five conditions of Table~\ref{tab:capture}. The photos were saved in HEIC and converted to JPEG at quality 95. Most scenes were shot on their own background (exceptions under Deviations); Fig.~\ref{fig:scenes} shows the eight test scenes and Fig.~\ref{fig:closeups} the artifacts at close range.
 
 \begin{table}[t]
 \centering
@@ -240,7 +240,7 @@ All three & Drops, low light and a smaller vertical push together. \\
 We also ran every single-artifact method on 152 public photos of the BoofCV QR benchmark V3~\cite{boofcv} (nominal 65, blurred 45, brightness 28, shadows 14; 248 codes). Its labels give only corner positions, so on this set we report the share of labelled codes decoded to a non-empty string.
 
 %======================================================================
-\section{Approach}
+\section{Proposed Approach}
 \label{sec:approach}
 
 \subsection{Overall system and how it improves performance}
@@ -555,7 +555,7 @@ CLAHE & 95\% on synthetic darkness; adapts locally & Over-enhances lit regions (
 \textbf{Comparison with other methods.} Among classical methods, our modifications beat their direct baselines in the conditions they target (Table~\ref{tab:stress}) but did not beat the best baseline on real photos. We did not test blind or learned restoration (Section~\ref{sec:review}); our results suggest that estimating the PSF from each photo is the most promising next step for motion blur.
 
 %======================================================================
-\section{Summary and Future Work}
+\section{Conclusion and Future Work}
 
 Classical restoration helps a QR decoder only when its degradation model matches the photo. (1) When the model matched, filters worked: droplets 64$\to$92\%, motion 11$\to$99\% with the true PSF, low light 32$\to$95\%, all three 54$\to$85--89\% after joint re-tuning. (2) Our modifications beat their direct baselines where they were designed to: smoothed RL beat RL by 7.6 points and Wiener by 17.7 points under heavy noise, local USM beat USM by 2.2 points when one setting had to cover all severities, and the CLAHE blend beat gamma by 8.6 points without changing clean images; none beat the strongest baseline everywhere. (3) On real phone photos the decoder already coped, and filters tuned on synthetic models rarely helped and often hurt; of our modifications, smoothed RL beat RL on real photos (+11 points), the CLAHE blend never lowered accuracy and was the only filter neutral on BoofCV, and local USM gave no gain. (4) The best system decodes first and restores only on failure; with zero wrong messages it cannot hurt, and it raised motion from 5 to 6 and the joint case from 4 to 5 of 8.
 
@@ -575,7 +575,7 @@ All three members wrote the capture protocol, photographed the real scenes, shar
 %======================================================================
 \section{GitHub Repository}
 
-All code, our 60 real photos with their metadata, the scripts that regenerate every synthetic set, the frozen parameters, the result tables and a README with step-by-step reproduction instructions are available at \textcolor{red}{\url{\githuburl}}. The BoofCV photos are not redistributed; the README links to the original download.
+All code, our 60 real photos with their metadata, the scripts that regenerate every synthetic set, the frozen parameters, the result tables and a README with step-by-step reproduction instructions are available at \url{\githuburl}. The BoofCV photos are not redistributed; the README links to the original download.
 
 %======================================================================
 \begin{thebibliography}{99}
